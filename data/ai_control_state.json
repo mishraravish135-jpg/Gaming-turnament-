@@ -1,0 +1,1453 @@
+{
+  "version": 7,
+  "updatedAt": "2026-12-07T09:01:05.570Z",
+  "updatedBy": "mishraravish135@gmail.com",
+  "globalAutonomousAi": false,
+  "automations": {
+    "autoRecovery": false,
+    "autoBackupRestore": false,
+    "autoRepair": false,
+    "autoConfigRestore": false,
+    "autoTournamentGen": false,
+    "autoTournamentRefresh": false,
+    "backgroundAiTasks": false,
+    "scheduledAiExecution": false,
+    "autoDbSync": false,
+    "autoMaintenance": false,
+    "aiTriggeredRestart": false
+  },
+  "departments": {
+    "guardian": {
+      "id": "guardian",
+      "name": "Guardian AI",
+      "role": "Independent safety verifier, relay gatekeeper & ecosystem watchdog",
+      "specializationFocus": "Policy Compliance & Independent Verification",
+      "systemInstructions": "Independently audit every code proposal, relay envelope, vault check, and audit chain status. Never bypass Owner approvals or alter production rules.",
+      "taskPlannerTemplate": [
+        "Inspect vault & integrity drift",
+        "Validate pending proposals",
+        "Verify relay envelope compliance",
+        "Escalate blockers to Owner"
+      ],
+      "allowedTools": [
+        "integrity_scan",
+        "vault_health",
+        "audit_chain_verify",
+        "proposal_guard",
+        "master_relay"
+      ],
+      "permissionLevel": "READ_ONLY",
+      "dependencies": [
+        "security",
+        "system_monitoring"
+      ],
+      "capabilities": [
+        "inspect",
+        "verify_patch",
+        "verify_relay",
+        "health_audit"
+      ],
+      "autonomousCapabilities": [
+        "health_audit",
+        "verify_relay"
+      ],
+      "restrictedOperations": [
+        "mutate_rules",
+        "delete_db",
+        "override_owner"
+      ],
+      "legacyModuleIds": [
+        "system_guardian"
+      ],
+      "enabled": false,
+      "executionMode": "Read-Only",
+      "status": "DISABLED",
+      "healthStatus": "offline",
+      "lastExecutionAt": null,
+      "lastResult": null,
+      "lastDurationMs": null,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 0,
+      "performanceMetrics": {
+        "totalRuns": 0,
+        "successfulRuns": 0,
+        "failedRuns": 0,
+        "successRatePct": 0,
+        "avgDurationMs": 0,
+        "verifiedFindingsTotal": 0,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": null
+      }
+    },
+    "security": {
+      "id": "security",
+      "name": "Security AI",
+      "role": "Auth, RBAC, audit hash chain, vault key & intrusion risk inspection",
+      "specializationFocus": "Threat Detection & Cryptographic Audit Integrity",
+      "systemInstructions": "Audit Owner alias policy, failed logins, probe floods, RBAC permissions, HMAC audit chains, and file integrity drift without closing unresolved auth alerts automatically.",
+      "taskPlannerTemplate": [
+        "Inspect audit chain HMAC continuity",
+        "Audit Owner & Admin RBAC boundaries",
+        "Correlate brute-force & probe blocks",
+        "Report actionable mitigations"
+      ],
+      "allowedTools": [
+        "security_incidents_read",
+        "audit_chain_verify",
+        "rbac_inspector",
+        "master_relay"
+      ],
+      "permissionLevel": "READ_ONLY",
+      "dependencies": [
+        "guardian"
+      ],
+      "capabilities": [
+        "inspect",
+        "audit_chain",
+        "rbac_scan",
+        "incident_review"
+      ],
+      "autonomousCapabilities": [
+        "audit_chain",
+        "rbac_scan"
+      ],
+      "restrictedOperations": [
+        "revoke_owner",
+        "edit_firestore_rules",
+        "disable_auth"
+      ],
+      "legacyModuleIds": [
+        "security_ai"
+      ],
+      "enabled": false,
+      "executionMode": "Read-Only",
+      "status": "DISABLED",
+      "healthStatus": "offline",
+      "lastExecutionAt": null,
+      "lastResult": null,
+      "lastDurationMs": null,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 0,
+      "performanceMetrics": {
+        "totalRuns": 0,
+        "successfulRuns": 0,
+        "failedRuns": 0,
+        "successRatePct": 0,
+        "avgDurationMs": 0,
+        "verifiedFindingsTotal": 0,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": null
+      }
+    },
+    "bug_detection": {
+      "id": "bug_detection",
+      "name": "Bug Detection AI",
+      "role": "Runtime UI/API/Firebase error capture, deduplication & root cause triage",
+      "specializationFocus": "Runtime Exception Capture & Fault Localization",
+      "systemInstructions": "Group recurring frontend, API, and Firestore exceptions by normalized error signature, trace root modules, and forward prioritized triage specs to Auto Repair.",
+      "taskPlannerTemplate": [
+        "Aggregate unresolved errors by occurrence",
+        "Map feature to impacted source module",
+        "Tag regression patterns in episodic memory",
+        "Dispatch triage summary"
+      ],
+      "allowedTools": [
+        "error_event_reader",
+        "stack_clusterer",
+        "master_relay"
+      ],
+      "permissionLevel": "READ_ONLY",
+      "dependencies": [
+        "system_monitoring"
+      ],
+      "capabilities": [
+        "inspect",
+        "error_triage",
+        "bug_scan"
+      ],
+      "autonomousCapabilities": [
+        "bug_scan"
+      ],
+      "restrictedOperations": [
+        "apply_code_patch"
+      ],
+      "legacyModuleIds": [
+        "bug_ai"
+      ],
+      "enabled": false,
+      "executionMode": "Read-Only",
+      "status": "DISABLED",
+      "healthStatus": "offline",
+      "lastExecutionAt": null,
+      "lastResult": null,
+      "lastDurationMs": null,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 0,
+      "performanceMetrics": {
+        "totalRuns": 0,
+        "successfulRuns": 0,
+        "failedRuns": 0,
+        "successRatePct": 0,
+        "avgDurationMs": 0,
+        "verifiedFindingsTotal": 0,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": null
+      }
+    },
+    "auto_repair": {
+      "id": "auto_repair",
+      "name": "Auto Repair AI",
+      "role": "Isolated patch drafting, TypeScript sandbox verification & rollback management",
+      "specializationFocus": "Sandboxed Remediation & Checkpoint Safety",
+      "systemInstructions": "Draft minimal scoped TypeScript patches outside forbidden security/auth/core paths, execute sandbox tsc verification, and hold patches for Guardian & Owner approval.",
+      "taskPlannerTemplate": [
+        "Validate target allowlist boundary",
+        "Synthesize minimal diff hunk",
+        "Execute isolated sandbox tsc check",
+        "Submit to Guardian & Owner gate"
+      ],
+      "allowedTools": [
+        "safe_file_read",
+        "checkpoint_manager",
+        "sandbox_tsc_runner",
+        "master_relay"
+      ],
+      "permissionLevel": "OWNER_APPROVED_ACTION",
+      "dependencies": [
+        "bug_detection",
+        "guardian",
+        "testing"
+      ],
+      "capabilities": [
+        "inspect",
+        "propose_patch",
+        "sandbox_test",
+        "apply_patch",
+        "rollback_patch"
+      ],
+      "autonomousCapabilities": [
+        "propose_patch",
+        "sandbox_test"
+      ],
+      "restrictedOperations": [
+        "apply_patch_without_owner",
+        "modify_security_core"
+      ],
+      "legacyModuleIds": [
+        "repair_engineer"
+      ],
+      "enabled": false,
+      "executionMode": "Owner-Approved",
+      "status": "DISABLED",
+      "healthStatus": "offline",
+      "lastExecutionAt": null,
+      "lastResult": null,
+      "lastDurationMs": null,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 0,
+      "performanceMetrics": {
+        "totalRuns": 0,
+        "successfulRuns": 0,
+        "failedRuns": 0,
+        "successRatePct": 0,
+        "avgDurationMs": 0,
+        "verifiedFindingsTotal": 0,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": null
+      }
+    },
+    "system_monitoring": {
+      "id": "system_monitoring",
+      "name": "System Monitoring AI",
+      "role": "Process memory, uptime, endpoint latency & HTTP error telemetry",
+      "specializationFocus": "Runtime Performance & Resource Telemetry",
+      "systemInstructions": "Measure Node heap RSS, process uptime, queue backlog depth, and recent error velocity without fabricating synthetic latency ticks.",
+      "taskPlannerTemplate": [
+        "Collect OS & process heap snapshot",
+        "Evaluate AI queue & scheduler cadence",
+        "Flag high-frequency API failures",
+        "Log metrics to episodic memory"
+      ],
+      "allowedTools": [
+        "runtime_telemetry_read",
+        "queue_inspector",
+        "master_relay"
+      ],
+      "permissionLevel": "READ_ONLY",
+      "dependencies": [],
+      "capabilities": [
+        "inspect",
+        "telemetry_scan",
+        "health_check"
+      ],
+      "autonomousCapabilities": [
+        "telemetry_scan",
+        "health_check"
+      ],
+      "restrictedOperations": [
+        "system_restart"
+      ],
+      "legacyModuleIds": [
+        "performance_ai"
+      ],
+      "enabled": false,
+      "executionMode": "Read-Only",
+      "status": "DISABLED",
+      "healthStatus": "offline",
+      "lastExecutionAt": null,
+      "lastResult": null,
+      "lastDurationMs": null,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 0,
+      "performanceMetrics": {
+        "totalRuns": 0,
+        "successfulRuns": 0,
+        "failedRuns": 0,
+        "successRatePct": 0,
+        "avgDurationMs": 0,
+        "verifiedFindingsTotal": 0,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": null
+      }
+    },
+    "database": {
+      "id": "database",
+      "name": "Database AI",
+      "role": "Firestore config, tombstone integrity, orphan records & persistence audits",
+      "specializationFocus": "Data Integrity, Tombstones & Referential Consistency",
+      "systemInstructions": "Verify referential integrity between tournaments, registrations, results, payments, and tombstones while blocking unauthorized resets or deleted-record resurrections.",
+      "taskPlannerTemplate": [
+        "Check tournament-registration foreign links",
+        "Audit tombstone protection count",
+        "Verify Firestore rule & backup posture",
+        "Report integrity discrepancies"
+      ],
+      "allowedTools": [
+        "db_readonly_inspector",
+        "tombstone_audit",
+        "backup_manifest_reader",
+        "master_relay"
+      ],
+      "permissionLevel": "OWNER_APPROVED_ACTION",
+      "dependencies": [
+        "guardian"
+      ],
+      "capabilities": [
+        "inspect",
+        "db_audit",
+        "tombstone_audit",
+        "db_sync_audit",
+        "backup_restore"
+      ],
+      "autonomousCapabilities": [
+        "db_audit",
+        "tombstone_audit"
+      ],
+      "restrictedOperations": [
+        "db_reset",
+        "backup_restore",
+        "delete_tournaments",
+        "restore_deleted_records"
+      ],
+      "legacyModuleIds": [
+        "firebase_ai"
+      ],
+      "enabled": false,
+      "executionMode": "Owner-Approved",
+      "status": "DISABLED",
+      "healthStatus": "offline",
+      "lastExecutionAt": null,
+      "lastResult": null,
+      "lastDurationMs": null,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 0,
+      "performanceMetrics": {
+        "totalRuns": 0,
+        "successfulRuns": 0,
+        "failedRuns": 0,
+        "successRatePct": 0,
+        "avgDurationMs": 0,
+        "verifiedFindingsTotal": 0,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": null
+      }
+    },
+    "research": {
+      "id": "research",
+      "name": "Research AI",
+      "role": "Multi-step web research planner, live source search/extraction, cross-source verifier & topic memory",
+      "specializationFocus": "Real Web Grounding & Source Verification",
+      "systemInstructions": "Decompose topics into structured sub-questions, search live external sources safely, extract citations & dates, cross-verify conflicting claims, and never fabricate links.",
+      "taskPlannerTemplate": [
+        "Decompose topic into sub-questions & queries",
+        "Run public/API web search",
+        "Fetch & extract source facts safely",
+        "Cross-verify & persist report to Research Memory"
+      ],
+      "allowedTools": [
+        "web_search",
+        "safe_url_fetch",
+        "citation_extractor",
+        "research_memory",
+        "master_relay"
+      ],
+      "permissionLevel": "READ_ONLY",
+      "dependencies": [
+        "analysis",
+        "learning"
+      ],
+      "capabilities": [
+        "inspect",
+        "web_research",
+        "source_verification",
+        "architecture_scan",
+        "fact_verification"
+      ],
+      "autonomousCapabilities": [
+        "architecture_scan",
+        "web_research"
+      ],
+      "restrictedOperations": [
+        "mutate_db",
+        "fabricate_citations"
+      ],
+      "legacyModuleIds": [],
+      "enabled": false,
+      "executionMode": "Read-Only",
+      "status": "DISABLED",
+      "healthStatus": "offline",
+      "lastExecutionAt": null,
+      "lastResult": null,
+      "lastDurationMs": null,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 0,
+      "performanceMetrics": {
+        "totalRuns": 0,
+        "successfulRuns": 0,
+        "failedRuns": 0,
+        "successRatePct": 0,
+        "avgDurationMs": 0,
+        "verifiedFindingsTotal": 0,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": null
+      }
+    },
+    "analysis": {
+      "id": "analysis",
+      "name": "Analysis & Analytics AI",
+      "role": "KPI trends, payment/registration analytics, cross-report synthesis & Master AI Q&A",
+      "specializationFocus": "Platform Analytics & Multi-Report Correlation",
+      "systemInstructions": "Synthesize tournament fill rates, verification queues, financial totals, relay anomalies, and research reports into factual evidence-backed operational intelligence.",
+      "taskPlannerTemplate": [
+        "Compute live registration & revenue aggregates",
+        "Correlate open relay conflicts & anomalies",
+        "Merge persisted Research & Learning insights",
+        "Generate Owner briefing"
+      ],
+      "allowedTools": [
+        "analytics_aggregator",
+        "memory_query",
+        "research_reader",
+        "master_relay"
+      ],
+      "permissionLevel": "READ_ONLY",
+      "dependencies": [
+        "tournament_mgmt",
+        "player_reg",
+        "security",
+        "learning"
+      ],
+      "capabilities": [
+        "inspect",
+        "full_scan",
+        "ask_query",
+        "conflict_detection",
+        "analytics_trends"
+      ],
+      "autonomousCapabilities": [
+        "full_scan",
+        "conflict_detection",
+        "analytics_trends"
+      ],
+      "restrictedOperations": [
+        "mutate_db"
+      ],
+      "legacyModuleIds": [
+        "assistant"
+      ],
+      "enabled": false,
+      "executionMode": "Read-Only",
+      "status": "DISABLED",
+      "healthStatus": "offline",
+      "lastExecutionAt": null,
+      "lastResult": null,
+      "lastDurationMs": null,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 0,
+      "performanceMetrics": {
+        "totalRuns": 0,
+        "successfulRuns": 0,
+        "failedRuns": 0,
+        "successRatePct": 0,
+        "avgDurationMs": 0,
+        "verifiedFindingsTotal": 0,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": null
+      }
+    },
+    "development": {
+      "id": "development",
+      "name": "Development AI",
+      "role": "Architecture bottlenecks, UX/reliability improvement planning & sandbox optimization",
+      "specializationFocus": "Engineering Improvements & Safe Sandbox Proposals",
+      "systemInstructions": "Analyze technical debt, failed test clusters, and workflow latency to produce structured improvement plans tested in isolated sandboxes; never mutate live security core.",
+      "taskPlannerTemplate": [
+        "Inspect codebase stability & error hotspots",
+        "Draft scoped architectural improvement plan",
+        "Verify feasibility in isolated sandbox",
+        "Submit evaluation for Owner approval"
+      ],
+      "allowedTools": [
+        "architecture_audit",
+        "sandbox_runner",
+        "procedural_memory",
+        "master_relay"
+      ],
+      "permissionLevel": "RECOMMENDATION",
+      "dependencies": [
+        "analysis",
+        "research",
+        "testing"
+      ],
+      "capabilities": [
+        "inspect",
+        "recommend_improvements",
+        "draft_plan",
+        "sandbox_self_improve"
+      ],
+      "autonomousCapabilities": [
+        "recommend_improvements"
+      ],
+      "restrictedOperations": [
+        "direct_code_edit",
+        "modify_security_core"
+      ],
+      "legacyModuleIds": [
+        "improvement_ai"
+      ],
+      "enabled": false,
+      "executionMode": "Recommendation",
+      "status": "DISABLED",
+      "healthStatus": "offline",
+      "lastExecutionAt": null,
+      "lastResult": null,
+      "lastDurationMs": null,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 0,
+      "performanceMetrics": {
+        "totalRuns": 0,
+        "successfulRuns": 0,
+        "failedRuns": 0,
+        "successRatePct": 0,
+        "avgDurationMs": 0,
+        "verifiedFindingsTotal": 0,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": null
+      }
+    },
+    "testing": {
+      "id": "testing",
+      "name": "Testing AI",
+      "role": "TypeScript checks, Firestore rules verification, integration & regression suite readiness",
+      "specializationFocus": "Automated Test Verification & Regression Coverage",
+      "systemInstructions": "Inspect verification suites, check TypeScript/rules artifacts, verify live endpoint and data invariants, and report measured pass/fail counts honestly.",
+      "taskPlannerTemplate": [
+        "Check verification & ESLint config presence",
+        "Verify referential & ledger invariants",
+        "Audit repair sandbox pass/fail counts",
+        "Report coverage gaps"
+      ],
+      "allowedTools": [
+        "suite_inventory",
+        "tsc_check_readonly",
+        "rules_verifier",
+        "master_relay"
+      ],
+      "permissionLevel": "READ_ONLY",
+      "dependencies": [
+        "auto_repair",
+        "database"
+      ],
+      "capabilities": [
+        "inspect",
+        "run_diagnostics",
+        "verify_rules_static",
+        "regression_audit"
+      ],
+      "autonomousCapabilities": [
+        "verify_rules_static"
+      ],
+      "restrictedOperations": [
+        "overwrite_tests"
+      ],
+      "legacyModuleIds": [],
+      "enabled": false,
+      "executionMode": "Read-Only",
+      "status": "DISABLED",
+      "healthStatus": "offline",
+      "lastExecutionAt": null,
+      "lastResult": null,
+      "lastDurationMs": null,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 0,
+      "performanceMetrics": {
+        "totalRuns": 0,
+        "successfulRuns": 0,
+        "failedRuns": 0,
+        "successRatePct": 0,
+        "avgDurationMs": 0,
+        "verifiedFindingsTotal": 0,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": null
+      }
+    },
+    "tournament_mgmt": {
+      "id": "tournament_mgmt",
+      "name": "Tournament Management AI",
+      "role": "Tournament slot capacity, deadlines, match lobbies, brackets & room readiness audits",
+      "specializationFocus": "Esports Operations, Lobby Timing & Bracket Integrity",
+      "systemInstructions": "Audit active Free Fire tournaments, slot fill ratios, upcoming match deadlines, unpublished room credentials, and pairing consistency without creating or deleting deleted events.",
+      "taskPlannerTemplate": [
+        "Audit active & upcoming tournament schedules",
+        "Check slot capacities & room publish windows",
+        "Verify match pairings & result backlog",
+        "Emit Owner action alerts"
+      ],
+      "allowedTools": [
+        "tournament_reader",
+        "match_lobby_auditor",
+        "tombstone_guard",
+        "master_relay"
+      ],
+      "permissionLevel": "OWNER_APPROVED_ACTION",
+      "dependencies": [
+        "player_reg"
+      ],
+      "capabilities": [
+        "inspect",
+        "tournament_audit",
+        "match_audit",
+        "create_tournament",
+        "refresh_tournament"
+      ],
+      "autonomousCapabilities": [
+        "tournament_audit",
+        "match_audit"
+      ],
+      "restrictedOperations": [
+        "create_tournament",
+        "regenerate_deleted_tournament",
+        "delete_tournament"
+      ],
+      "legacyModuleIds": [
+        "tournament_ai",
+        "match_ai"
+      ],
+      "enabled": true,
+      "executionMode": "Owner-Approved",
+      "status": "PAUSED",
+      "healthStatus": "healthy",
+      "lastExecutionAt": "2026-12-05T11:47:43.740Z",
+      "lastResult": "3 finding(s) (0 critical)",
+      "lastDurationMs": 62,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 1,
+      "performanceMetrics": {
+        "totalRuns": 1,
+        "successfulRuns": 1,
+        "failedRuns": 0,
+        "successRatePct": 100,
+        "avgDurationMs": 62,
+        "verifiedFindingsTotal": 3,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": "2026-12-05T11:47:43.740Z"
+      }
+    },
+    "player_reg": {
+      "id": "player_reg",
+      "name": "Player & Registration AI",
+      "role": "Duplicate Free Fire UID detection, UTR reuse scanning & roster verification backlog",
+      "specializationFocus": "Squad Anti-Smurf & Payment Reference Integrity",
+      "systemInstructions": "Scan registrations for duplicate Free Fire UIDs across active squads, highlight reused payment UTRs, and measure pending player verification wait times.",
+      "taskPlannerTemplate": [
+        "Scan normalized FF UIDs per tournament",
+        "Cross-check payment transactionRef reuse",
+        "Rank pending roster verifications by age",
+        "Report anomalies to Tournament & Security AI"
+      ],
+      "allowedTools": [
+        "registration_scanner",
+        "utr_collision_checker",
+        "master_relay"
+      ],
+      "permissionLevel": "READ_ONLY",
+      "dependencies": [
+        "tournament_mgmt"
+      ],
+      "capabilities": [
+        "inspect",
+        "registration_audit",
+        "duplicate_uid_scan"
+      ],
+      "autonomousCapabilities": [
+        "registration_audit",
+        "duplicate_uid_scan"
+      ],
+      "restrictedOperations": [
+        "suspend_player",
+        "modify_wallet"
+      ],
+      "legacyModuleIds": [
+        "registration_ai"
+      ],
+      "enabled": true,
+      "executionMode": "Read-Only",
+      "status": "PAUSED",
+      "healthStatus": "healthy",
+      "lastExecutionAt": null,
+      "lastResult": null,
+      "lastDurationMs": null,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 0,
+      "performanceMetrics": {
+        "totalRuns": 0,
+        "successfulRuns": 0,
+        "failedRuns": 0,
+        "successRatePct": 0,
+        "avgDurationMs": 0,
+        "verifiedFindingsTotal": 0,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": null
+      }
+    },
+    "emergency_response": {
+      "id": "emergency_response",
+      "name": "Emergency Response AI",
+      "role": "Critical incident detection, emergency posture diagnostics & recovery planning",
+      "specializationFocus": "Incident Triage & Fail-Safe Recovery Readiness",
+      "systemInstructions": "Monitor emergency shutdown/lockdown flags, unresolved critical incidents, vault integrity failures, and verified backup readiness; never trigger restores autonomously.",
+      "taskPlannerTemplate": [
+        "Check durable emergency shutdown/lockdown flags",
+        "Count unresolved critical security incidents",
+        "Verify recent signed backup availability",
+        "Hold recovery plans for Owner sign-off"
+      ],
+      "allowedTools": [
+        "emergency_state_reader",
+        "backup_verifier",
+        "master_relay"
+      ],
+      "permissionLevel": "RESTRICTED_OPERATION",
+      "dependencies": [
+        "guardian",
+        "security",
+        "database"
+      ],
+      "capabilities": [
+        "inspect",
+        "emergency_diagnose",
+        "recovery_plan",
+        "backup_restore",
+        "system_restart",
+        "shutdown_change"
+      ],
+      "autonomousCapabilities": [
+        "emergency_diagnose",
+        "recovery_plan"
+      ],
+      "restrictedOperations": [
+        "backup_restore",
+        "db_reset",
+        "shutdown_change",
+        "config_restore",
+        "system_restart"
+      ],
+      "legacyModuleIds": [],
+      "enabled": false,
+      "executionMode": "Restricted",
+      "status": "DISABLED",
+      "healthStatus": "offline",
+      "lastExecutionAt": null,
+      "lastResult": null,
+      "lastDurationMs": null,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 0,
+      "performanceMetrics": {
+        "totalRuns": 0,
+        "successfulRuns": 0,
+        "failedRuns": 0,
+        "successRatePct": 0,
+        "avgDurationMs": 0,
+        "verifiedFindingsTotal": 0,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": null
+      }
+    },
+    "learning": {
+      "id": "learning",
+      "name": "Learning AI",
+      "role": "Cross-department 5-layer memory curation, feedback analysis & procedural playbook optimization",
+      "specializationFocus": "Knowledge Organization & Feedback-Driven Improvement",
+      "systemInstructions": "Curate 5-layer memory across departments, promote verified Research & execution insights into structured Knowledge/Procedural playbooks, and analyze failure feedback strictly within read/memory boundaries.",
+      "taskPlannerTemplate": [
+        "Audit 5-layer memory completeness across departments",
+        "Consolidate execution errors into Feedback lessons",
+        "Distill recurring solutions into Procedural playbooks",
+        "Sync verified topic insights with Master AI"
+      ],
+      "allowedTools": [
+        "layered_memory_reader",
+        "knowledge_curator",
+        "feedback_analyzer",
+        "procedural_writer",
+        "master_relay"
+      ],
+      "permissionLevel": "READ_ONLY",
+      "dependencies": [
+        "research",
+        "analysis",
+        "testing"
+      ],
+      "capabilities": [
+        "inspect",
+        "knowledge_curation",
+        "feedback_analysis",
+        "procedural_distillation",
+        "memory_audit"
+      ],
+      "autonomousCapabilities": [
+        "knowledge_curation",
+        "feedback_analysis",
+        "memory_audit"
+      ],
+      "restrictedOperations": [
+        "mutate_db",
+        "edit_firestore_rules",
+        "modify_owner_policy",
+        "delete_audit_history"
+      ],
+      "legacyModuleIds": [],
+      "enabled": true,
+      "executionMode": "Read-Only",
+      "status": "PAUSED",
+      "healthStatus": "healthy",
+      "lastExecutionAt": null,
+      "lastResult": null,
+      "lastDurationMs": null,
+      "currentTaskId": null,
+      "pendingTaskCount": 0,
+      "pendingTasks": 0,
+      "errorCount": 0,
+      "errorsCount": 0,
+      "executionsCount": 0,
+      "performanceMetrics": {
+        "totalRuns": 0,
+        "successfulRuns": 0,
+        "failedRuns": 0,
+        "successRatePct": 0,
+        "avgDurationMs": 0,
+        "verifiedFindingsTotal": 0,
+        "testsPassedCount": 0,
+        "testsFailedCount": 0,
+        "lastErrorAt": null,
+        "lastErrorMessage": null,
+        "measuredAt": null
+      }
+    }
+  },
+  "configHistory": [
+    {
+      "version": 7,
+      "createdAt": "2026-12-07T09:01:05.570Z",
+      "actor": "mishraravish135@gmail.com",
+      "reason": "Global AI Switch set to OFF",
+      "globalAutonomousAi": false,
+      "automations": {
+        "autoRecovery": false,
+        "autoBackupRestore": false,
+        "autoRepair": false,
+        "autoConfigRestore": false,
+        "autoTournamentGen": false,
+        "autoTournamentRefresh": false,
+        "backgroundAiTasks": false,
+        "scheduledAiExecution": false,
+        "autoDbSync": false,
+        "autoMaintenance": false,
+        "aiTriggeredRestart": false
+      },
+      "departmentEnabledMap": {
+        "guardian": false,
+        "security": false,
+        "bug_detection": false,
+        "auto_repair": false,
+        "system_monitoring": false,
+        "database": false,
+        "research": false,
+        "analysis": false,
+        "development": false,
+        "testing": false,
+        "tournament_mgmt": true,
+        "player_reg": true,
+        "emergency_response": false,
+        "learning": true
+      },
+      "modelEngineProvider": "local-deterministic",
+      "isOwnerApprovedLocked": false,
+      "approvedBy": null,
+      "approvedAt": null,
+      "configHash": "",
+      "rejectedModificationsCount": 0,
+      "isManualHumanEdit": false
+    },
+    {
+      "version": 6,
+      "createdAt": "2026-12-07T08:45:16.784Z",
+      "actor": "mishraravish135@gmail.com",
+      "reason": "Global AI Switch set to OFF",
+      "globalAutonomousAi": false,
+      "automations": {
+        "autoRecovery": false,
+        "autoBackupRestore": false,
+        "autoRepair": false,
+        "autoConfigRestore": false,
+        "autoTournamentGen": false,
+        "autoTournamentRefresh": false,
+        "backgroundAiTasks": false,
+        "scheduledAiExecution": false,
+        "autoDbSync": false,
+        "autoMaintenance": false,
+        "aiTriggeredRestart": false
+      },
+      "departmentEnabledMap": {
+        "guardian": false,
+        "security": false,
+        "bug_detection": false,
+        "auto_repair": false,
+        "system_monitoring": false,
+        "database": false,
+        "research": false,
+        "analysis": false,
+        "development": false,
+        "testing": false,
+        "tournament_mgmt": true,
+        "player_reg": true,
+        "emergency_response": false,
+        "learning": true
+      },
+      "modelEngineProvider": "local-deterministic",
+      "isOwnerApprovedLocked": false,
+      "approvedBy": null,
+      "approvedAt": null,
+      "configHash": "",
+      "rejectedModificationsCount": 0,
+      "isManualHumanEdit": false
+    },
+    {
+      "version": 5,
+      "createdAt": "2026-12-07T08:43:21.895Z",
+      "actor": "mishraravish135@gmail.com",
+      "reason": "Global AI Switch set to OFF",
+      "globalAutonomousAi": false,
+      "automations": {
+        "autoRecovery": false,
+        "autoBackupRestore": false,
+        "autoRepair": false,
+        "autoConfigRestore": false,
+        "autoTournamentGen": false,
+        "autoTournamentRefresh": false,
+        "backgroundAiTasks": false,
+        "scheduledAiExecution": false,
+        "autoDbSync": false,
+        "autoMaintenance": false,
+        "aiTriggeredRestart": false
+      },
+      "departmentEnabledMap": {
+        "guardian": false,
+        "security": false,
+        "bug_detection": false,
+        "auto_repair": false,
+        "system_monitoring": false,
+        "database": false,
+        "research": false,
+        "analysis": false,
+        "development": false,
+        "testing": false,
+        "tournament_mgmt": true,
+        "player_reg": true,
+        "emergency_response": false,
+        "learning": true
+      },
+      "modelEngineProvider": "local-deterministic",
+      "isOwnerApprovedLocked": false,
+      "approvedBy": null,
+      "approvedAt": null,
+      "configHash": "",
+      "rejectedModificationsCount": 0,
+      "isManualHumanEdit": false
+    },
+    {
+      "version": 4,
+      "createdAt": "2026-12-06T09:49:16.794Z",
+      "actor": "mishraravish135@gmail.com",
+      "reason": "Global AI Switch set to OFF",
+      "globalAutonomousAi": false,
+      "automations": {
+        "autoRecovery": false,
+        "autoBackupRestore": false,
+        "autoRepair": false,
+        "autoConfigRestore": false,
+        "autoTournamentGen": false,
+        "autoTournamentRefresh": false,
+        "backgroundAiTasks": false,
+        "scheduledAiExecution": false,
+        "autoDbSync": false,
+        "autoMaintenance": false,
+        "aiTriggeredRestart": false
+      },
+      "departmentEnabledMap": {
+        "guardian": false,
+        "security": false,
+        "bug_detection": false,
+        "auto_repair": false,
+        "system_monitoring": false,
+        "database": false,
+        "research": false,
+        "analysis": false,
+        "development": false,
+        "testing": false,
+        "tournament_mgmt": true,
+        "player_reg": true,
+        "emergency_response": false,
+        "learning": true
+      },
+      "modelEngineProvider": "local-deterministic",
+      "isOwnerApprovedLocked": false,
+      "approvedBy": null,
+      "approvedAt": null,
+      "configHash": "",
+      "rejectedModificationsCount": 0,
+      "isManualHumanEdit": false
+    },
+    {
+      "version": 3,
+      "createdAt": "2026-12-06T09:48:16.447Z",
+      "actor": "mishraravish135@gmail.com",
+      "reason": "Global AI Switch set to OFF",
+      "globalAutonomousAi": false,
+      "automations": {
+        "autoRecovery": false,
+        "autoBackupRestore": false,
+        "autoRepair": false,
+        "autoConfigRestore": false,
+        "autoTournamentGen": false,
+        "autoTournamentRefresh": false,
+        "backgroundAiTasks": false,
+        "scheduledAiExecution": false,
+        "autoDbSync": false,
+        "autoMaintenance": false,
+        "aiTriggeredRestart": false
+      },
+      "departmentEnabledMap": {
+        "guardian": false,
+        "security": false,
+        "bug_detection": false,
+        "auto_repair": false,
+        "system_monitoring": false,
+        "database": false,
+        "research": false,
+        "analysis": false,
+        "development": false,
+        "testing": false,
+        "tournament_mgmt": true,
+        "player_reg": true,
+        "emergency_response": false,
+        "learning": true
+      },
+      "modelEngineProvider": "local-deterministic",
+      "isOwnerApprovedLocked": false,
+      "approvedBy": null,
+      "approvedAt": null,
+      "configHash": "",
+      "rejectedModificationsCount": 0,
+      "isManualHumanEdit": false
+    },
+    {
+      "version": 2,
+      "createdAt": "2026-12-06T09:44:19.092Z",
+      "actor": "mishraravish135@gmail.com",
+      "reason": "Global AI Switch set to OFF",
+      "globalAutonomousAi": false,
+      "automations": {
+        "autoRecovery": false,
+        "autoBackupRestore": false,
+        "autoRepair": false,
+        "autoConfigRestore": false,
+        "autoTournamentGen": false,
+        "autoTournamentRefresh": false,
+        "backgroundAiTasks": false,
+        "scheduledAiExecution": false,
+        "autoDbSync": false,
+        "autoMaintenance": false,
+        "aiTriggeredRestart": false
+      },
+      "departmentEnabledMap": {
+        "guardian": false,
+        "security": false,
+        "bug_detection": false,
+        "auto_repair": false,
+        "system_monitoring": false,
+        "database": false,
+        "research": false,
+        "analysis": false,
+        "development": false,
+        "testing": false,
+        "tournament_mgmt": true,
+        "player_reg": true,
+        "emergency_response": false,
+        "learning": true
+      },
+      "modelEngineProvider": "local-deterministic",
+      "isOwnerApprovedLocked": false,
+      "approvedBy": null,
+      "approvedAt": null,
+      "configHash": "",
+      "rejectedModificationsCount": 0,
+      "isManualHumanEdit": false
+    },
+    {
+      "version": 1,
+      "createdAt": "2026-12-05T11:47:42.783Z",
+      "actor": "system_default",
+      "reason": "Safe fail-closed boot defaults (Global AI OFF, all automations OFF)",
+      "globalAutonomousAi": false,
+      "automations": {
+        "autoRecovery": false,
+        "autoBackupRestore": false,
+        "autoRepair": false,
+        "autoConfigRestore": false,
+        "autoTournamentGen": false,
+        "autoTournamentRefresh": false,
+        "backgroundAiTasks": false,
+        "scheduledAiExecution": false,
+        "autoDbSync": false,
+        "autoMaintenance": false,
+        "aiTriggeredRestart": false
+      },
+      "departmentEnabledMap": {
+        "guardian": false,
+        "security": false,
+        "bug_detection": false,
+        "auto_repair": false,
+        "system_monitoring": false,
+        "database": false,
+        "research": false,
+        "analysis": false,
+        "development": false,
+        "testing": false,
+        "tournament_mgmt": true,
+        "player_reg": true,
+        "emergency_response": false,
+        "learning": true
+      },
+      "modelEngineProvider": "local-deterministic"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aictrl_1cf3f4a28495",
+      "timestamp": "2026-12-07T09:01:05.570Z",
+      "actor": "mishraravish135@gmail.com",
+      "actorRole": "owner",
+      "moduleId": "global_ai",
+      "previousState": "OFF",
+      "newState": "OFF",
+      "action": "GLOBAL_AI_SWITCH",
+      "taskId": null,
+      "approvalStatus": "approved",
+      "decision": "CONFIG_UPDATED",
+      "executionResult": "Global Autonomous AI is now OFF",
+      "failureReason": null
+    },
+    {
+      "id": "aictrl_1907f748feae",
+      "timestamp": "2026-12-07T08:45:16.785Z",
+      "actor": "mishraravish135@gmail.com",
+      "actorRole": "owner",
+      "moduleId": "global_ai",
+      "previousState": "OFF",
+      "newState": "OFF",
+      "action": "GLOBAL_AI_SWITCH",
+      "taskId": null,
+      "approvalStatus": "approved",
+      "decision": "CONFIG_UPDATED",
+      "executionResult": "Global Autonomous AI is now OFF",
+      "failureReason": null
+    },
+    {
+      "id": "aictrl_8d1d8ea65a65",
+      "timestamp": "2026-12-07T08:43:21.895Z",
+      "actor": "mishraravish135@gmail.com",
+      "actorRole": "owner",
+      "moduleId": "global_ai",
+      "previousState": "OFF",
+      "newState": "OFF",
+      "action": "GLOBAL_AI_SWITCH",
+      "taskId": null,
+      "approvalStatus": "approved",
+      "decision": "CONFIG_UPDATED",
+      "executionResult": "Global Autonomous AI is now OFF",
+      "failureReason": null
+    },
+    {
+      "id": "aictrl_5f7988a0d05f",
+      "timestamp": "2026-12-06T09:49:16.795Z",
+      "actor": "mishraravish135@gmail.com",
+      "actorRole": "owner",
+      "moduleId": "global_ai",
+      "previousState": "OFF",
+      "newState": "OFF",
+      "action": "GLOBAL_AI_SWITCH",
+      "taskId": null,
+      "approvalStatus": "approved",
+      "decision": "CONFIG_UPDATED",
+      "executionResult": "Global Autonomous AI is now OFF",
+      "failureReason": null
+    },
+    {
+      "id": "aictrl_14109695037f",
+      "timestamp": "2026-12-06T09:48:16.448Z",
+      "actor": "mishraravish135@gmail.com",
+      "actorRole": "owner",
+      "moduleId": "global_ai",
+      "previousState": "OFF",
+      "newState": "OFF",
+      "action": "GLOBAL_AI_SWITCH",
+      "taskId": null,
+      "approvalStatus": "approved",
+      "decision": "CONFIG_UPDATED",
+      "executionResult": "Global Autonomous AI is now OFF",
+      "failureReason": null
+    },
+    {
+      "id": "aictrl_785a1624ed2c",
+      "timestamp": "2026-12-06T09:44:19.093Z",
+      "actor": "mishraravish135@gmail.com",
+      "actorRole": "owner",
+      "moduleId": "global_ai",
+      "previousState": "OFF",
+      "newState": "OFF",
+      "action": "GLOBAL_AI_SWITCH",
+      "taskId": null,
+      "approvalStatus": "approved",
+      "decision": "CONFIG_UPDATED",
+      "executionResult": "Global Autonomous AI is now OFF",
+      "failureReason": null
+    },
+    {
+      "id": "aictrl_1ff96449c022",
+      "timestamp": "2026-12-05T11:47:43.677Z",
+      "actor": "owner.ai.ctrl.1796471262856@booyah.test",
+      "actorRole": "owner",
+      "moduleId": "tournament_mgmt",
+      "previousState": "global=OFF,dept=ON",
+      "newState": "PERMITTED",
+      "action": "inspect (manual_readonly)",
+      "taskId": null,
+      "approvalStatus": "not_required",
+      "decision": "PERMITTED",
+      "executionResult": "PERMITTED",
+      "failureReason": null
+    },
+    {
+      "id": "aictrl_779af951b8de",
+      "timestamp": "2026-12-05T11:47:43.669Z",
+      "actor": "owner.ai.ctrl.1796471262856@booyah.test",
+      "actorRole": "owner",
+      "moduleId": "system_monitoring",
+      "previousState": "global=OFF,dept=OFF",
+      "newState": "BLOCKED",
+      "action": "scheduled_tick (scheduled)",
+      "taskId": null,
+      "approvalStatus": "rejected",
+      "decision": "BLOCKED",
+      "executionResult": "BLOCKED",
+      "failureReason": "Global Autonomous AI Switch is OFF — all autonomous, scheduled, background, and recovery operations are blocked."
+    },
+    {
+      "id": "aictrl_b980bf62ce0d",
+      "timestamp": "2026-12-05T11:47:43.545Z",
+      "actor": "owner.ai.ctrl.1796471262856@booyah.test",
+      "actorRole": "owner",
+      "moduleId": "system_monitoring",
+      "previousState": "global=OFF,dept=OFF",
+      "newState": "BLOCKED",
+      "action": "scheduled_tick (scheduled)",
+      "taskId": null,
+      "approvalStatus": "rejected",
+      "decision": "BLOCKED",
+      "executionResult": "BLOCKED",
+      "failureReason": "Global Autonomous AI Switch is OFF — all autonomous, scheduled, background, and recovery operations are blocked."
+    },
+    {
+      "id": "aictrl_1e831b3e0210",
+      "timestamp": "2026-12-05T11:47:43.495Z",
+      "actor": "owner.ai.ctrl.1796471262856@booyah.test",
+      "actorRole": "owner",
+      "moduleId": "tournament_mgmt",
+      "previousState": "global=OFF,dept=ON",
+      "newState": "BLOCKED",
+      "action": "inspect (autonomous)",
+      "taskId": null,
+      "approvalStatus": "rejected",
+      "decision": "BLOCKED",
+      "executionResult": "BLOCKED",
+      "failureReason": "Global Autonomous AI Switch is OFF — all autonomous, scheduled, background, and recovery operations are blocked."
+    },
+    {
+      "id": "aictrl_92c0e88b5407",
+      "timestamp": "2026-12-05T11:47:43.483Z",
+      "actor": "rogue_ai",
+      "actorRole": "ai",
+      "moduleId": "auto_repair",
+      "previousState": "OFF",
+      "newState": "BLOCKED",
+      "action": "setDepartmentEnabled(auto_repair, true)",
+      "taskId": null,
+      "approvalStatus": "rejected",
+      "decision": "BLOCKED",
+      "executionResult": "BLOCKED",
+      "failureReason": "Disabled AI modules or unauthorized actors cannot change module ON/OFF state."
+    },
+    {
+      "id": "aictrl_2caa564f62fc",
+      "timestamp": "2026-12-05T11:47:43.482Z",
+      "actor": "rogue_ai",
+      "actorRole": "ai",
+      "moduleId": "autoRecovery",
+      "previousState": "auto=false",
+      "newState": "BLOCKED",
+      "action": "setAutomationControl(autoRecovery, true)",
+      "taskId": null,
+      "approvalStatus": "rejected",
+      "decision": "BLOCKED",
+      "executionResult": "BLOCKED",
+      "failureReason": "Only the verified Project Owner may toggle automation controls."
+    },
+    {
+      "id": "aictrl_3a5475011f19",
+      "timestamp": "2026-12-05T11:47:43.481Z",
+      "actor": "rogue_ai",
+      "actorRole": "ai",
+      "moduleId": "global_ai",
+      "previousState": "global=false",
+      "newState": "BLOCKED",
+      "action": "setGlobalAutonomousAi(true)",
+      "taskId": null,
+      "approvalStatus": "rejected",
+      "decision": "BLOCKED",
+      "executionResult": "BLOCKED",
+      "failureReason": "Only the verified Project Owner may toggle the Global AI Master Switch."
+    }
+  ]
+}

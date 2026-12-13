@@ -1,0 +1,22 @@
+{
+  "departmentId": "guardian",
+  "updatedAt": "2026-11-25T07:58:39.806Z",
+  "entryCount": 1,
+  "sizeBytes": 351,
+  "integrityHash": "3c5c309619e3fb0fd99c80be9f8e8995a1abe031b65e413229f075ce6e2fc92c",
+  "entries": [
+    {
+      "id": "mem_96bc08206421",
+      "key": "guardian_briefing_2026-11-25",
+      "summary": "Code / Config Modification Detected (6 file(s)) (2 finding(s))",
+      "data": {
+        "overallPosture": "Critical Alert",
+        "vaultStatus": "healthy",
+        "auditChainStatus": "ACTIVE_VERIFIED_LEGACY_UNVERIFIABLE",
+        "integrityDriftCount": 6
+      },
+      "recordedAt": "2026-11-25T07:58:39.806Z",
+      "accuracyTag": "anomaly"
+    }
+  ]
+}

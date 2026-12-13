@@ -1,0 +1,3575 @@
+{
+  "departmentId": "analysis",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-06T09:49:21.026Z",
+  "entryCount": 105,
+  "sizeBytes": 49735,
+  "integrityHash": "5ec6a98d49c4f314201717ae9acb15f1941737afeaa80b79909a482615ef446d",
+  "entries": [
+    {
+      "id": "mem_6e8e26561657",
+      "key": "query_1796550561024",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796550560705@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-06T09:49:21.026Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796550560705@booyah.test"
+    },
+    {
+      "id": "mem_ed2dc97ed410",
+      "key": "query_1796550500942",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796550500649@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-06T09:48:20.944Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796550500649@booyah.test"
+    },
+    {
+      "id": "mem_c9a0197865cb",
+      "key": "query_1796550269122",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796550268822@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-06T09:44:29.125Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796550268822@booyah.test"
+    },
+    {
+      "id": "mem_92034e186996",
+      "key": "query_1796545732486",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796545732183@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-06T08:28:52.489Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796545732183@booyah.test"
+    },
+    {
+      "id": "mem_fc34a9c06019",
+      "key": "relay_alert_relay_c18799035e71",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_c18799035e71",
+        "missionId": "msn_relay_loop",
+        "taskId": "msn_relay_loop",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-06T08:28:39.978Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_c18799035e71",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_dbb7ea754ef5",
+      "key": "relay_alert_relay_287fcc945aa8",
+      "summary": "Bodyguard Relay [Rejected] system_monitoring -> guardian: Relay rejected: department disabled (sender=system_monitoring:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_287fcc945aa8",
+        "missionId": "scan_system_monitoring",
+        "taskId": "scan_system_monitoring_1796545719817",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-06T08:28:39.819Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_287fcc945aa8",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_776802732620",
+      "key": "relay_alert_relay_0158f736a217",
+      "summary": "Bodyguard Relay [Rejected] emergency_response -> guardian: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_0158f736a217",
+        "missionId": "scan_emergency_response",
+        "taskId": "scan_emergency_response_1796545719356",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-06T08:28:39.359Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_0158f736a217",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_f6a583492bb2",
+      "key": "relay_alert_relay_b9168475fffd",
+      "summary": "Bodyguard Relay [Rejected] testing -> guardian: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_b9168475fffd",
+        "missionId": "scan_testing",
+        "taskId": "scan_testing_1796545719310",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-06T08:28:39.312Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_b9168475fffd",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_abba7bc9ba2d",
+      "key": "relay_alert_relay_99f5ca330ba8",
+      "summary": "Bodyguard Relay [Rejected] database -> guardian: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_99f5ca330ba8",
+        "missionId": "scan_database",
+        "taskId": "scan_database_1796545719256",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-06T08:28:39.258Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_99f5ca330ba8",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_6ec21013efd8",
+      "key": "relay_alert_relay_b137b1beb81e",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_b137b1beb81e",
+        "missionId": "scan_security",
+        "taskId": "scan_security_1796545719198",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-06T08:28:39.201Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_b137b1beb81e",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_c378907c43e8",
+      "key": "relay_alert_relay_efc9348d4fac",
+      "summary": "Bodyguard Relay [Rejected] emergency_response -> master_ai: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_efc9348d4fac",
+        "missionId": "msn_01caf3d7d334",
+        "taskId": "msn_01caf3d7d334_step_4",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-06T08:28:39.016Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_efc9348d4fac",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_52153d9df3f4",
+      "key": "relay_alert_relay_9a74c27264b0",
+      "summary": "Bodyguard Relay [Rejected] testing -> master_ai: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_9a74c27264b0",
+        "missionId": "msn_01caf3d7d334",
+        "taskId": "msn_01caf3d7d334_step_3",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-06T08:28:38.985Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_9a74c27264b0",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_2a4c625b3da1",
+      "key": "relay_alert_relay_356d0a170b93",
+      "summary": "Bodyguard Relay [Rejected] database -> master_ai: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_356d0a170b93",
+        "missionId": "msn_01caf3d7d334",
+        "taskId": "msn_01caf3d7d334_step_2",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-06T08:28:38.937Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_356d0a170b93",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_789d29e7b1c3",
+      "key": "relay_alert_relay_066454d2cc7a",
+      "summary": "Bodyguard Relay [Rejected] security -> master_ai: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_066454d2cc7a",
+        "missionId": "msn_01caf3d7d334",
+        "taskId": "msn_01caf3d7d334_step_1",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-06T08:28:38.899Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_066454d2cc7a",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_cacc127fbb8d",
+      "key": "query_1796545718844",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1796545717148@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-06T08:28:38.847Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796545717148@booyah.test"
+    },
+    {
+      "id": "mem_fe17beef5123",
+      "key": "relay_alert_relay_ab6515770896",
+      "summary": "Bodyguard Relay [Rejected] tournament_mgmt -> guardian: Relay rejected: department disabled (sender=tournament_mgmt:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_ab6515770896",
+        "missionId": "scan_tournament_mgmt",
+        "taskId": "scan_tournament_mgmt_1796545717994",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-06T08:28:37.997Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_ab6515770896",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_f600b2208f05",
+      "key": "query_1796545674809",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796545674559@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-06T08:27:54.811Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796545674559@booyah.test"
+    },
+    {
+      "id": "mem_e74104746a87",
+      "key": "relay_alert_relay_541fb6190d8d",
+      "summary": "Bodyguard Relay [Rejected] tournament_mgmt -> guardian: Relay rejected: department disabled (sender=tournament_mgmt:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_541fb6190d8d",
+        "missionId": "scan_tournament_mgmt",
+        "taskId": "scan_tournament_mgmt_1796471263751",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-05T11:47:43.754Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_541fb6190d8d",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_d065917a502c",
+      "key": "query_1796471221910",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796471221610@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-05T11:47:01.912Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796471221610@booyah.test"
+    },
+    {
+      "id": "mem_cb9160423e26",
+      "key": "query_1796465786019",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796465785752@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-05T10:16:26.021Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796465785752@booyah.test"
+    },
+    {
+      "id": "mem_5d4425e92c8b",
+      "key": "query_1796464619726",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796464619483@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-05T09:56:59.728Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796464619483@booyah.test"
+    },
+    {
+      "id": "mem_d4db8d862726",
+      "key": "relay_alert_relay_4f52c5c9d6d2",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_4f52c5c9d6d2",
+        "missionId": "msn_relay_loop",
+        "taskId": "msn_relay_loop",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T16:04:04.791Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_4f52c5c9d6d2",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_898b4c61222f",
+      "key": "relay_alert_relay_d5c46a8902f8",
+      "summary": "Bodyguard Relay [Rejected] system_monitoring -> guardian: Relay rejected: department disabled (sender=system_monitoring:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_d5c46a8902f8",
+        "missionId": "scan_system_monitoring",
+        "taskId": "scan_system_monitoring_1796313844675",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T16:04:04.677Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_d5c46a8902f8",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_9b2d177f8a8e",
+      "key": "relay_alert_relay_b67d3c9bf795",
+      "summary": "Bodyguard Relay [Rejected] emergency_response -> guardian: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_b67d3c9bf795",
+        "missionId": "scan_emergency_response",
+        "taskId": "scan_emergency_response_1796313844251",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T16:04:04.253Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_b67d3c9bf795",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_de6c07f70bfa",
+      "key": "relay_alert_relay_476cccc5046f",
+      "summary": "Bodyguard Relay [Rejected] testing -> guardian: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_476cccc5046f",
+        "missionId": "scan_testing",
+        "taskId": "scan_testing_1796313844204",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T16:04:04.206Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_476cccc5046f",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_232b82213c3a",
+      "key": "relay_alert_relay_03b021e6ec46",
+      "summary": "Bodyguard Relay [Rejected] database -> guardian: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_03b021e6ec46",
+        "missionId": "scan_database",
+        "taskId": "scan_database_1796313844152",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T16:04:04.154Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_03b021e6ec46",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_26fb43a15046",
+      "key": "relay_alert_relay_9ff5101c402d",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_9ff5101c402d",
+        "missionId": "scan_security",
+        "taskId": "scan_security_1796313844114",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T16:04:04.116Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_9ff5101c402d",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_ab22769c9197",
+      "key": "relay_alert_relay_c565685503a2",
+      "summary": "Bodyguard Relay [Rejected] emergency_response -> master_ai: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_c565685503a2",
+        "missionId": "msn_7521163354f0",
+        "taskId": "msn_7521163354f0_step_4",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T16:04:03.963Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_c565685503a2",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_7a3475e6e3d1",
+      "key": "relay_alert_relay_dbafa636fbf3",
+      "summary": "Bodyguard Relay [Rejected] testing -> master_ai: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_dbafa636fbf3",
+        "missionId": "msn_7521163354f0",
+        "taskId": "msn_7521163354f0_step_3",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T16:04:03.936Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_dbafa636fbf3",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_4477754609aa",
+      "key": "relay_alert_relay_74348bf77ab3",
+      "summary": "Bodyguard Relay [Rejected] database -> master_ai: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_74348bf77ab3",
+        "missionId": "msn_7521163354f0",
+        "taskId": "msn_7521163354f0_step_2",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T16:04:03.908Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_74348bf77ab3",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_c38b2ad5ebbd",
+      "key": "relay_alert_relay_009afdea69ba",
+      "summary": "Bodyguard Relay [Rejected] security -> master_ai: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_009afdea69ba",
+        "missionId": "msn_7521163354f0",
+        "taskId": "msn_7521163354f0_step_1",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T16:04:03.882Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_009afdea69ba",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_c613b26a9095",
+      "key": "query_1796313843840",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1796313842885@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-03T16:04:03.841Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796313842885@booyah.test"
+    },
+    {
+      "id": "mem_86b9f4abfe51",
+      "key": "relay_alert_relay_f1f5c2f3a422",
+      "summary": "Bodyguard Relay [Rejected] tournament_mgmt -> guardian: Relay rejected: department disabled (sender=tournament_mgmt:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_f1f5c2f3a422",
+        "missionId": "scan_tournament_mgmt",
+        "taskId": "scan_tournament_mgmt_1796313843316",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T16:04:03.319Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_f1f5c2f3a422",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_54114669fa68",
+      "key": "query_1796313180073",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796313179798@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-03T15:53:00.075Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796313179798@booyah.test"
+    },
+    {
+      "id": "mem_fb4fbba94071",
+      "key": "relay_alert_relay_d24a1647c1cb",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_d24a1647c1cb",
+        "missionId": "msn_relay_loop",
+        "taskId": "msn_relay_loop",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T15:52:49.433Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_d24a1647c1cb",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_a72fc28fd01e",
+      "key": "relay_alert_relay_dbffcad8254f",
+      "summary": "Bodyguard Relay [Rejected] system_monitoring -> guardian: Relay rejected: department disabled (sender=system_monitoring:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_dbffcad8254f",
+        "missionId": "scan_system_monitoring",
+        "taskId": "scan_system_monitoring_1796313169304",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T15:52:49.307Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_dbffcad8254f",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_52c3e862628d",
+      "key": "relay_alert_relay_7c585442dbc6",
+      "summary": "Bodyguard Relay [Rejected] emergency_response -> guardian: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_7c585442dbc6",
+        "missionId": "scan_emergency_response",
+        "taskId": "scan_emergency_response_1796313168922",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T15:52:48.924Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_7c585442dbc6",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_a7aa10a316ca",
+      "key": "relay_alert_relay_57737e6788ea",
+      "summary": "Bodyguard Relay [Rejected] testing -> guardian: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_57737e6788ea",
+        "missionId": "scan_testing",
+        "taskId": "scan_testing_1796313168883",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T15:52:48.885Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_57737e6788ea",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_0ea1a07ec597",
+      "key": "relay_alert_relay_c26e88a18fba",
+      "summary": "Bodyguard Relay [Rejected] database -> guardian: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_c26e88a18fba",
+        "missionId": "scan_database",
+        "taskId": "scan_database_1796313168849",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T15:52:48.850Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_c26e88a18fba",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_7495b016a404",
+      "key": "relay_alert_relay_ca76bd0b578c",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_ca76bd0b578c",
+        "missionId": "scan_security",
+        "taskId": "scan_security_1796313168811",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T15:52:48.813Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_ca76bd0b578c",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_4c6fda5ea268",
+      "key": "relay_alert_relay_e231dfc2c687",
+      "summary": "Bodyguard Relay [Rejected] emergency_response -> master_ai: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_e231dfc2c687",
+        "missionId": "msn_21a849b08f00",
+        "taskId": "msn_21a849b08f00_step_4",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T15:52:48.672Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_e231dfc2c687",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_a1da9732545e",
+      "key": "relay_alert_relay_b39afb7a01a7",
+      "summary": "Bodyguard Relay [Rejected] testing -> master_ai: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_b39afb7a01a7",
+        "missionId": "msn_21a849b08f00",
+        "taskId": "msn_21a849b08f00_step_3",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T15:52:48.641Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_b39afb7a01a7",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_0cc91587c1d9",
+      "key": "relay_alert_relay_1febb8686161",
+      "summary": "Bodyguard Relay [Rejected] database -> master_ai: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_1febb8686161",
+        "missionId": "msn_21a849b08f00",
+        "taskId": "msn_21a849b08f00_step_2",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T15:52:48.616Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_1febb8686161",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_ae03394bc1eb",
+      "key": "relay_alert_relay_9613b241938d",
+      "summary": "Bodyguard Relay [Rejected] security -> master_ai: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_9613b241938d",
+        "missionId": "msn_21a849b08f00",
+        "taskId": "msn_21a849b08f00_step_1",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T15:52:48.586Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_9613b241938d",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_19afa8aa75aa",
+      "key": "query_1796313168548",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1796313167644@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-03T15:52:48.550Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796313167644@booyah.test"
+    },
+    {
+      "id": "mem_899e0fff9a4c",
+      "key": "relay_alert_relay_e642acced255",
+      "summary": "Bodyguard Relay [Rejected] tournament_mgmt -> guardian: Relay rejected: department disabled (sender=tournament_mgmt:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_e642acced255",
+        "missionId": "scan_tournament_mgmt",
+        "taskId": "scan_tournament_mgmt_1796313168040",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-03T15:52:48.043Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_e642acced255",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_d86f11d33ccd",
+      "key": "query_1796138482248",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796138482011@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-01T15:21:22.250Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796138482011@booyah.test"
+    },
+    {
+      "id": "mem_456a1ea32b4e",
+      "key": "relay_alert_relay_ba8f7785bd3b",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_ba8f7785bd3b",
+        "missionId": "msn_relay_loop",
+        "taskId": "msn_relay_loop",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:21:14.503Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_ba8f7785bd3b",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_ca17988fd92a",
+      "key": "relay_alert_relay_0c69c509d1ce",
+      "summary": "Bodyguard Relay [Rejected] system_monitoring -> guardian: Relay rejected: department disabled (sender=system_monitoring:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_0c69c509d1ce",
+        "missionId": "scan_system_monitoring",
+        "taskId": "scan_system_monitoring_1796138474426",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:21:14.427Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_0c69c509d1ce",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_41a16f9f9280",
+      "key": "relay_alert_relay_3c80d6f61356",
+      "summary": "Bodyguard Relay [Rejected] emergency_response -> guardian: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_3c80d6f61356",
+        "missionId": "scan_emergency_response",
+        "taskId": "scan_emergency_response_1796138474150",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:21:14.152Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_3c80d6f61356",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_440142c13fd9",
+      "key": "relay_alert_relay_1a1248ab73f7",
+      "summary": "Bodyguard Relay [Rejected] testing -> guardian: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_1a1248ab73f7",
+        "missionId": "scan_testing",
+        "taskId": "scan_testing_1796138474117",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:21:14.118Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_1a1248ab73f7",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_1963208b4d1a",
+      "key": "relay_alert_relay_fa498726fce9",
+      "summary": "Bodyguard Relay [Rejected] database -> guardian: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_fa498726fce9",
+        "missionId": "scan_database",
+        "taskId": "scan_database_1796138474091",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:21:14.092Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_fa498726fce9",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_f51a6e48beaf",
+      "key": "relay_alert_relay_e4a821af5952",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_e4a821af5952",
+        "missionId": "scan_security",
+        "taskId": "scan_security_1796138474064",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:21:14.065Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_e4a821af5952",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_ef2d359e736d",
+      "key": "relay_alert_relay_dc46234132a8",
+      "summary": "Bodyguard Relay [Rejected] emergency_response -> master_ai: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_dc46234132a8",
+        "missionId": "msn_5357ac31c490",
+        "taskId": "msn_5357ac31c490_step_4",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:21:13.960Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_dc46234132a8",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_31ab475b7784",
+      "key": "relay_alert_relay_f0be040f7f1e",
+      "summary": "Bodyguard Relay [Rejected] testing -> master_ai: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_f0be040f7f1e",
+        "missionId": "msn_5357ac31c490",
+        "taskId": "msn_5357ac31c490_step_3",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:21:13.940Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_f0be040f7f1e",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_ef06845c38f4",
+      "key": "relay_alert_relay_00d708246751",
+      "summary": "Bodyguard Relay [Rejected] database -> master_ai: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_00d708246751",
+        "missionId": "msn_5357ac31c490",
+        "taskId": "msn_5357ac31c490_step_2",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:21:13.921Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_00d708246751",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_4451e0534e45",
+      "key": "relay_alert_relay_fae1992ba3ab",
+      "summary": "Bodyguard Relay [Rejected] security -> master_ai: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_fae1992ba3ab",
+        "missionId": "msn_5357ac31c490",
+        "taskId": "msn_5357ac31c490_step_1",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:21:13.900Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_fae1992ba3ab",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_066da827e0cc",
+      "key": "query_1796138473871",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1796138473231@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-01T15:21:13.872Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796138473231@booyah.test"
+    },
+    {
+      "id": "mem_84899fc7c6c1",
+      "key": "relay_alert_relay_5e1570cb78b6",
+      "summary": "Bodyguard Relay [Rejected] tournament_mgmt -> guardian: Relay rejected: department disabled (sender=tournament_mgmt:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_5e1570cb78b6",
+        "missionId": "scan_tournament_mgmt",
+        "taskId": "scan_tournament_mgmt_1796138473532",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:21:13.534Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_5e1570cb78b6",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_168429ccc44d",
+      "key": "query_1796138220358",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796138220141@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-01T15:17:00.359Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796138220141@booyah.test"
+    },
+    {
+      "id": "mem_0e43c6fd0eec",
+      "key": "relay_alert_relay_6cbf7d589e9b",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_6cbf7d589e9b",
+        "missionId": "msn_relay_loop",
+        "taskId": "msn_relay_loop",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:16:52.572Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_6cbf7d589e9b",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_23bd83931174",
+      "key": "relay_alert_relay_1b8978826d0f",
+      "summary": "Bodyguard Relay [Rejected] system_monitoring -> guardian: Relay rejected: department disabled (sender=system_monitoring:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_1b8978826d0f",
+        "missionId": "scan_system_monitoring",
+        "taskId": "scan_system_monitoring_1796138212475",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:16:52.476Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_1b8978826d0f",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_98e8b4d6a07a",
+      "key": "relay_alert_relay_806a7cdaf492",
+      "summary": "Bodyguard Relay [Rejected] emergency_response -> guardian: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_806a7cdaf492",
+        "missionId": "scan_emergency_response",
+        "taskId": "scan_emergency_response_1796138212163",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:16:52.164Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_806a7cdaf492",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_72a56da7ba3a",
+      "key": "relay_alert_relay_7677def74cab",
+      "summary": "Bodyguard Relay [Rejected] testing -> guardian: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_7677def74cab",
+        "missionId": "scan_testing",
+        "taskId": "scan_testing_1796138212137",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:16:52.138Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_7677def74cab",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_c5de311eeba5",
+      "key": "relay_alert_relay_a83109d12315",
+      "summary": "Bodyguard Relay [Rejected] database -> guardian: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+      "data": {
+        "messageId": "relay_a83109d12315",
+        "missionId": "scan_database",
+        "taskId": "scan_database_1796138212110",
+        "loopDetected": false,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-12-01T15:16:52.112Z",
+      "accuracyTag": "anomaly",
+      "layer": "feedback",
+      "sourceRef": "relay:relay_a83109d12315",
+      "version": 1,
+      "writtenBy": "guardian"
+    },
+    {
+      "id": "mem_b6d44a4e6fdc",
+      "key": "query_1796138211870",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1796138211203@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-01T15:16:51.872Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796138211203@booyah.test"
+    },
+    {
+      "id": "mem_fbf451366ace",
+      "key": "query_1796137995546",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796137995297@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-01T15:13:15.548Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796137995297@booyah.test"
+    },
+    {
+      "id": "mem_7107f2708824",
+      "key": "query_1796137930957",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796137930720@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-01T15:12:10.959Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796137930720@booyah.test"
+    },
+    {
+      "id": "mem_b143d66f484e",
+      "key": "query_1796137883748",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1796137883514@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-01T15:11:23.750Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1796137883514@booyah.test"
+    },
+    {
+      "id": "mem_f629b9498eb2",
+      "key": "query_1796137803645",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1796137802949@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-01T15:10:03.646Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796137802949@booyah.test"
+    },
+    {
+      "id": "mem_66fd6e1a78b4",
+      "key": "query_1796136288362",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1796136287697@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-12-01T14:44:48.362Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796136287697@booyah.test"
+    },
+    {
+      "id": "mem_b988fe5a7129",
+      "key": "query_1796068385598",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1796068384932@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-30T19:53:05.599Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796068384932@booyah.test"
+    },
+    {
+      "id": "mem_90932b0e1e63",
+      "key": "query_1795862133140",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1795862132854@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-28T10:35:33.142Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1795862132854@booyah.test"
+    },
+    {
+      "id": "mem_48a35fa5e56e",
+      "key": "query_1795862124546",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1795862124034@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-28T10:35:24.547Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1795862124034@booyah.test"
+    },
+    {
+      "id": "mem_d27e0e265c79",
+      "key": "query_1795841573128",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1795841572903@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-28T04:52:53.129Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1795841572903@booyah.test"
+    },
+    {
+      "id": "mem_c977bdff5e55",
+      "key": "query_1795798210883",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1795798210655@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-27T16:50:10.884Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1795798210655@booyah.test"
+    },
+    {
+      "id": "mem_b34730aece19",
+      "key": "query_1795798147898",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1795798147696@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-27T16:49:07.899Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.master.1795798147696@booyah.test"
+    },
+    {
+      "id": "mem_c89f07e27622",
+      "key": "query_1795797825243",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1795797824730@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-27T16:43:45.243Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1795797824730@booyah.test"
+    },
+    {
+      "id": "mem_4e0a622dbd1e",
+      "key": "query_1795689667012",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1795689666470@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-26T10:41:07.012Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1795689666470@booyah.test"
+    },
+    {
+      "id": "mem_71d0c3a5aa23",
+      "key": "query_1795598569381",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1795598568895@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-25T09:22:49.382Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1795598568895@booyah.test"
+    },
+    {
+      "id": "mem_687dc698b3f1",
+      "key": "query_1795594950098",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1795594949558@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-25T08:22:30.098Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "master_ai:query",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1795594949558@booyah.test"
+    },
+    {
+      "id": "mem_ffb75ccaa748",
+      "key": "query_1795593106792",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1795593106538@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-25T07:51:46.793Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_8bb7677af89b",
+      "key": "query_1795593036975",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1795593036779@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-25T07:50:36.975Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_7f8665a05783",
+      "key": "relay_alert_relay_d63d6eed6dec",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Bodyguard Loop Guard triggered (hops=5, reverseBounces=0).",
+      "data": {
+        "messageId": "relay_d63d6eed6dec",
+        "missionId": "msn_relay_loop",
+        "loopDetected": true,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-11-25T07:50:20.320Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_06dd4f6759cb",
+      "key": "relay_alert_relay_8a03fd2be85b",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Duplicate relay message suppressed within 30s deduplication window.",
+      "data": {
+        "messageId": "relay_8a03fd2be85b",
+        "missionId": "scan_security",
+        "loopDetected": false,
+        "duplicateBlocked": true,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-11-25T07:50:20.093Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_4d7ab1305343",
+      "key": "query_1795593020022",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1795593019594@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-25T07:50:20.022Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_69dabd2f40de",
+      "key": "query_1795591317225",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1795591317027@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-25T07:21:57.226Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_11088d578c92",
+      "key": "relay_alert_relay_defc69bacd4c",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Bodyguard Loop Guard triggered (hops=5, reverseBounces=0).",
+      "data": {
+        "messageId": "relay_defc69bacd4c",
+        "missionId": "msn_relay_loop",
+        "loopDetected": true,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-11-25T07:21:39.727Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_e0f06638f0ed",
+      "key": "relay_alert_relay_634a878a7f01",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Duplicate relay message suppressed within 30s deduplication window.",
+      "data": {
+        "messageId": "relay_634a878a7f01",
+        "missionId": "scan_security",
+        "loopDetected": false,
+        "duplicateBlocked": true,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-11-25T07:21:39.603Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_4c14ae8def58",
+      "key": "query_1795591299541",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1795591299153@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-25T07:21:39.541Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_09bd49686305",
+      "key": "query_1795513860407",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.master.1795513860186@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-24T09:51:00.407Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_9e72e7dc2e8c",
+      "key": "relay_alert_relay_b7efae27cc4b",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Bodyguard Loop Guard triggered (hops=5, reverseBounces=0).",
+      "data": {
+        "messageId": "relay_b7efae27cc4b",
+        "missionId": "msn_relay_loop",
+        "loopDetected": true,
+        "duplicateBlocked": false,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-11-24T09:50:56.737Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_b7a96f5eba0e",
+      "key": "relay_alert_relay_c415a17bbbbe",
+      "summary": "Bodyguard Relay [Rejected] security -> guardian: Duplicate relay message suppressed within 30s deduplication window.",
+      "data": {
+        "messageId": "relay_c415a17bbbbe",
+        "missionId": "scan_security",
+        "loopDetected": false,
+        "duplicateBlocked": true,
+        "conflictDetected": false
+      },
+      "recordedAt": "2026-11-24T09:50:56.618Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_30423d4fd61a",
+      "key": "query_1795513856576",
+      "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+      "data": {
+        "actor": "owner.ai.ctrl.1795513856217@booyah.test",
+        "modelUsed": "local-deterministic"
+      },
+      "recordedAt": "2026-11-24T09:50:56.576Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_f5205811485d",
+      "key": "query_1795512260057",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\"",
+      "data": {
+        "actor": "owner.master.1795512259882@booyah.test"
+      },
+      "recordedAt": "2026-11-24T09:24:20.057Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_b12119600ae9",
+      "key": "query_1795512256098",
+      "summary": "Master AI answered \"Which tournaments need attention?\"",
+      "data": {
+        "actor": "owner.ai.ctrl.1795512255709@booyah.test"
+      },
+      "recordedAt": "2026-11-24T09:24:16.099Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_265d531a4f56",
+      "key": "query_1795512207216",
+      "summary": "Master AI answered \"How many confirmed squads exist right now?\"",
+      "data": {
+        "actor": "owner.master.1795512207017@booyah.test"
+      },
+      "recordedAt": "2026-11-24T09:23:27.216Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_0c6847e43968",
+      "key": "query_1795512203075",
+      "summary": "Master AI answered \"Which tournaments need attention?\"",
+      "data": {
+        "actor": "owner.ai.ctrl.1795512202721@booyah.test"
+      },
+      "recordedAt": "2026-11-24T09:23:23.075Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_2fea9498082c",
+      "key": "query_1795512149936",
+      "summary": "Master AI answered \"Which tournaments need attention?\"",
+      "data": {
+        "actor": "owner.ai.ctrl.1795512149598@booyah.test"
+      },
+      "recordedAt": "2026-11-24T09:22:29.936Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_756f4c0940ca",
+      "key": "query_1795512111777",
+      "summary": "Master AI answered \"Which tournaments need attention?\"",
+      "data": {
+        "actor": "owner.ai.ctrl.1795512111353@booyah.test"
+      },
+      "recordedAt": "2026-11-24T09:21:51.777Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_859851f24523",
+      "key": "query_1795512044828",
+      "summary": "Master AI answered \"Which tournaments need attention?\"",
+      "data": {
+        "actor": "owner.ai.ctrl.1795512044458@booyah.test"
+      },
+      "recordedAt": "2026-11-24T09:20:44.828Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_c16f58c038cc",
+      "key": "query_1795511953650",
+      "summary": "Master AI answered \"Which tournaments need attention?\"",
+      "data": {
+        "actor": "owner.ai.ctrl.1795511953286@booyah.test"
+      },
+      "recordedAt": "2026-11-24T09:19:13.650Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_3831727462c1",
+      "key": "query_1795511886958",
+      "summary": "Master AI answered \"Which tournaments need attention?\"",
+      "data": {
+        "actor": "owner.ai.ctrl.1795511886530@booyah.test"
+      },
+      "recordedAt": "2026-11-24T09:18:06.958Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_260d2712d2fd",
+      "key": "query_1795511843491",
+      "summary": "Master AI answered \"Which tournaments need attention?\"",
+      "data": {
+        "actor": "owner.ai.ctrl.1795511843102@booyah.test"
+      },
+      "recordedAt": "2026-11-24T09:17:23.491Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_106f5527c76f",
+      "key": "query_1795511807028",
+      "summary": "Master AI answered \"Which tournaments need attention?\"",
+      "data": {
+        "actor": "owner.ai.ctrl.1795511806681@booyah.test"
+      },
+      "recordedAt": "2026-11-24T09:16:47.028Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    }
+  ],
+  "layers": {
+    "working": {
+      "layer": "working",
+      "entryCount": 0,
+      "maxEntries": 25,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-25T08:22:30.098Z",
+      "entries": []
+    },
+    "episodic": {
+      "layer": "episodic",
+      "entryCount": 55,
+      "maxEntries": 60,
+      "sizeBytes": 21823,
+      "integrityHash": "b386bc8c1024b57df93fcb2e9d67359e4b566cc91055a509db0f34802aadb858",
+      "updatedAt": "2026-12-06T09:49:21.026Z",
+      "entries": [
+        {
+          "id": "mem_6e8e26561657",
+          "key": "query_1796550561024",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796550560705@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-06T09:49:21.026Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796550560705@booyah.test"
+        },
+        {
+          "id": "mem_ed2dc97ed410",
+          "key": "query_1796550500942",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796550500649@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-06T09:48:20.944Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796550500649@booyah.test"
+        },
+        {
+          "id": "mem_c9a0197865cb",
+          "key": "query_1796550269122",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796550268822@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-06T09:44:29.125Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796550268822@booyah.test"
+        },
+        {
+          "id": "mem_92034e186996",
+          "key": "query_1796545732486",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796545732183@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-06T08:28:52.489Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796545732183@booyah.test"
+        },
+        {
+          "id": "mem_cacc127fbb8d",
+          "key": "query_1796545718844",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1796545717148@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-06T08:28:38.847Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796545717148@booyah.test"
+        },
+        {
+          "id": "mem_f600b2208f05",
+          "key": "query_1796545674809",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796545674559@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-06T08:27:54.811Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796545674559@booyah.test"
+        },
+        {
+          "id": "mem_d065917a502c",
+          "key": "query_1796471221910",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796471221610@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-05T11:47:01.912Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796471221610@booyah.test"
+        },
+        {
+          "id": "mem_cb9160423e26",
+          "key": "query_1796465786019",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796465785752@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-05T10:16:26.021Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796465785752@booyah.test"
+        },
+        {
+          "id": "mem_5d4425e92c8b",
+          "key": "query_1796464619726",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796464619483@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-05T09:56:59.728Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796464619483@booyah.test"
+        },
+        {
+          "id": "mem_c613b26a9095",
+          "key": "query_1796313843840",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1796313842885@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-03T16:04:03.841Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796313842885@booyah.test"
+        },
+        {
+          "id": "mem_54114669fa68",
+          "key": "query_1796313180073",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796313179798@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-03T15:53:00.075Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796313179798@booyah.test"
+        },
+        {
+          "id": "mem_19afa8aa75aa",
+          "key": "query_1796313168548",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1796313167644@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-03T15:52:48.550Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796313167644@booyah.test"
+        },
+        {
+          "id": "mem_d86f11d33ccd",
+          "key": "query_1796138482248",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796138482011@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-01T15:21:22.250Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796138482011@booyah.test"
+        },
+        {
+          "id": "mem_066da827e0cc",
+          "key": "query_1796138473871",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1796138473231@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-01T15:21:13.872Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796138473231@booyah.test"
+        },
+        {
+          "id": "mem_168429ccc44d",
+          "key": "query_1796138220358",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796138220141@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-01T15:17:00.359Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796138220141@booyah.test"
+        },
+        {
+          "id": "mem_b6d44a4e6fdc",
+          "key": "query_1796138211870",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1796138211203@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-01T15:16:51.872Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796138211203@booyah.test"
+        },
+        {
+          "id": "mem_fbf451366ace",
+          "key": "query_1796137995546",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796137995297@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-01T15:13:15.548Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796137995297@booyah.test"
+        },
+        {
+          "id": "mem_7107f2708824",
+          "key": "query_1796137930957",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796137930720@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-01T15:12:10.959Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796137930720@booyah.test"
+        },
+        {
+          "id": "mem_b143d66f484e",
+          "key": "query_1796137883748",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1796137883514@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-01T15:11:23.750Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1796137883514@booyah.test"
+        },
+        {
+          "id": "mem_f629b9498eb2",
+          "key": "query_1796137803645",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1796137802949@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-01T15:10:03.646Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796137802949@booyah.test"
+        },
+        {
+          "id": "mem_66fd6e1a78b4",
+          "key": "query_1796136288362",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1796136287697@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-12-01T14:44:48.362Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796136287697@booyah.test"
+        },
+        {
+          "id": "mem_b988fe5a7129",
+          "key": "query_1796068385598",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1796068384932@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-30T19:53:05.599Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796068384932@booyah.test"
+        },
+        {
+          "id": "mem_90932b0e1e63",
+          "key": "query_1795862133140",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1795862132854@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-28T10:35:33.142Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1795862132854@booyah.test"
+        },
+        {
+          "id": "mem_48a35fa5e56e",
+          "key": "query_1795862124546",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1795862124034@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-28T10:35:24.547Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1795862124034@booyah.test"
+        },
+        {
+          "id": "mem_d27e0e265c79",
+          "key": "query_1795841573128",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1795841572903@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-28T04:52:53.129Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1795841572903@booyah.test"
+        },
+        {
+          "id": "mem_c977bdff5e55",
+          "key": "query_1795798210883",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1795798210655@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-27T16:50:10.884Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1795798210655@booyah.test"
+        },
+        {
+          "id": "mem_b34730aece19",
+          "key": "query_1795798147898",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1795798147696@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-27T16:49:07.899Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.master.1795798147696@booyah.test"
+        },
+        {
+          "id": "mem_c89f07e27622",
+          "key": "query_1795797825243",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1795797824730@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-27T16:43:45.243Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1795797824730@booyah.test"
+        },
+        {
+          "id": "mem_4e0a622dbd1e",
+          "key": "query_1795689667012",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1795689666470@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-26T10:41:07.012Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1795689666470@booyah.test"
+        },
+        {
+          "id": "mem_71d0c3a5aa23",
+          "key": "query_1795598569381",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1795598568895@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-25T09:22:49.382Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1795598568895@booyah.test"
+        },
+        {
+          "id": "mem_687dc698b3f1",
+          "key": "query_1795594950098",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1795594949558@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-25T08:22:30.098Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "master_ai:query",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1795594949558@booyah.test"
+        },
+        {
+          "id": "mem_ffb75ccaa748",
+          "key": "query_1795593106792",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1795593106538@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-25T07:51:46.793Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_8bb7677af89b",
+          "key": "query_1795593036975",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1795593036779@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-25T07:50:36.975Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_7f8665a05783",
+          "key": "relay_alert_relay_d63d6eed6dec",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Bodyguard Loop Guard triggered (hops=5, reverseBounces=0).",
+          "data": {
+            "messageId": "relay_d63d6eed6dec",
+            "missionId": "msn_relay_loop",
+            "loopDetected": true,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-11-25T07:50:20.320Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_06dd4f6759cb",
+          "key": "relay_alert_relay_8a03fd2be85b",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Duplicate relay message suppressed within 30s deduplication window.",
+          "data": {
+            "messageId": "relay_8a03fd2be85b",
+            "missionId": "scan_security",
+            "loopDetected": false,
+            "duplicateBlocked": true,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-11-25T07:50:20.093Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_4d7ab1305343",
+          "key": "query_1795593020022",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1795593019594@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-25T07:50:20.022Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_69dabd2f40de",
+          "key": "query_1795591317225",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1795591317027@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-25T07:21:57.226Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_11088d578c92",
+          "key": "relay_alert_relay_defc69bacd4c",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Bodyguard Loop Guard triggered (hops=5, reverseBounces=0).",
+          "data": {
+            "messageId": "relay_defc69bacd4c",
+            "missionId": "msn_relay_loop",
+            "loopDetected": true,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-11-25T07:21:39.727Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_e0f06638f0ed",
+          "key": "relay_alert_relay_634a878a7f01",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Duplicate relay message suppressed within 30s deduplication window.",
+          "data": {
+            "messageId": "relay_634a878a7f01",
+            "missionId": "scan_security",
+            "loopDetected": false,
+            "duplicateBlocked": true,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-11-25T07:21:39.603Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_4c14ae8def58",
+          "key": "query_1795591299541",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1795591299153@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-25T07:21:39.541Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_09bd49686305",
+          "key": "query_1795513860407",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.master.1795513860186@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-24T09:51:00.407Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_9e72e7dc2e8c",
+          "key": "relay_alert_relay_b7efae27cc4b",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Bodyguard Loop Guard triggered (hops=5, reverseBounces=0).",
+          "data": {
+            "messageId": "relay_b7efae27cc4b",
+            "missionId": "msn_relay_loop",
+            "loopDetected": true,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-11-24T09:50:56.737Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_b7a96f5eba0e",
+          "key": "relay_alert_relay_c415a17bbbbe",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Duplicate relay message suppressed within 30s deduplication window.",
+          "data": {
+            "messageId": "relay_c415a17bbbbe",
+            "missionId": "scan_security",
+            "loopDetected": false,
+            "duplicateBlocked": true,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-11-24T09:50:56.618Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_30423d4fd61a",
+          "key": "query_1795513856576",
+          "summary": "Master AI answered \"Which tournaments need attention?\" (local-deterministic)",
+          "data": {
+            "actor": "owner.ai.ctrl.1795513856217@booyah.test",
+            "modelUsed": "local-deterministic"
+          },
+          "recordedAt": "2026-11-24T09:50:56.576Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_f5205811485d",
+          "key": "query_1795512260057",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\"",
+          "data": {
+            "actor": "owner.master.1795512259882@booyah.test"
+          },
+          "recordedAt": "2026-11-24T09:24:20.057Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_b12119600ae9",
+          "key": "query_1795512256098",
+          "summary": "Master AI answered \"Which tournaments need attention?\"",
+          "data": {
+            "actor": "owner.ai.ctrl.1795512255709@booyah.test"
+          },
+          "recordedAt": "2026-11-24T09:24:16.099Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_265d531a4f56",
+          "key": "query_1795512207216",
+          "summary": "Master AI answered \"How many confirmed squads exist right now?\"",
+          "data": {
+            "actor": "owner.master.1795512207017@booyah.test"
+          },
+          "recordedAt": "2026-11-24T09:23:27.216Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_0c6847e43968",
+          "key": "query_1795512203075",
+          "summary": "Master AI answered \"Which tournaments need attention?\"",
+          "data": {
+            "actor": "owner.ai.ctrl.1795512202721@booyah.test"
+          },
+          "recordedAt": "2026-11-24T09:23:23.075Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_2fea9498082c",
+          "key": "query_1795512149936",
+          "summary": "Master AI answered \"Which tournaments need attention?\"",
+          "data": {
+            "actor": "owner.ai.ctrl.1795512149598@booyah.test"
+          },
+          "recordedAt": "2026-11-24T09:22:29.936Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_756f4c0940ca",
+          "key": "query_1795512111777",
+          "summary": "Master AI answered \"Which tournaments need attention?\"",
+          "data": {
+            "actor": "owner.ai.ctrl.1795512111353@booyah.test"
+          },
+          "recordedAt": "2026-11-24T09:21:51.777Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_859851f24523",
+          "key": "query_1795512044828",
+          "summary": "Master AI answered \"Which tournaments need attention?\"",
+          "data": {
+            "actor": "owner.ai.ctrl.1795512044458@booyah.test"
+          },
+          "recordedAt": "2026-11-24T09:20:44.828Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_c16f58c038cc",
+          "key": "query_1795511953650",
+          "summary": "Master AI answered \"Which tournaments need attention?\"",
+          "data": {
+            "actor": "owner.ai.ctrl.1795511953286@booyah.test"
+          },
+          "recordedAt": "2026-11-24T09:19:13.650Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_3831727462c1",
+          "key": "query_1795511886958",
+          "summary": "Master AI answered \"Which tournaments need attention?\"",
+          "data": {
+            "actor": "owner.ai.ctrl.1795511886530@booyah.test"
+          },
+          "recordedAt": "2026-11-24T09:18:06.958Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_260d2712d2fd",
+          "key": "query_1795511843491",
+          "summary": "Master AI answered \"Which tournaments need attention?\"",
+          "data": {
+            "actor": "owner.ai.ctrl.1795511843102@booyah.test"
+          },
+          "recordedAt": "2026-11-24T09:17:23.491Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_106f5527c76f",
+          "key": "query_1795511807028",
+          "summary": "Master AI answered \"Which tournaments need attention?\"",
+          "data": {
+            "actor": "owner.ai.ctrl.1795511806681@booyah.test"
+          },
+          "recordedAt": "2026-11-24T09:16:47.028Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        }
+      ]
+    },
+    "knowledge": {
+      "layer": "knowledge",
+      "entryCount": 0,
+      "maxEntries": 80,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-25T08:22:30.098Z",
+      "entries": []
+    },
+    "procedural": {
+      "layer": "procedural",
+      "entryCount": 0,
+      "maxEntries": 45,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-25T08:22:30.098Z",
+      "entries": []
+    },
+    "feedback": {
+      "layer": "feedback",
+      "entryCount": 50,
+      "maxEntries": 50,
+      "sizeBytes": 27913,
+      "integrityHash": "568f9bf335a016a8134a8664e05f827087cbdeb6e16d44383abd883f6b53b86a",
+      "updatedAt": "2026-12-06T08:28:39.978Z",
+      "entries": [
+        {
+          "id": "mem_fc34a9c06019",
+          "key": "relay_alert_relay_c18799035e71",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_c18799035e71",
+            "missionId": "msn_relay_loop",
+            "taskId": "msn_relay_loop",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-06T08:28:39.978Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_c18799035e71",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_dbb7ea754ef5",
+          "key": "relay_alert_relay_287fcc945aa8",
+          "summary": "Bodyguard Relay [Rejected] system_monitoring -> guardian: Relay rejected: department disabled (sender=system_monitoring:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_287fcc945aa8",
+            "missionId": "scan_system_monitoring",
+            "taskId": "scan_system_monitoring_1796545719817",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-06T08:28:39.819Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_287fcc945aa8",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_776802732620",
+          "key": "relay_alert_relay_0158f736a217",
+          "summary": "Bodyguard Relay [Rejected] emergency_response -> guardian: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_0158f736a217",
+            "missionId": "scan_emergency_response",
+            "taskId": "scan_emergency_response_1796545719356",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-06T08:28:39.359Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_0158f736a217",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_f6a583492bb2",
+          "key": "relay_alert_relay_b9168475fffd",
+          "summary": "Bodyguard Relay [Rejected] testing -> guardian: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_b9168475fffd",
+            "missionId": "scan_testing",
+            "taskId": "scan_testing_1796545719310",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-06T08:28:39.312Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_b9168475fffd",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_abba7bc9ba2d",
+          "key": "relay_alert_relay_99f5ca330ba8",
+          "summary": "Bodyguard Relay [Rejected] database -> guardian: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_99f5ca330ba8",
+            "missionId": "scan_database",
+            "taskId": "scan_database_1796545719256",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-06T08:28:39.258Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_99f5ca330ba8",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_6ec21013efd8",
+          "key": "relay_alert_relay_b137b1beb81e",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_b137b1beb81e",
+            "missionId": "scan_security",
+            "taskId": "scan_security_1796545719198",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-06T08:28:39.201Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_b137b1beb81e",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_c378907c43e8",
+          "key": "relay_alert_relay_efc9348d4fac",
+          "summary": "Bodyguard Relay [Rejected] emergency_response -> master_ai: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_efc9348d4fac",
+            "missionId": "msn_01caf3d7d334",
+            "taskId": "msn_01caf3d7d334_step_4",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-06T08:28:39.016Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_efc9348d4fac",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_52153d9df3f4",
+          "key": "relay_alert_relay_9a74c27264b0",
+          "summary": "Bodyguard Relay [Rejected] testing -> master_ai: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_9a74c27264b0",
+            "missionId": "msn_01caf3d7d334",
+            "taskId": "msn_01caf3d7d334_step_3",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-06T08:28:38.985Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_9a74c27264b0",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_2a4c625b3da1",
+          "key": "relay_alert_relay_356d0a170b93",
+          "summary": "Bodyguard Relay [Rejected] database -> master_ai: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_356d0a170b93",
+            "missionId": "msn_01caf3d7d334",
+            "taskId": "msn_01caf3d7d334_step_2",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-06T08:28:38.937Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_356d0a170b93",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_789d29e7b1c3",
+          "key": "relay_alert_relay_066454d2cc7a",
+          "summary": "Bodyguard Relay [Rejected] security -> master_ai: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_066454d2cc7a",
+            "missionId": "msn_01caf3d7d334",
+            "taskId": "msn_01caf3d7d334_step_1",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-06T08:28:38.899Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_066454d2cc7a",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_fe17beef5123",
+          "key": "relay_alert_relay_ab6515770896",
+          "summary": "Bodyguard Relay [Rejected] tournament_mgmt -> guardian: Relay rejected: department disabled (sender=tournament_mgmt:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_ab6515770896",
+            "missionId": "scan_tournament_mgmt",
+            "taskId": "scan_tournament_mgmt_1796545717994",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-06T08:28:37.997Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_ab6515770896",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_e74104746a87",
+          "key": "relay_alert_relay_541fb6190d8d",
+          "summary": "Bodyguard Relay [Rejected] tournament_mgmt -> guardian: Relay rejected: department disabled (sender=tournament_mgmt:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_541fb6190d8d",
+            "missionId": "scan_tournament_mgmt",
+            "taskId": "scan_tournament_mgmt_1796471263751",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-05T11:47:43.754Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_541fb6190d8d",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_d4db8d862726",
+          "key": "relay_alert_relay_4f52c5c9d6d2",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_4f52c5c9d6d2",
+            "missionId": "msn_relay_loop",
+            "taskId": "msn_relay_loop",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T16:04:04.791Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_4f52c5c9d6d2",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_898b4c61222f",
+          "key": "relay_alert_relay_d5c46a8902f8",
+          "summary": "Bodyguard Relay [Rejected] system_monitoring -> guardian: Relay rejected: department disabled (sender=system_monitoring:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_d5c46a8902f8",
+            "missionId": "scan_system_monitoring",
+            "taskId": "scan_system_monitoring_1796313844675",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T16:04:04.677Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_d5c46a8902f8",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_9b2d177f8a8e",
+          "key": "relay_alert_relay_b67d3c9bf795",
+          "summary": "Bodyguard Relay [Rejected] emergency_response -> guardian: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_b67d3c9bf795",
+            "missionId": "scan_emergency_response",
+            "taskId": "scan_emergency_response_1796313844251",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T16:04:04.253Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_b67d3c9bf795",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_de6c07f70bfa",
+          "key": "relay_alert_relay_476cccc5046f",
+          "summary": "Bodyguard Relay [Rejected] testing -> guardian: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_476cccc5046f",
+            "missionId": "scan_testing",
+            "taskId": "scan_testing_1796313844204",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T16:04:04.206Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_476cccc5046f",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_232b82213c3a",
+          "key": "relay_alert_relay_03b021e6ec46",
+          "summary": "Bodyguard Relay [Rejected] database -> guardian: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_03b021e6ec46",
+            "missionId": "scan_database",
+            "taskId": "scan_database_1796313844152",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T16:04:04.154Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_03b021e6ec46",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_26fb43a15046",
+          "key": "relay_alert_relay_9ff5101c402d",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_9ff5101c402d",
+            "missionId": "scan_security",
+            "taskId": "scan_security_1796313844114",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T16:04:04.116Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_9ff5101c402d",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_ab22769c9197",
+          "key": "relay_alert_relay_c565685503a2",
+          "summary": "Bodyguard Relay [Rejected] emergency_response -> master_ai: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_c565685503a2",
+            "missionId": "msn_7521163354f0",
+            "taskId": "msn_7521163354f0_step_4",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T16:04:03.963Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_c565685503a2",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_7a3475e6e3d1",
+          "key": "relay_alert_relay_dbafa636fbf3",
+          "summary": "Bodyguard Relay [Rejected] testing -> master_ai: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_dbafa636fbf3",
+            "missionId": "msn_7521163354f0",
+            "taskId": "msn_7521163354f0_step_3",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T16:04:03.936Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_dbafa636fbf3",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_4477754609aa",
+          "key": "relay_alert_relay_74348bf77ab3",
+          "summary": "Bodyguard Relay [Rejected] database -> master_ai: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_74348bf77ab3",
+            "missionId": "msn_7521163354f0",
+            "taskId": "msn_7521163354f0_step_2",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T16:04:03.908Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_74348bf77ab3",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_c38b2ad5ebbd",
+          "key": "relay_alert_relay_009afdea69ba",
+          "summary": "Bodyguard Relay [Rejected] security -> master_ai: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_009afdea69ba",
+            "missionId": "msn_7521163354f0",
+            "taskId": "msn_7521163354f0_step_1",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T16:04:03.882Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_009afdea69ba",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_86b9f4abfe51",
+          "key": "relay_alert_relay_f1f5c2f3a422",
+          "summary": "Bodyguard Relay [Rejected] tournament_mgmt -> guardian: Relay rejected: department disabled (sender=tournament_mgmt:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_f1f5c2f3a422",
+            "missionId": "scan_tournament_mgmt",
+            "taskId": "scan_tournament_mgmt_1796313843316",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T16:04:03.319Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_f1f5c2f3a422",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_fb4fbba94071",
+          "key": "relay_alert_relay_d24a1647c1cb",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_d24a1647c1cb",
+            "missionId": "msn_relay_loop",
+            "taskId": "msn_relay_loop",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T15:52:49.433Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_d24a1647c1cb",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_a72fc28fd01e",
+          "key": "relay_alert_relay_dbffcad8254f",
+          "summary": "Bodyguard Relay [Rejected] system_monitoring -> guardian: Relay rejected: department disabled (sender=system_monitoring:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_dbffcad8254f",
+            "missionId": "scan_system_monitoring",
+            "taskId": "scan_system_monitoring_1796313169304",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T15:52:49.307Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_dbffcad8254f",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_52c3e862628d",
+          "key": "relay_alert_relay_7c585442dbc6",
+          "summary": "Bodyguard Relay [Rejected] emergency_response -> guardian: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_7c585442dbc6",
+            "missionId": "scan_emergency_response",
+            "taskId": "scan_emergency_response_1796313168922",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T15:52:48.924Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_7c585442dbc6",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_a7aa10a316ca",
+          "key": "relay_alert_relay_57737e6788ea",
+          "summary": "Bodyguard Relay [Rejected] testing -> guardian: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_57737e6788ea",
+            "missionId": "scan_testing",
+            "taskId": "scan_testing_1796313168883",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T15:52:48.885Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_57737e6788ea",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_0ea1a07ec597",
+          "key": "relay_alert_relay_c26e88a18fba",
+          "summary": "Bodyguard Relay [Rejected] database -> guardian: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_c26e88a18fba",
+            "missionId": "scan_database",
+            "taskId": "scan_database_1796313168849",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T15:52:48.850Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_c26e88a18fba",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_7495b016a404",
+          "key": "relay_alert_relay_ca76bd0b578c",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_ca76bd0b578c",
+            "missionId": "scan_security",
+            "taskId": "scan_security_1796313168811",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T15:52:48.813Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_ca76bd0b578c",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_4c6fda5ea268",
+          "key": "relay_alert_relay_e231dfc2c687",
+          "summary": "Bodyguard Relay [Rejected] emergency_response -> master_ai: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_e231dfc2c687",
+            "missionId": "msn_21a849b08f00",
+            "taskId": "msn_21a849b08f00_step_4",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T15:52:48.672Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_e231dfc2c687",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_a1da9732545e",
+          "key": "relay_alert_relay_b39afb7a01a7",
+          "summary": "Bodyguard Relay [Rejected] testing -> master_ai: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_b39afb7a01a7",
+            "missionId": "msn_21a849b08f00",
+            "taskId": "msn_21a849b08f00_step_3",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T15:52:48.641Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_b39afb7a01a7",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_0cc91587c1d9",
+          "key": "relay_alert_relay_1febb8686161",
+          "summary": "Bodyguard Relay [Rejected] database -> master_ai: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_1febb8686161",
+            "missionId": "msn_21a849b08f00",
+            "taskId": "msn_21a849b08f00_step_2",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T15:52:48.616Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_1febb8686161",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_ae03394bc1eb",
+          "key": "relay_alert_relay_9613b241938d",
+          "summary": "Bodyguard Relay [Rejected] security -> master_ai: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_9613b241938d",
+            "missionId": "msn_21a849b08f00",
+            "taskId": "msn_21a849b08f00_step_1",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T15:52:48.586Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_9613b241938d",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_899e0fff9a4c",
+          "key": "relay_alert_relay_e642acced255",
+          "summary": "Bodyguard Relay [Rejected] tournament_mgmt -> guardian: Relay rejected: department disabled (sender=tournament_mgmt:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_e642acced255",
+            "missionId": "scan_tournament_mgmt",
+            "taskId": "scan_tournament_mgmt_1796313168040",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-03T15:52:48.043Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_e642acced255",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_456a1ea32b4e",
+          "key": "relay_alert_relay_ba8f7785bd3b",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_ba8f7785bd3b",
+            "missionId": "msn_relay_loop",
+            "taskId": "msn_relay_loop",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:21:14.503Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_ba8f7785bd3b",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_ca17988fd92a",
+          "key": "relay_alert_relay_0c69c509d1ce",
+          "summary": "Bodyguard Relay [Rejected] system_monitoring -> guardian: Relay rejected: department disabled (sender=system_monitoring:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_0c69c509d1ce",
+            "missionId": "scan_system_monitoring",
+            "taskId": "scan_system_monitoring_1796138474426",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:21:14.427Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_0c69c509d1ce",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_41a16f9f9280",
+          "key": "relay_alert_relay_3c80d6f61356",
+          "summary": "Bodyguard Relay [Rejected] emergency_response -> guardian: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_3c80d6f61356",
+            "missionId": "scan_emergency_response",
+            "taskId": "scan_emergency_response_1796138474150",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:21:14.152Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_3c80d6f61356",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_440142c13fd9",
+          "key": "relay_alert_relay_1a1248ab73f7",
+          "summary": "Bodyguard Relay [Rejected] testing -> guardian: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_1a1248ab73f7",
+            "missionId": "scan_testing",
+            "taskId": "scan_testing_1796138474117",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:21:14.118Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_1a1248ab73f7",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_1963208b4d1a",
+          "key": "relay_alert_relay_fa498726fce9",
+          "summary": "Bodyguard Relay [Rejected] database -> guardian: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_fa498726fce9",
+            "missionId": "scan_database",
+            "taskId": "scan_database_1796138474091",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:21:14.092Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_fa498726fce9",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_f51a6e48beaf",
+          "key": "relay_alert_relay_e4a821af5952",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_e4a821af5952",
+            "missionId": "scan_security",
+            "taskId": "scan_security_1796138474064",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:21:14.065Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_e4a821af5952",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_ef2d359e736d",
+          "key": "relay_alert_relay_dc46234132a8",
+          "summary": "Bodyguard Relay [Rejected] emergency_response -> master_ai: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_dc46234132a8",
+            "missionId": "msn_5357ac31c490",
+            "taskId": "msn_5357ac31c490_step_4",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:21:13.960Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_dc46234132a8",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_31ab475b7784",
+          "key": "relay_alert_relay_f0be040f7f1e",
+          "summary": "Bodyguard Relay [Rejected] testing -> master_ai: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_f0be040f7f1e",
+            "missionId": "msn_5357ac31c490",
+            "taskId": "msn_5357ac31c490_step_3",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:21:13.940Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_f0be040f7f1e",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_ef06845c38f4",
+          "key": "relay_alert_relay_00d708246751",
+          "summary": "Bodyguard Relay [Rejected] database -> master_ai: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_00d708246751",
+            "missionId": "msn_5357ac31c490",
+            "taskId": "msn_5357ac31c490_step_2",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:21:13.921Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_00d708246751",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_4451e0534e45",
+          "key": "relay_alert_relay_fae1992ba3ab",
+          "summary": "Bodyguard Relay [Rejected] security -> master_ai: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_fae1992ba3ab",
+            "missionId": "msn_5357ac31c490",
+            "taskId": "msn_5357ac31c490_step_1",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:21:13.900Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_fae1992ba3ab",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_84899fc7c6c1",
+          "key": "relay_alert_relay_5e1570cb78b6",
+          "summary": "Bodyguard Relay [Rejected] tournament_mgmt -> guardian: Relay rejected: department disabled (sender=tournament_mgmt:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_5e1570cb78b6",
+            "missionId": "scan_tournament_mgmt",
+            "taskId": "scan_tournament_mgmt_1796138473532",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:21:13.534Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_5e1570cb78b6",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_0e43c6fd0eec",
+          "key": "relay_alert_relay_6cbf7d589e9b",
+          "summary": "Bodyguard Relay [Rejected] security -> guardian: Relay rejected: department disabled (sender=security:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_6cbf7d589e9b",
+            "missionId": "msn_relay_loop",
+            "taskId": "msn_relay_loop",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:16:52.572Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_6cbf7d589e9b",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_23bd83931174",
+          "key": "relay_alert_relay_1b8978826d0f",
+          "summary": "Bodyguard Relay [Rejected] system_monitoring -> guardian: Relay rejected: department disabled (sender=system_monitoring:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_1b8978826d0f",
+            "missionId": "scan_system_monitoring",
+            "taskId": "scan_system_monitoring_1796138212475",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:16:52.476Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_1b8978826d0f",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_98e8b4d6a07a",
+          "key": "relay_alert_relay_806a7cdaf492",
+          "summary": "Bodyguard Relay [Rejected] emergency_response -> guardian: Relay rejected: department disabled (sender=emergency_response:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_806a7cdaf492",
+            "missionId": "scan_emergency_response",
+            "taskId": "scan_emergency_response_1796138212163",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:16:52.164Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_806a7cdaf492",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_72a56da7ba3a",
+          "key": "relay_alert_relay_7677def74cab",
+          "summary": "Bodyguard Relay [Rejected] testing -> guardian: Relay rejected: department disabled (sender=testing:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_7677def74cab",
+            "missionId": "scan_testing",
+            "taskId": "scan_testing_1796138212137",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:16:52.138Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_7677def74cab",
+          "version": 1,
+          "writtenBy": "guardian"
+        },
+        {
+          "id": "mem_c5de311eeba5",
+          "key": "relay_alert_relay_a83109d12315",
+          "summary": "Bodyguard Relay [Rejected] database -> guardian: Relay rejected: department disabled (sender=database:true, receiver=guardian:false).",
+          "data": {
+            "messageId": "relay_a83109d12315",
+            "missionId": "scan_database",
+            "taskId": "scan_database_1796138212110",
+            "loopDetected": false,
+            "duplicateBlocked": false,
+            "conflictDetected": false
+          },
+          "recordedAt": "2026-12-01T15:16:52.112Z",
+          "accuracyTag": "anomaly",
+          "layer": "feedback",
+          "sourceRef": "relay:relay_a83109d12315",
+          "version": 1,
+          "writtenBy": "guardian"
+        }
+      ]
+    }
+  }
+}

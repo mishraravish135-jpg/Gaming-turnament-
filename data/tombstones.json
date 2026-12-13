@@ -1,0 +1,44 @@
+[
+  {
+    "id": "trn_9af4d898123c",
+    "type": "tournament",
+    "deletedAt": "2026-11-29T14:57:47.574Z",
+    "deletedBy": "Ravish Mishra"
+  },
+  {
+    "id": "trn_91db91d28cac",
+    "type": "tournament",
+    "deletedAt": "2026-11-29T14:57:51.797Z",
+    "deletedBy": "Ravish Mishra"
+  },
+  {
+    "id": "trn_579c51b311a2",
+    "type": "tournament",
+    "deletedAt": "2026-11-29T14:57:55.095Z",
+    "deletedBy": "Ravish Mishra"
+  },
+  {
+    "id": "trn_canc_winter",
+    "type": "tournament",
+    "deletedAt": "2026-11-29T14:58:00.885Z",
+    "deletedBy": "Ravish Mishra"
+  },
+  {
+    "id": "trn_up_squad_free",
+    "type": "tournament",
+    "deletedAt": "2026-11-29T14:58:11.992Z",
+    "deletedBy": "Ravish Mishra"
+  },
+  {
+    "id": "trn_up_squad_pro",
+    "type": "tournament",
+    "deletedAt": "2026-11-29T14:58:15.719Z",
+    "deletedBy": "Ravish Mishra"
+  },
+  {
+    "id": "trn_comp_neon",
+    "type": "tournament",
+    "deletedAt": "2026-11-29T14:58:18.163Z",
+    "deletedBy": "Ravish Mishra"
+  }
+]

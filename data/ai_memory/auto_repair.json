@@ -1,0 +1,94 @@
+{
+  "departmentId": "auto_repair",
+  "schemaVersion": 2,
+  "updatedAt": "2026-11-27T16:48:47.907Z",
+  "entryCount": 1,
+  "sizeBytes": 411,
+  "integrityHash": "8d6ebafcae0cf3b69fd546c6eb7e0069ad2f3b96274ac7347620aa6072f3f317",
+  "entries": [
+    {
+      "id": "mem_b9775883aab5",
+      "key": "scan_1795798127906",
+      "summary": "Auto Repair AI: 1 findings (0 critical)",
+      "data": {
+        "totalProposals": 0,
+        "pendingProposals": 0,
+        "appliedRepairs": 0,
+        "rolledBackRepairs": 0,
+        "autoRepairSwitchEnabled": false
+      },
+      "recordedAt": "2026-11-27T16:48:47.906Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:auto_repair",
+      "version": 1,
+      "writtenBy": "owner.p2.1795798127141@booyah.test"
+    }
+  ],
+  "layers": {
+    "working": {
+      "layer": "working",
+      "entryCount": 0,
+      "maxEntries": 25,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-27T16:48:47.906Z",
+      "entries": []
+    },
+    "episodic": {
+      "layer": "episodic",
+      "entryCount": 1,
+      "maxEntries": 60,
+      "sizeBytes": 411,
+      "integrityHash": "8d6ebafcae0cf3b69fd546c6eb7e0069ad2f3b96274ac7347620aa6072f3f317",
+      "updatedAt": "2026-11-27T16:48:47.906Z",
+      "entries": [
+        {
+          "id": "mem_b9775883aab5",
+          "key": "scan_1795798127906",
+          "summary": "Auto Repair AI: 1 findings (0 critical)",
+          "data": {
+            "totalProposals": 0,
+            "pendingProposals": 0,
+            "appliedRepairs": 0,
+            "rolledBackRepairs": 0,
+            "autoRepairSwitchEnabled": false
+          },
+          "recordedAt": "2026-11-27T16:48:47.906Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:auto_repair",
+          "version": 1,
+          "writtenBy": "owner.p2.1795798127141@booyah.test"
+        }
+      ]
+    },
+    "knowledge": {
+      "layer": "knowledge",
+      "entryCount": 0,
+      "maxEntries": 80,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-27T16:48:47.906Z",
+      "entries": []
+    },
+    "procedural": {
+      "layer": "procedural",
+      "entryCount": 0,
+      "maxEntries": 45,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-27T16:48:47.906Z",
+      "entries": []
+    },
+    "feedback": {
+      "layer": "feedback",
+      "entryCount": 0,
+      "maxEntries": 50,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-27T16:48:47.906Z",
+      "entries": []
+    }
+  }
+}

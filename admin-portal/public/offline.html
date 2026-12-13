@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#D71920" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>BOOYAH ARENA ADMIN — Offline</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        background: radial-gradient(circle at top, rgba(215, 25, 32, 0.2), transparent 55%), #0b0b0f;
+        color: #f8fafc;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      }
+      .card {
+        width: 100%;
+        max-width: 420px;
+        border-radius: 16px;
+        border: 1px solid rgba(245, 158, 11, 0.35);
+        background: #121218;
+        padding: 28px 24px;
+        text-align: center;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      }
+      .badge {
+        display: inline-block;
+        margin-bottom: 14px;
+        padding: 4px 10px;
+        border-radius: 6px;
+        border: 1px solid rgba(215, 25, 32, 0.55);
+        background: rgba(215, 25, 32, 0.16);
+        color: #fca5a5;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      h1 {
+        margin: 0 0 10px;
+        font-size: 22px;
+        font-weight: 800;
+        color: #ffffff;
+      }
+      h1 span {
+        color: #f59e0b;
+      }
+      p {
+        margin: 0 0 22px;
+        font-size: 13px;
+        line-height: 1.55;
+        color: #cbd5e1;
+      }
+      .actions {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      a.btn {
+        display: inline-block;
+        padding: 10px 18px;
+        border-radius: 10px;
+        background: #d71920;
+        border: 1px solid rgba(245, 158, 11, 0.55);
+        color: #ffffff;
+        font-size: 13px;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      a.btn:hover {
+        background: #b9141a;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="badge">Network Offline</div>
+      <h1>BOOYAH ARENA <span>ADMIN</span></h1>
+      <p>
+        Live Admin operations, authentication, and Firebase controls require an active connection. Reconnect to load the command console.
+      </p>
+      <div class="actions">
+        <a class="btn" href="./" onclick="event.preventDefault(); window.location.reload();">Retry Admin Portal</a>
+      </div>
+    </main>
+  </body>
+</html>

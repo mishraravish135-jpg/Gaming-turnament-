@@ -1,0 +1,43 @@
+{
+  "packageId": "com.booyaharena.admin.twa",
+  "host": "booyah-arena-2.ai.studio",
+  "name": "BOOYAH ARENA ADMIN",
+  "launcherName": "BOOYAH ADMIN",
+  "display": "standalone",
+  "themeColor": "#D71920",
+  "themeColorDark": "#0B0B0F",
+  "navigationColor": "#0B0B0F",
+  "navigationColorDark": "#0B0B0F",
+  "navigationDividerColor": "#D71920",
+  "navigationDividerColorDark": "#0B0B0F",
+  "backgroundColor": "#0B0B0F",
+  "enableNotifications": true,
+  "startUrl": "/admin-portal/",
+  "iconUrl": "https://booyah-arena-2.ai.studio/admin-portal/admin-pwa-512x512.png",
+  "maskableIconUrl": "https://booyah-arena-2.ai.studio/admin-portal/admin-pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./keystore/booyah-admin-twa-release.jks",
+    "alias": "booyah_admin_twa_release"
+  },
+  "appVersionCode": 1,
+  "appVersionName": "1.0.0",
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://booyah-arena-2.ai.studio/admin-portal/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://booyah-arena-2.ai.studio/admin-portal/",
+  "minSdkVersion": 23,
+  "orientation": "default",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "appVersion": "1.0.0"
+}

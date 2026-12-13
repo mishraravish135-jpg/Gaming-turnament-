@@ -1,0 +1,1046 @@
+{
+  "departmentId": "player_reg",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-06T09:49:21.364Z",
+  "entryCount": 25,
+  "sizeBytes": 11331,
+  "integrityHash": "6559efa94deb832ff7248756be8a77e6417458848eae2a7ccf1dd269cb50d6c3",
+  "entries": [
+    {
+      "id": "mem_f9760660802d",
+      "key": "scan_1796550561364",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-06T09:49:21.364Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796550561094@booyah.test"
+    },
+    {
+      "id": "mem_12e436483318",
+      "key": "scan_1796550501272",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-06T09:48:21.272Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796550501005@booyah.test"
+    },
+    {
+      "id": "mem_0f33653b17c9",
+      "key": "scan_1796550269508",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-06T09:44:29.508Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796550269202@booyah.test"
+    },
+    {
+      "id": "mem_a4af77eee15a",
+      "key": "scan_1796545732848",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-06T08:28:52.848Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796545732559@booyah.test"
+    },
+    {
+      "id": "mem_f5a5e3cdf3e8",
+      "key": "scan_1796545675104",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-06T08:27:55.105Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796545674870@booyah.test"
+    },
+    {
+      "id": "mem_93a36e9aa82d",
+      "key": "scan_1796471222352",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-05T11:47:02.353Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796471221990@booyah.test"
+    },
+    {
+      "id": "mem_cb840b0f7c5f",
+      "key": "scan_1796471115812",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-05T11:45:15.813Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796471115424@booyah.test"
+    },
+    {
+      "id": "mem_b9c825d25400",
+      "key": "scan_1796465786387",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-05T10:16:26.388Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796465786093@booyah.test"
+    },
+    {
+      "id": "mem_2623c33a7002",
+      "key": "scan_1796464620071",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-05T09:57:00.071Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796464619789@booyah.test"
+    },
+    {
+      "id": "mem_5485fc706799",
+      "key": "scan_1796313180452",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-03T15:53:00.453Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796313180147@booyah.test"
+    },
+    {
+      "id": "mem_3da753955965",
+      "key": "scan_1796138482590",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-01T15:21:22.591Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796138482313@booyah.test"
+    },
+    {
+      "id": "mem_912a15c9a168",
+      "key": "scan_1796138220642",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-01T15:17:00.642Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796138220410@booyah.test"
+    },
+    {
+      "id": "mem_3fb8be05924c",
+      "key": "scan_1796137995876",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-01T15:13:15.876Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796137995602@booyah.test"
+    },
+    {
+      "id": "mem_2689cd62a157",
+      "key": "scan_1796137931274",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-01T15:12:11.275Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796137931008@booyah.test"
+    },
+    {
+      "id": "mem_4e7f575157b0",
+      "key": "scan_1796137884031",
+      "summary": "Player & Registration AI: 12 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 17,
+        "confirmed": 17,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 8,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-12-01T15:11:24.032Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1796137883806@booyah.test"
+    },
+    {
+      "id": "mem_20720a51e051",
+      "key": "scan_1795862133397",
+      "summary": "Player & Registration AI: 17 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 18,
+        "confirmed": 18,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 13,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-11-28T10:35:33.397Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1795862133199@booyah.test"
+    },
+    {
+      "id": "mem_860494e1be2d",
+      "key": "scan_1795841573373",
+      "summary": "Player & Registration AI: 17 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 18,
+        "confirmed": 18,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 13,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-11-28T04:52:53.373Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1795841573177@booyah.test"
+    },
+    {
+      "id": "mem_f088442aed5b",
+      "key": "scan_1795798211137",
+      "summary": "Player & Registration AI: 17 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 18,
+        "confirmed": 18,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 13,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-11-27T16:50:11.137Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1795798210932@booyah.test"
+    },
+    {
+      "id": "mem_bb669d69e452",
+      "key": "scan_1795798148140",
+      "summary": "Player & Registration AI: 17 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 18,
+        "confirmed": 18,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 13,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-11-27T16:49:08.140Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:player_reg",
+      "version": 1,
+      "writtenBy": "owner.ai.1795798147949@booyah.test"
+    },
+    {
+      "id": "mem_3a50c266328b",
+      "key": "scan_1795593107028",
+      "summary": "Player & Registration AI: 17 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 18,
+        "confirmed": 18,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 13,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-11-25T07:51:47.028Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_e927c32c3cc0",
+      "key": "scan_1795593037179",
+      "summary": "Player & Registration AI: 17 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 18,
+        "confirmed": 18,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 13,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-11-25T07:50:37.179Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_faed54502a6a",
+      "key": "scan_1795591317421",
+      "summary": "Player & Registration AI: 17 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 18,
+        "confirmed": 18,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 13,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-11-25T07:21:57.421Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_da1a058b98c8",
+      "key": "scan_1795513860598",
+      "summary": "Player & Registration AI: 17 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 18,
+        "confirmed": 18,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 13,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-11-24T09:51:00.598Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_cc92ed2ad2c5",
+      "key": "scan_1795512260245",
+      "summary": "Player & Registration AI: 17 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 18,
+        "confirmed": 18,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 13,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-11-24T09:24:20.245Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_a54c32bb3608",
+      "key": "scan_1795512207407",
+      "summary": "Player & Registration AI: 17 findings (3 critical)",
+      "data": {
+        "activeRegistrations": 18,
+        "confirmed": 18,
+        "pendingVerification": 14,
+        "duplicateUidFlags": 3,
+        "duplicateSquadFlags": 0,
+        "incompleteFormFlags": 13,
+        "suspiciousBurstFlags": 1
+      },
+      "recordedAt": "2026-11-24T09:23:27.407Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    }
+  ],
+  "layers": {
+    "working": {
+      "layer": "working",
+      "entryCount": 0,
+      "maxEntries": 25,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-27T16:49:08.140Z",
+      "entries": []
+    },
+    "episodic": {
+      "layer": "episodic",
+      "entryCount": 25,
+      "maxEntries": 60,
+      "sizeBytes": 11331,
+      "integrityHash": "6559efa94deb832ff7248756be8a77e6417458848eae2a7ccf1dd269cb50d6c3",
+      "updatedAt": "2026-12-06T09:49:21.364Z",
+      "entries": [
+        {
+          "id": "mem_f9760660802d",
+          "key": "scan_1796550561364",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-06T09:49:21.364Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796550561094@booyah.test"
+        },
+        {
+          "id": "mem_12e436483318",
+          "key": "scan_1796550501272",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-06T09:48:21.272Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796550501005@booyah.test"
+        },
+        {
+          "id": "mem_0f33653b17c9",
+          "key": "scan_1796550269508",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-06T09:44:29.508Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796550269202@booyah.test"
+        },
+        {
+          "id": "mem_a4af77eee15a",
+          "key": "scan_1796545732848",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-06T08:28:52.848Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796545732559@booyah.test"
+        },
+        {
+          "id": "mem_f5a5e3cdf3e8",
+          "key": "scan_1796545675104",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-06T08:27:55.105Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796545674870@booyah.test"
+        },
+        {
+          "id": "mem_93a36e9aa82d",
+          "key": "scan_1796471222352",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-05T11:47:02.353Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796471221990@booyah.test"
+        },
+        {
+          "id": "mem_cb840b0f7c5f",
+          "key": "scan_1796471115812",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-05T11:45:15.813Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796471115424@booyah.test"
+        },
+        {
+          "id": "mem_b9c825d25400",
+          "key": "scan_1796465786387",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-05T10:16:26.388Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796465786093@booyah.test"
+        },
+        {
+          "id": "mem_2623c33a7002",
+          "key": "scan_1796464620071",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-05T09:57:00.071Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796464619789@booyah.test"
+        },
+        {
+          "id": "mem_5485fc706799",
+          "key": "scan_1796313180452",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-03T15:53:00.453Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796313180147@booyah.test"
+        },
+        {
+          "id": "mem_3da753955965",
+          "key": "scan_1796138482590",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-01T15:21:22.591Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796138482313@booyah.test"
+        },
+        {
+          "id": "mem_912a15c9a168",
+          "key": "scan_1796138220642",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-01T15:17:00.642Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796138220410@booyah.test"
+        },
+        {
+          "id": "mem_3fb8be05924c",
+          "key": "scan_1796137995876",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-01T15:13:15.876Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796137995602@booyah.test"
+        },
+        {
+          "id": "mem_2689cd62a157",
+          "key": "scan_1796137931274",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-01T15:12:11.275Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796137931008@booyah.test"
+        },
+        {
+          "id": "mem_4e7f575157b0",
+          "key": "scan_1796137884031",
+          "summary": "Player & Registration AI: 12 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 17,
+            "confirmed": 17,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 8,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-12-01T15:11:24.032Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1796137883806@booyah.test"
+        },
+        {
+          "id": "mem_20720a51e051",
+          "key": "scan_1795862133397",
+          "summary": "Player & Registration AI: 17 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 18,
+            "confirmed": 18,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 13,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-11-28T10:35:33.397Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1795862133199@booyah.test"
+        },
+        {
+          "id": "mem_860494e1be2d",
+          "key": "scan_1795841573373",
+          "summary": "Player & Registration AI: 17 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 18,
+            "confirmed": 18,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 13,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-11-28T04:52:53.373Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1795841573177@booyah.test"
+        },
+        {
+          "id": "mem_f088442aed5b",
+          "key": "scan_1795798211137",
+          "summary": "Player & Registration AI: 17 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 18,
+            "confirmed": 18,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 13,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-11-27T16:50:11.137Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1795798210932@booyah.test"
+        },
+        {
+          "id": "mem_bb669d69e452",
+          "key": "scan_1795798148140",
+          "summary": "Player & Registration AI: 17 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 18,
+            "confirmed": 18,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 13,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-11-27T16:49:08.140Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:player_reg",
+          "version": 1,
+          "writtenBy": "owner.ai.1795798147949@booyah.test"
+        },
+        {
+          "id": "mem_3a50c266328b",
+          "key": "scan_1795593107028",
+          "summary": "Player & Registration AI: 17 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 18,
+            "confirmed": 18,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 13,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-11-25T07:51:47.028Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_e927c32c3cc0",
+          "key": "scan_1795593037179",
+          "summary": "Player & Registration AI: 17 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 18,
+            "confirmed": 18,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 13,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-11-25T07:50:37.179Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_faed54502a6a",
+          "key": "scan_1795591317421",
+          "summary": "Player & Registration AI: 17 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 18,
+            "confirmed": 18,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 13,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-11-25T07:21:57.421Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_da1a058b98c8",
+          "key": "scan_1795513860598",
+          "summary": "Player & Registration AI: 17 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 18,
+            "confirmed": 18,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 13,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-11-24T09:51:00.598Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_cc92ed2ad2c5",
+          "key": "scan_1795512260245",
+          "summary": "Player & Registration AI: 17 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 18,
+            "confirmed": 18,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 13,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-11-24T09:24:20.245Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_a54c32bb3608",
+          "key": "scan_1795512207407",
+          "summary": "Player & Registration AI: 17 findings (3 critical)",
+          "data": {
+            "activeRegistrations": 18,
+            "confirmed": 18,
+            "pendingVerification": 14,
+            "duplicateUidFlags": 3,
+            "duplicateSquadFlags": 0,
+            "incompleteFormFlags": 13,
+            "suspiciousBurstFlags": 1
+          },
+          "recordedAt": "2026-11-24T09:23:27.407Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        }
+      ]
+    },
+    "knowledge": {
+      "layer": "knowledge",
+      "entryCount": 0,
+      "maxEntries": 80,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-27T16:49:08.140Z",
+      "entries": []
+    },
+    "procedural": {
+      "layer": "procedural",
+      "entryCount": 0,
+      "maxEntries": 45,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-27T16:49:08.140Z",
+      "entries": []
+    },
+    "feedback": {
+      "layer": "feedback",
+      "entryCount": 0,
+      "maxEntries": 50,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-27T16:49:08.140Z",
+      "entries": []
+    }
+  }
+}

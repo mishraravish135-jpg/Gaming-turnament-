@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="appName">BOOYAH ARENA ADMIN</string>
+    <string name="launcherName">BOOYAH ADMIN</string>
+    <string name="providerAuthority">com.booyaharena.admin.twa.fileprovider</string>
+    <string name="asset_statements">[{
+        \"relation\": [\"delegate_permission/common.handle_all_urls\"],
+        \"target\": {
+            \"namespace\": \"web\",
+            \"site\": \"https://booyah-arena-2.ai.studio\"
+        }
+    }]</string>
+    <integer name="splashScreenFadeOutDuration">300</integer>
+</resources>

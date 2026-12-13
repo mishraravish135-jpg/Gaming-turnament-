@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#06070B" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="BOOYAH" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <title>BOOYAH ARENA — Free Fire Esports Tournament Platform</title>
+    <meta
+      name="description"
+      content="Compete in verified Solo, Duo, and Squad Free Fire tournaments with automated slot allocation, live room credentials, real-time leaderboards, and instant prize tracking."
+    />
+    <meta property="og:title" content="BOOYAH ARENA — Free Fire Esports Tournament Platform" />
+    <meta
+      property="og:description"
+      content="Compete in verified Solo, Duo, and Squad Free Fire tournaments with automated slot allocation, live room credentials, real-time leaderboards, and instant prize tracking."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "BOOYAH ARENA",
+            "description": "Compete in verified Solo, Duo, and Squad Free Fire tournaments with automated slot allocation, live room credentials, real-time leaderboards, and instant prize tracking.",
+            "inLanguage": "en-IN"
+          },
+          {
+            "@type": "SportsEvent",
+            "name": "BOOYAH ARENA Free Fire Championship Series",
+            "sport": "Esports — Garena Free Fire",
+            "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "organizer": {
+              "@type": "Organization",
+              "name": "BOOYAH ARENA"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#06070B] text-slate-100 antialiased selection:bg-[#00D4FF]/30 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

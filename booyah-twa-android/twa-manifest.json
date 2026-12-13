@@ -1,0 +1,43 @@
+{
+  "packageId": "com.booyaharena.twa",
+  "host": "booyah-arena-2.ai.studio",
+  "name": "BOOYAH ARENA",
+  "launcherName": "BOOYAH",
+  "display": "standalone",
+  "themeColor": "#06070B",
+  "themeColorDark": "#06070B",
+  "navigationColor": "#06070B",
+  "navigationColorDark": "#06070B",
+  "navigationDividerColor": "#06070B",
+  "navigationDividerColorDark": "#06070B",
+  "backgroundColor": "#06070B",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://booyah-arena-2.ai.studio/pwa-512x512.png",
+  "maskableIconUrl": "https://booyah-arena-2.ai.studio/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./keystore/booyah-twa-release.jks",
+    "alias": "booyah_twa_release"
+  },
+  "appVersionCode": 1,
+  "appVersionName": "1.0.0",
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://booyah-arena-2.ai.studio/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://booyah-arena-2.ai.studio/",
+  "minSdkVersion": 23,
+  "orientation": "default",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "appVersion": "1.0.0"
+}

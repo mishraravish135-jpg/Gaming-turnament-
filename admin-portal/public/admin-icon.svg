@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="adminGlow" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#D71920" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0B0B0F" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="crimsonGrad" x1="120" y1="80" x2="392" y2="432" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="50%" stop-color="#D71920" />
+      <stop offset="100%" stop-color="#7F0D12" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="160" y1="110" x2="352" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="45%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="#0B0B0F" />
+  <rect width="512" height="512" rx="112" fill="url(#adminGlow)" />
+
+  <polygon
+    points="256,42 444,122 444,322 256,470 68,322 68,122"
+    fill="#121218"
+    stroke="url(#goldGrad)"
+    stroke-width="10"
+  />
+
+  <polygon
+    points="256,68 416,138 416,308 256,438 96,308 96,138"
+    fill="#181216"
+    stroke="url(#crimsonGrad)"
+    stroke-width="12"
+  />
+
+  <polygon
+    points="256,98 388,158 388,294 256,408 124,294 124,158"
+    fill="#D71920"
+    fill-opacity="0.14"
+  />
+
+  <polygon
+    points="182,172 192,126 226,152 256,112 286,152 320,126 330,172"
+    fill="url(#goldGrad)"
+  />
+
+  <polygon
+    points="256,190 342,354 294,354 256,274 218,354 170,354"
+    fill="url(#crimsonGrad)"
+    stroke="url(#goldGrad)"
+    stroke-width="6"
+  />
+  <polygon
+    points="222,298 290,298 282,324 230,324"
+    fill="url(#goldGrad)"
+  />
+
+  <polygon
+    points="256,372 280,392 256,412 232,392"
+    fill="url(#goldGrad)"
+  />
+</svg>

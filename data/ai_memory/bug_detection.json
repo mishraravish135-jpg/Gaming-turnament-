@@ -1,0 +1,862 @@
+{
+  "departmentId": "bug_detection",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-06T09:49:21.497Z",
+  "entryCount": 24,
+  "sizeBytes": 8847,
+  "integrityHash": "b3cfe302e20fec4a648e47fa604821d2b53ac32c2d733b4ec3d193476a6b151b",
+  "entries": [
+    {
+      "id": "mem_41bfa1667aee",
+      "key": "scan_1796550561496",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 3,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-06T09:49:21.497Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796550561094@booyah.test"
+    },
+    {
+      "id": "mem_7765fdd83f2b",
+      "key": "scan_1796550501407",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 3,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-06T09:48:21.408Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796550501005@booyah.test"
+    },
+    {
+      "id": "mem_16db93e169be",
+      "key": "scan_1796550269655",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 3,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-06T09:44:29.655Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796550269202@booyah.test"
+    },
+    {
+      "id": "mem_3240b0eb704e",
+      "key": "scan_1796545732976",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 3,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-06T08:28:52.977Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796545732559@booyah.test"
+    },
+    {
+      "id": "mem_759dc3cb2af0",
+      "key": "scan_1796545675224",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 3,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-06T08:27:55.224Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796545674870@booyah.test"
+    },
+    {
+      "id": "mem_8ba035447816",
+      "key": "scan_1796471222517",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 3,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-05T11:47:02.518Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796471221990@booyah.test"
+    },
+    {
+      "id": "mem_0b3d8c88fc29",
+      "key": "scan_1796471115942",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-05T11:45:15.942Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796471115424@booyah.test"
+    },
+    {
+      "id": "mem_61f03ebd21c6",
+      "key": "scan_1796465786518",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-05T10:16:26.519Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796465786093@booyah.test"
+    },
+    {
+      "id": "mem_e534e865faeb",
+      "key": "scan_1796464620202",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-05T09:57:00.203Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796464619789@booyah.test"
+    },
+    {
+      "id": "mem_365c051e8f0c",
+      "key": "scan_1796313180586",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-03T15:53:00.586Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796313180147@booyah.test"
+    },
+    {
+      "id": "mem_a36dea60159c",
+      "key": "scan_1796138482709",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-01T15:21:22.709Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796138482313@booyah.test"
+    },
+    {
+      "id": "mem_24a854e98751",
+      "key": "scan_1796138220752",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-01T15:17:00.752Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796138220410@booyah.test"
+    },
+    {
+      "id": "mem_6080dc6104ea",
+      "key": "scan_1796137996006",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-01T15:13:16.007Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796137995602@booyah.test"
+    },
+    {
+      "id": "mem_7ca82d845db4",
+      "key": "scan_1796137931394",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-12-01T15:12:11.394Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1796137931008@booyah.test"
+    },
+    {
+      "id": "mem_ea3ab536bceb",
+      "key": "scan_1795862133496",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-11-28T10:35:33.496Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1795862133199@booyah.test"
+    },
+    {
+      "id": "mem_9a21ff92b4c2",
+      "key": "scan_1795841573463",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-11-28T04:52:53.463Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1795841573177@booyah.test"
+    },
+    {
+      "id": "mem_9866dac1205a",
+      "key": "scan_1795798211223",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-11-27T16:50:11.223Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1795798210932@booyah.test"
+    },
+    {
+      "id": "mem_276a707a09a1",
+      "key": "scan_1795798148221",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-11-27T16:49:08.221Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:bug_detection",
+      "version": 1,
+      "writtenBy": "owner.ai.1795798147949@booyah.test"
+    },
+    {
+      "id": "mem_58b74b03cc5a",
+      "key": "scan_1795593107063",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-11-25T07:51:47.063Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_5e90ce00f6ea",
+      "key": "scan_1795593037212",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-11-25T07:50:37.212Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_ab9269d1c3d4",
+      "key": "scan_1795591317449",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-11-25T07:21:57.449Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_79c02b85dac9",
+      "key": "scan_1795513860632",
+      "summary": "Bug Detection AI: 2 findings (1 critical)",
+      "data": {
+        "totalCapturedErrors": 2,
+        "unresolvedErrors": 2,
+        "repeatedErrors": 1,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-11-24T09:51:00.633Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_ec325ac70dc1",
+      "key": "scan_1795512260278",
+      "summary": "Bug Detection AI: 1 findings (0 critical)",
+      "data": {
+        "totalCapturedErrors": 1,
+        "unresolvedErrors": 1,
+        "repeatedErrors": 0,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-11-24T09:24:20.278Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_5b6eb4c6abe5",
+      "key": "scan_1795512207444",
+      "summary": "Bug Detection AI: 1 findings (0 critical)",
+      "data": {
+        "totalCapturedErrors": 1,
+        "unresolvedErrors": 1,
+        "repeatedErrors": 0,
+        "openBugTickets": 0
+      },
+      "recordedAt": "2026-11-24T09:23:27.444Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    }
+  ],
+  "layers": {
+    "working": {
+      "layer": "working",
+      "entryCount": 0,
+      "maxEntries": 25,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-27T16:49:08.221Z",
+      "entries": []
+    },
+    "episodic": {
+      "layer": "episodic",
+      "entryCount": 24,
+      "maxEntries": 60,
+      "sizeBytes": 8847,
+      "integrityHash": "b3cfe302e20fec4a648e47fa604821d2b53ac32c2d733b4ec3d193476a6b151b",
+      "updatedAt": "2026-12-06T09:49:21.497Z",
+      "entries": [
+        {
+          "id": "mem_41bfa1667aee",
+          "key": "scan_1796550561496",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 3,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-06T09:49:21.497Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796550561094@booyah.test"
+        },
+        {
+          "id": "mem_7765fdd83f2b",
+          "key": "scan_1796550501407",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 3,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-06T09:48:21.408Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796550501005@booyah.test"
+        },
+        {
+          "id": "mem_16db93e169be",
+          "key": "scan_1796550269655",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 3,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-06T09:44:29.655Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796550269202@booyah.test"
+        },
+        {
+          "id": "mem_3240b0eb704e",
+          "key": "scan_1796545732976",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 3,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-06T08:28:52.977Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796545732559@booyah.test"
+        },
+        {
+          "id": "mem_759dc3cb2af0",
+          "key": "scan_1796545675224",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 3,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-06T08:27:55.224Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796545674870@booyah.test"
+        },
+        {
+          "id": "mem_8ba035447816",
+          "key": "scan_1796471222517",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 3,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-05T11:47:02.518Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796471221990@booyah.test"
+        },
+        {
+          "id": "mem_0b3d8c88fc29",
+          "key": "scan_1796471115942",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-05T11:45:15.942Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796471115424@booyah.test"
+        },
+        {
+          "id": "mem_61f03ebd21c6",
+          "key": "scan_1796465786518",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-05T10:16:26.519Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796465786093@booyah.test"
+        },
+        {
+          "id": "mem_e534e865faeb",
+          "key": "scan_1796464620202",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-05T09:57:00.203Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796464619789@booyah.test"
+        },
+        {
+          "id": "mem_365c051e8f0c",
+          "key": "scan_1796313180586",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-03T15:53:00.586Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796313180147@booyah.test"
+        },
+        {
+          "id": "mem_a36dea60159c",
+          "key": "scan_1796138482709",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-01T15:21:22.709Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796138482313@booyah.test"
+        },
+        {
+          "id": "mem_24a854e98751",
+          "key": "scan_1796138220752",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-01T15:17:00.752Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796138220410@booyah.test"
+        },
+        {
+          "id": "mem_6080dc6104ea",
+          "key": "scan_1796137996006",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-01T15:13:16.007Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796137995602@booyah.test"
+        },
+        {
+          "id": "mem_7ca82d845db4",
+          "key": "scan_1796137931394",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-12-01T15:12:11.394Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1796137931008@booyah.test"
+        },
+        {
+          "id": "mem_ea3ab536bceb",
+          "key": "scan_1795862133496",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-11-28T10:35:33.496Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1795862133199@booyah.test"
+        },
+        {
+          "id": "mem_9a21ff92b4c2",
+          "key": "scan_1795841573463",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-11-28T04:52:53.463Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1795841573177@booyah.test"
+        },
+        {
+          "id": "mem_9866dac1205a",
+          "key": "scan_1795798211223",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-11-27T16:50:11.223Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1795798210932@booyah.test"
+        },
+        {
+          "id": "mem_276a707a09a1",
+          "key": "scan_1795798148221",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-11-27T16:49:08.221Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:bug_detection",
+          "version": 1,
+          "writtenBy": "owner.ai.1795798147949@booyah.test"
+        },
+        {
+          "id": "mem_58b74b03cc5a",
+          "key": "scan_1795593107063",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-11-25T07:51:47.063Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_5e90ce00f6ea",
+          "key": "scan_1795593037212",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-11-25T07:50:37.212Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_ab9269d1c3d4",
+          "key": "scan_1795591317449",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-11-25T07:21:57.449Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_79c02b85dac9",
+          "key": "scan_1795513860632",
+          "summary": "Bug Detection AI: 2 findings (1 critical)",
+          "data": {
+            "totalCapturedErrors": 2,
+            "unresolvedErrors": 2,
+            "repeatedErrors": 1,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-11-24T09:51:00.633Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_ec325ac70dc1",
+          "key": "scan_1795512260278",
+          "summary": "Bug Detection AI: 1 findings (0 critical)",
+          "data": {
+            "totalCapturedErrors": 1,
+            "unresolvedErrors": 1,
+            "repeatedErrors": 0,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-11-24T09:24:20.278Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_5b6eb4c6abe5",
+          "key": "scan_1795512207444",
+          "summary": "Bug Detection AI: 1 findings (0 critical)",
+          "data": {
+            "totalCapturedErrors": 1,
+            "unresolvedErrors": 1,
+            "repeatedErrors": 0,
+            "openBugTickets": 0
+          },
+          "recordedAt": "2026-11-24T09:23:27.444Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        }
+      ]
+    },
+    "knowledge": {
+      "layer": "knowledge",
+      "entryCount": 0,
+      "maxEntries": 80,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-27T16:49:08.221Z",
+      "entries": []
+    },
+    "procedural": {
+      "layer": "procedural",
+      "entryCount": 0,
+      "maxEntries": 45,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-27T16:49:08.221Z",
+      "entries": []
+    },
+    "feedback": {
+      "layer": "feedback",
+      "entryCount": 0,
+      "maxEntries": 50,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-27T16:49:08.221Z",
+      "entries": []
+    }
+  }
+}

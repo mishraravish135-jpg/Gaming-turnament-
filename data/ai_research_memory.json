@@ -1,0 +1,615 @@
+{
+  "updatedAt": "2026-11-26T09:39:07.585Z",
+  "reports": [
+    {
+      "id": "rsh_93231aeae46a",
+      "topic": "Free Fire World Series",
+      "requestedBy": "mishraravish135@gmail.com",
+      "createdAt": "2026-11-26T09:39:06.284Z",
+      "completedAt": "2026-11-26T09:39:07.549Z",
+      "durationMs": 1265,
+      "status": "Partial",
+      "providerUsed": "bing_news_rss + wikidata_api + openalex_works + wikipedia_search + liquipedia_freefire",
+      "plan": {
+        "objective": "Investigate and cross-verify factual evidence for \"Free Fire World Series\" using multiple independent external sources.",
+        "normalizedTopic": "free_fire_world_series",
+        "subQuestions": [
+          "What is the primary verified definition, status, or specification of \"Free Fire World Series\"?",
+          "What official documentation, standards, or announcements corroborate \"Free Fire World Series\"?",
+          "Are there recent updates, limitations, edge cases, or conflicting claims around \"Free Fire World Series\"?"
+        ],
+        "missingInformation": [
+          "Multi-host primary source corroboration with timestamps",
+          "Operational applicability or constraints for BOOYAH ARENA",
+          "Delta check against prior research revision #1 (updated 2026-11-26T09:37:34.951Z)"
+        ],
+        "searchQueries": [
+          "Free Fire World Series",
+          "Free Fire World Series official documentation overview"
+        ],
+        "sourceTypes": [
+          "Official Technical Documentation",
+          "Encyclopedic Reference (Wikipedia)",
+          "Public Web Search Index"
+        ]
+      },
+      "sources": [
+        {
+          "id": "src_1",
+          "title": "Free Fire MAX redeem codes for November 25: Check today&#x27;s list | Mathrubhumi English",
+          "url": "https://english.mathrubhumi.com/technology/free-fire-max-redeem-codes-november-25-2026-xt870vwz",
+          "host": "english.mathrubhumi.com",
+          "provider": "bing_news",
+          "publicationDate": "2026-11-25T12:57:12+05:30",
+          "retrievedAt": "2026-11-26T09:39:07.548Z",
+          "fetchOk": true,
+          "httpStatus": 200,
+          "excerpt": "Free Fire MAX redeem codes for November 25, 2026: Check 14 previously circulated codes, redemption steps and the FFWS 2026 Last Chance schedule.",
+          "extractedFacts": [
+            "Free Fire MAX redeem codes for November 25, 2026: Check 14 previously circulated codes, redemption steps and the FFWS 2026 Last Chance schedule.",
+            "Free Fire MAX redeem codes for November 25 are here. Check the 14 codes players can try and find out when the FFWS 2026 Last Chance matches begin."
+          ],
+          "errorMessage": null
+        },
+        {
+          "id": "src_2",
+          "title": "MSN",
+          "url": "https://www.msn.com/en-us/news/other/loud-snickers-bigetron-and-three-historic-indian-debuts-everything-to-know-before-ffws-2026s-grand-finals/ar-AA2hacED",
+          "host": "www.msn.com",
+          "provider": "bing_news",
+          "publicationDate": "2026-11-10T13:15:21.000Z",
+          "retrievedAt": "2026-11-26T09:39:07.549Z",
+          "fetchOk": true,
+          "httpStatus": 200,
+          "excerpt": "Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, Grand Finals on November 28.",
+          "extractedFacts": [
+            "Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, Grand Finals on November 28."
+          ],
+          "errorMessage": null
+        },
+        {
+          "id": "src_3",
+          "title": "Free Fire: Daybreak Anime to Stage World Premiere at Brazil's CCXP26 this December",
+          "url": "https://www.animenewsnetwork.com/press-release/2026-10-30/free-fire-daybreak-anime-to-stage-world-premiere-at-brazil-ccxp26-this-december/.243376",
+          "host": "www.animenewsnetwork.com",
+          "provider": "bing_news",
+          "publicationDate": "2026-08-21T17:00:00.000Z",
+          "retrievedAt": "2026-11-26T09:39:07.549Z",
+          "fetchOk": false,
+          "httpStatus": 403,
+          "excerpt": "",
+          "extractedFacts": [],
+          "errorMessage": "HTTP 403 while fetching source"
+        },
+        {
+          "id": "src_4",
+          "title": "Free Fire World Series (Wikidata Q115188167)",
+          "url": "https://www.wikidata.org/wiki/Q115188167",
+          "host": "www.wikidata.org",
+          "provider": "wikidata",
+          "publicationDate": "2026-11-21T12:36:48Z",
+          "retrievedAt": "2026-11-26T09:39:07.549Z",
+          "fetchOk": true,
+          "httpStatus": 200,
+          "excerpt": "esports tournament",
+          "extractedFacts": [
+            "Free Fire World Series: esports tournament.",
+            "Verified structured entity record Q115188167 in Wikidata knowledge graph."
+          ],
+          "errorMessage": null
+        },
+        {
+          "id": "src_5",
+          "title": "Jornalismo de e-sports e estratégias de transmidiação: uma análise da cobertura do Free Fire World Series 2019",
+          "url": "https://openalex.org/W4404284894",
+          "host": "openalex.org",
+          "provider": "openalex",
+          "publicationDate": "2022-12-20",
+          "retrievedAt": "2026-11-26T09:39:07.549Z",
+          "fetchOk": true,
+          "httpStatus": 200,
+          "excerpt": "Os esportes eletrônicos cresceram exponencialmente ao longo da última década. A audiência e o dinheiro envolvidos nos campeonatos de videogame aumentaram de 2009 a 2019 sem parar, fazendo os e-sports terem cada vez mais espaço na mídia e estimulando a demanda por conteúdo especializado no assunto.",
+          "extractedFacts": [
+            "Os esportes eletrônicos cresceram exponencialmente ao longo da última década.",
+            "A audiência e o dinheiro envolvidos nos campeonatos de videogame aumentaram de 2009 a 2019 sem parar, fazendo os e-sports terem cada vez mais espaço na mídia e estimulando a demanda por conteúdo especializado no assunto.",
+            "Para atender essa demanda e manter uma grande comunidade de torcedores informada, os veículos jornalísticos que cobrem as competições usam diversas ferramentas digitais - como redes sociais e plataformas de streaming - para enriquecer a experiência dos campeonatos."
+          ],
+          "errorMessage": null
+        },
+        {
+          "id": "src_6",
+          "title": "Free Fire World Series",
+          "url": "https://en.wikipedia.org/wiki/Free_Fire_World_Series",
+          "host": "en.wikipedia.org",
+          "provider": "wikipedia",
+          "publicationDate": "2026-11-19T14:26:56Z",
+          "retrievedAt": "2026-11-26T09:39:07.549Z",
+          "fetchOk": true,
+          "httpStatus": 200,
+          "excerpt": "Free Fire World Series (FFWS) is the annual professional Free Fire world championship tournament hosted by Garena. Teams compete for a total prize pool of US$2 million.",
+          "extractedFacts": [
+            "Free Fire World Series (FFWS) is the annual professional Free Fire world championship tournament hosted by Garena.",
+            "Teams compete for a total prize pool of US$2 million.",
+            "The 2021 edition of the event became world's most watched esports event by peak live viewer count at the time before being overtaken by Mobile Legends: Bang Bang's M7 World Championship.",
+            "%5B%5BWikipedia%3ATemplates+for+discussion%2FLog%2F2025+December+5%23Template%3ASeason+sidebar%5D%5D{{{CRITERION}}} == Overview == The Free Fire World Series uses the Squad Battle Royale mode available in the video game Free Fire.",
+            "48 players (12 teams each one having four players) airdrop onto an island without any weapons or armor."
+          ],
+          "errorMessage": null
+        }
+      ],
+      "findings": [
+        {
+          "claim": "Free Fire MAX redeem codes for November 25, 2026: Check 14 previously circulated codes, redemption steps and the FFWS 2026 Last Chance schedule.",
+          "verificationStatus": "Confirmed Multi-Source",
+          "confidencePct": 87,
+          "supportingSourceIds": [
+            "src_1",
+            "src_2"
+          ],
+          "evidenceSummary": "Corroborated across 2 independent host(s): english.mathrubhumi.com, www.msn.com."
+        },
+        {
+          "claim": "Free Fire MAX redeem codes for November 25 are here. Check the 14 codes players can try and find out when the FFWS 2026 Last Chance matches begin.",
+          "verificationStatus": "Confirmed Multi-Source",
+          "confidencePct": 87,
+          "supportingSourceIds": [
+            "src_1",
+            "src_2"
+          ],
+          "evidenceSummary": "Corroborated across 2 independent host(s): english.mathrubhumi.com, www.msn.com."
+        },
+        {
+          "claim": "Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, Grand Finals on November 28.",
+          "verificationStatus": "Conflicting",
+          "confidencePct": 35,
+          "supportingSourceIds": [
+            "src_2",
+            "src_6"
+          ],
+          "evidenceSummary": "Conflicting assertions observed across www.msn.com and en.wikipedia.org."
+        },
+        {
+          "claim": "Free Fire World Series: esports tournament.",
+          "verificationStatus": "Confirmed Multi-Source",
+          "confidencePct": 87,
+          "supportingSourceIds": [
+            "src_4",
+            "src_6"
+          ],
+          "evidenceSummary": "Corroborated across 2 independent host(s): www.wikidata.org, en.wikipedia.org."
+        },
+        {
+          "claim": "Verified structured entity record Q115188167 in Wikidata knowledge graph.",
+          "verificationStatus": "Single Source",
+          "confidencePct": 62,
+          "supportingSourceIds": [
+            "src_4"
+          ],
+          "evidenceSummary": "Observed in single source (Free Fire World Series (Wikidata Q115188167) · www.wikidata.org)."
+        },
+        {
+          "claim": "Os esportes eletrônicos cresceram exponencialmente ao longo da última década.",
+          "verificationStatus": "Single Source",
+          "confidencePct": 62,
+          "supportingSourceIds": [
+            "src_5"
+          ],
+          "evidenceSummary": "Observed in single source (Jornalismo de e-sports e estratégias de transmidiação: uma análise da cobertura do Free Fire World Series 2019 · openalex.org)."
+        },
+        {
+          "claim": "A audiência e o dinheiro envolvidos nos campeonatos de videogame aumentaram de 2009 a 2019 sem parar, fazendo os e-sports terem cada vez mais espaço na mídia e estimulando a demanda por conteúdo especializado no assunto.",
+          "verificationStatus": "Single Source",
+          "confidencePct": 62,
+          "supportingSourceIds": [
+            "src_5"
+          ],
+          "evidenceSummary": "Observed in single source (Jornalismo de e-sports e estratégias de transmidiação: uma análise da cobertura do Free Fire World Series 2019 · openalex.org)."
+        },
+        {
+          "claim": "Para atender essa demanda e manter uma grande comunidade de torcedores informada, os veículos jornalísticos que cobrem as competições usam diversas ferramentas digitais - como redes sociais e plataformas de streaming - para enriquecer a experiência dos campeonatos.",
+          "verificationStatus": "Single Source",
+          "confidencePct": 62,
+          "supportingSourceIds": [
+            "src_5"
+          ],
+          "evidenceSummary": "Observed in single source (Jornalismo de e-sports e estratégias de transmidiação: uma análise da cobertura do Free Fire World Series 2019 · openalex.org)."
+        },
+        {
+          "claim": "Free Fire World Series (FFWS) is the annual professional Free Fire world championship tournament hosted by Garena.",
+          "verificationStatus": "Confirmed Multi-Source",
+          "confidencePct": 87,
+          "supportingSourceIds": [
+            "src_6",
+            "src_4"
+          ],
+          "evidenceSummary": "Corroborated across 2 independent host(s): en.wikipedia.org, www.wikidata.org."
+        },
+        {
+          "claim": "Teams compete for a total prize pool of US$2 million.",
+          "verificationStatus": "Conflicting",
+          "confidencePct": 35,
+          "supportingSourceIds": [
+            "src_6",
+            "src_2"
+          ],
+          "evidenceSummary": "Conflicting assertions observed across en.wikipedia.org and www.msn.com."
+        },
+        {
+          "claim": "The 2021 edition of the event became world's most watched esports event by peak live viewer count at the time before being overtaken by Mobile Legends: Bang Bang's M7 World Championship.",
+          "verificationStatus": "Single Source",
+          "confidencePct": 62,
+          "supportingSourceIds": [
+            "src_6"
+          ],
+          "evidenceSummary": "Observed in single source (Free Fire World Series · en.wikipedia.org)."
+        },
+        {
+          "claim": "%5B%5BWikipedia%3ATemplates+for+discussion%2FLog%2F2025+December+5%23Template%3ASeason+sidebar%5D%5D{{{CRITERION}}} == Overview == The Free Fire World Series uses the Squad Battle Royale mode available in the video game Free Fire.",
+          "verificationStatus": "Confirmed Multi-Source",
+          "confidencePct": 87,
+          "supportingSourceIds": [
+            "src_6",
+            "src_4"
+          ],
+          "evidenceSummary": "Corroborated across 2 independent host(s): en.wikipedia.org, www.wikidata.org."
+        }
+      ],
+      "supportingEvidence": [
+        "[src_1] Free Fire MAX redeem codes for November 25: Check today&#x27;s list | Mathrubhumi English (https://english.mathrubhumi.com/technology/free-fire-max-redeem-codes-november-25-2026-xt870vwz) · Published: 2026-11-25T12:57:12+05:30: Free Fire MAX redeem codes for November 25, 2026: Check 14 previously circulated codes, redemption steps and the FFWS 2026 Last Chance schedule.",
+        "[src_2] MSN (https://www.msn.com/en-us/news/other/loud-snickers-bigetron-and-three-historic-indian-debuts-everything-to-know-before-ffws-2026s-grand-finals/ar-AA2hacED) · Published: 2026-11-10T13:15:21.000Z: Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, Grand Finals on November 28.",
+        "[src_4] Free Fire World Series (Wikidata Q115188167) (https://www.wikidata.org/wiki/Q115188167) · Published: 2026-11-21T12:36:48Z: esports tournament",
+        "[src_5] Jornalismo de e-sports e estratégias de transmidiação: uma análise da cobertura do Free Fire World Series 2019 (https://openalex.org/W4404284894) · Published: 2022-12-20: Os esportes eletrônicos cresceram exponencialmente ao longo da última década. A audiência e o dinheiro envolvidos nos campeonatos de videogame aumentaram de 2009 a 2019 sem parar, fazendo os e-sports terem cada vez mais espaço na mídia e estimulando a demanda por conteúdo especializado no assunto.",
+        "[src_6] Free Fire World Series (https://en.wikipedia.org/wiki/Free_Fire_World_Series) · Published: 2026-11-19T14:26:56Z: Free Fire World Series (FFWS) is the annual professional Free Fire world championship tournament hosted by Garena. Teams compete for a total prize pool of US$2 million."
+      ],
+      "conflictingInformation": [
+        "Conflict between www.msn.com (\"Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, \") and en.wikipedia.org (\"Teams compete for a total prize pool of US$2 million.\")",
+        "Conflict between en.wikipedia.org (\"Teams compete for a total prize pool of US$2 million.\") and www.msn.com (\"Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, \")"
+      ],
+      "confidenceLevel": "High",
+      "confidenceScorePct": 75,
+      "unknowns": [
+        "2 conflicting assertion(s) require manual Owner/Engineering verification."
+      ],
+      "recommendations": [
+        "Prioritize 5 multi-source confirmed finding(s) when updating internal knowledge or platform workflows.",
+        "Resolve highlighted conflicting source claims manually before trusting automated conclusions.",
+        "Verified report persisted in Research Topic Memory and relayed to Master AI via Bodyguard."
+      ],
+      "errorMessage": null,
+      "relayMessageId": "relay_471ad068ba12",
+      "memoryRecordId": "mem_e2a8f2c1bfb6"
+    },
+    {
+      "id": "rsh_2e7cbd2709ef",
+      "topic": "Free Fire World Series",
+      "requestedBy": "mishraravish135@gmail.com",
+      "createdAt": "2026-11-26T09:37:33.580Z",
+      "completedAt": "2026-11-26T09:37:34.951Z",
+      "durationMs": 1371,
+      "status": "Completed",
+      "providerUsed": "bing_news_rss + wikidata_api + openalex_works + wikipedia_search + liquipedia_freefire",
+      "plan": {
+        "objective": "Investigate and cross-verify factual evidence for \"Free Fire World Series\" using multiple independent external sources.",
+        "normalizedTopic": "free_fire_world_series",
+        "subQuestions": [
+          "What is the primary verified definition, status, or specification of \"Free Fire World Series\"?",
+          "What official documentation, standards, or announcements corroborate \"Free Fire World Series\"?",
+          "Are there recent updates, limitations, edge cases, or conflicting claims around \"Free Fire World Series\"?"
+        ],
+        "missingInformation": [
+          "Multi-host primary source corroboration with timestamps",
+          "Operational applicability or constraints for BOOYAH ARENA"
+        ],
+        "searchQueries": [
+          "Free Fire World Series",
+          "Free Fire World Series official documentation overview"
+        ],
+        "sourceTypes": [
+          "Official Technical Documentation",
+          "Encyclopedic Reference (Wikipedia)",
+          "Public Web Search Index"
+        ]
+      },
+      "sources": [
+        {
+          "id": "src_1",
+          "title": "Free Fire MAX redeem codes for November 25: Check today&#x27;s list | Mathrubhumi English",
+          "url": "https://english.mathrubhumi.com/technology/free-fire-max-redeem-codes-november-25-2026-xt870vwz",
+          "host": "english.mathrubhumi.com",
+          "provider": "bing_news",
+          "publicationDate": "2026-11-25T12:57:12+05:30",
+          "retrievedAt": "2026-11-26T09:37:34.949Z",
+          "fetchOk": true,
+          "httpStatus": 200,
+          "excerpt": "Free Fire MAX redeem codes for November 25, 2026: Check 14 previously circulated codes, redemption steps and the FFWS 2026 Last Chance schedule.",
+          "extractedFacts": [
+            "Free Fire MAX redeem codes for November 25, 2026: Check 14 previously circulated codes, redemption steps and the FFWS 2026 Last Chance schedule.",
+            "Free Fire MAX redeem codes for November 25 are here. Check the 14 codes players can try and find out when the FFWS 2026 Last Chance matches begin."
+          ],
+          "errorMessage": null
+        },
+        {
+          "id": "src_2",
+          "title": "MSN",
+          "url": "https://www.msn.com/en-us/news/other/loud-snickers-bigetron-and-three-historic-indian-debuts-everything-to-know-before-ffws-2026s-grand-finals/ar-AA2hacED",
+          "host": "www.msn.com",
+          "provider": "bing_news",
+          "publicationDate": "2026-11-10T13:15:21.000Z",
+          "retrievedAt": "2026-11-26T09:37:34.950Z",
+          "fetchOk": true,
+          "httpStatus": 200,
+          "excerpt": "Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, Grand Finals on November 28.",
+          "extractedFacts": [
+            "Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, Grand Finals on November 28."
+          ],
+          "errorMessage": null
+        },
+        {
+          "id": "src_3",
+          "title": "Free Fire World Series (Wikidata Q115188167)",
+          "url": "https://www.wikidata.org/wiki/Q115188167",
+          "host": "www.wikidata.org",
+          "provider": "wikidata",
+          "publicationDate": "2026-11-21T12:36:48Z",
+          "retrievedAt": "2026-11-26T09:37:34.951Z",
+          "fetchOk": true,
+          "httpStatus": 200,
+          "excerpt": "esports tournament",
+          "extractedFacts": [
+            "Free Fire World Series: esports tournament.",
+            "Verified structured entity record Q115188167 in Wikidata knowledge graph."
+          ],
+          "errorMessage": null
+        },
+        {
+          "id": "src_4",
+          "title": "Jornalismo de e-sports e estratégias de transmidiação: uma análise da cobertura do Free Fire World Series 2019",
+          "url": "https://openalex.org/W4404284894",
+          "host": "openalex.org",
+          "provider": "openalex",
+          "publicationDate": "2022-12-20",
+          "retrievedAt": "2026-11-26T09:37:34.951Z",
+          "fetchOk": true,
+          "httpStatus": 200,
+          "excerpt": "Os esportes eletrônicos cresceram exponencialmente ao longo da última década. A audiência e o dinheiro envolvidos nos campeonatos de videogame aumentaram de 2009 a 2019 sem parar, fazendo os e-sports terem cada vez mais espaço na mídia e estimulando a demanda por conteúdo especializado no assunto.",
+          "extractedFacts": [
+            "Os esportes eletrônicos cresceram exponencialmente ao longo da última década.",
+            "A audiência e o dinheiro envolvidos nos campeonatos de videogame aumentaram de 2009 a 2019 sem parar, fazendo os e-sports terem cada vez mais espaço na mídia e estimulando a demanda por conteúdo especializado no assunto.",
+            "Para atender essa demanda e manter uma grande comunidade de torcedores informada, os veículos jornalísticos que cobrem as competições usam diversas ferramentas digitais - como redes sociais e plataformas de streaming - para enriquecer a experiência dos campeonatos."
+          ],
+          "errorMessage": null
+        },
+        {
+          "id": "src_5",
+          "title": "Free Fire World Series",
+          "url": "https://en.wikipedia.org/wiki/Free_Fire_World_Series",
+          "host": "en.wikipedia.org",
+          "provider": "wikipedia",
+          "publicationDate": "2026-11-19T14:26:56Z",
+          "retrievedAt": "2026-11-26T09:37:34.951Z",
+          "fetchOk": true,
+          "httpStatus": 200,
+          "excerpt": "Free Fire World Series (FFWS) is the annual professional Free Fire world championship tournament hosted by Garena. Teams compete for a total prize pool of US$2 million.",
+          "extractedFacts": [
+            "Free Fire World Series (FFWS) is the annual professional Free Fire world championship tournament hosted by Garena.",
+            "Teams compete for a total prize pool of US$2 million.",
+            "The 2021 edition of the event became world's most watched esports event by peak live viewer count at the time before being overtaken by Mobile Legends: Bang Bang's M7 World Championship.",
+            "%5B%5BWikipedia%3ATemplates+for+discussion%2FLog%2F2025+December+5%23Template%3ASeason+sidebar%5D%5D{{{CRITERION}}} == Overview == The Free Fire World Series uses the Squad Battle Royale mode available in the video game Free Fire.",
+            "48 players (12 teams each one having four players) airdrop onto an island without any weapons or armor."
+          ],
+          "errorMessage": null
+        },
+        {
+          "id": "src_6",
+          "title": "Free Fire World Series - Liquipedia",
+          "url": "https://liquipedia.net/freefire/wiki/Free_Fire_World_Series",
+          "host": "liquipedia.net",
+          "provider": "liquipedia",
+          "publicationDate": "2026-11-25T20:58:30Z",
+          "retrievedAt": "2026-11-26T09:37:34.951Z",
+          "fetchOk": true,
+          "httpStatus": 200,
+          "excerpt": "Since 2024, each local/regional leagues were rebranded under the FFWS title where top teams would qualify for the Global Finals at the end of the year as the closure to the year's Free Fire competitive season. 2020 Cancellation Due to the COVID-19 pandemic, the FFWS for the 2020 season - alongside the World Cup that wa",
+          "extractedFacts": [
+            "Since 2024, each local/regional leagues were rebranded under the FFWS title where top teams would qualify for the Global Finals at the end of the year as the closure to the year's Free Fire competitive season.",
+            "2020 Cancellation Due to the COVID-19 pandemic, the FFWS for the 2020 season - alongside the World Cup that was supposed to be held in Jakarta during the Summer, were both cancelled.",
+            "2021 - 2022 The FFWS returned and was held bi-anually in 2021 (Singapore during the Summer while the November iteration cancelled) and 2022 (Sentosa and Bangkok respectively).",
+            "2023 In 2023, the FFWS was only held at the end of the year as the Summer iteration was replaced with the SEA Invitational .",
+            "2024 - Present Starting from 2024, every regional league have been rebranded under the FFWS title branding (including SEA, Brazil, LATAM, MEA, and Pakistan) &#91; 1 &#93; ."
+          ],
+          "errorMessage": null
+        }
+      ],
+      "findings": [
+        {
+          "claim": "Free Fire MAX redeem codes for November 25, 2026: Check 14 previously circulated codes, redemption steps and the FFWS 2026 Last Chance schedule.",
+          "verificationStatus": "Conflicting",
+          "confidencePct": 35,
+          "supportingSourceIds": [
+            "src_1",
+            "src_6"
+          ],
+          "evidenceSummary": "Conflicting assertions observed across english.mathrubhumi.com and liquipedia.net."
+        },
+        {
+          "claim": "Free Fire MAX redeem codes for November 25 are here. Check the 14 codes players can try and find out when the FFWS 2026 Last Chance matches begin.",
+          "verificationStatus": "Conflicting",
+          "confidencePct": 35,
+          "supportingSourceIds": [
+            "src_1",
+            "src_6"
+          ],
+          "evidenceSummary": "Conflicting assertions observed across english.mathrubhumi.com and liquipedia.net."
+        },
+        {
+          "claim": "Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, Grand Finals on November 28.",
+          "verificationStatus": "Conflicting",
+          "confidencePct": 35,
+          "supportingSourceIds": [
+            "src_2",
+            "src_5"
+          ],
+          "evidenceSummary": "Conflicting assertions observed across www.msn.com and en.wikipedia.org."
+        },
+        {
+          "claim": "Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, Grand Finals on November 28.",
+          "verificationStatus": "Conflicting",
+          "confidencePct": 35,
+          "supportingSourceIds": [
+            "src_2",
+            "src_6"
+          ],
+          "evidenceSummary": "Conflicting assertions observed across www.msn.com and liquipedia.net."
+        },
+        {
+          "claim": "Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, Grand Finals on November 28.",
+          "verificationStatus": "Conflicting",
+          "confidencePct": 35,
+          "supportingSourceIds": [
+            "src_2",
+            "src_6"
+          ],
+          "evidenceSummary": "Conflicting assertions observed across www.msn.com and liquipedia.net."
+        },
+        {
+          "claim": "Free Fire World Series: esports tournament.",
+          "verificationStatus": "Confirmed Multi-Source",
+          "confidencePct": 87,
+          "supportingSourceIds": [
+            "src_3",
+            "src_5"
+          ],
+          "evidenceSummary": "Corroborated across 2 independent host(s): www.wikidata.org, en.wikipedia.org."
+        },
+        {
+          "claim": "Verified structured entity record Q115188167 in Wikidata knowledge graph.",
+          "verificationStatus": "Single Source",
+          "confidencePct": 62,
+          "supportingSourceIds": [
+            "src_3"
+          ],
+          "evidenceSummary": "Observed in single source (Free Fire World Series (Wikidata Q115188167) · www.wikidata.org)."
+        },
+        {
+          "claim": "Os esportes eletrônicos cresceram exponencialmente ao longo da última década.",
+          "verificationStatus": "Single Source",
+          "confidencePct": 62,
+          "supportingSourceIds": [
+            "src_4"
+          ],
+          "evidenceSummary": "Observed in single source (Jornalismo de e-sports e estratégias de transmidiação: uma análise da cobertura do Free Fire World Series 2019 · openalex.org)."
+        },
+        {
+          "claim": "A audiência e o dinheiro envolvidos nos campeonatos de videogame aumentaram de 2009 a 2019 sem parar, fazendo os e-sports terem cada vez mais espaço na mídia e estimulando a demanda por conteúdo especializado no assunto.",
+          "verificationStatus": "Single Source",
+          "confidencePct": 62,
+          "supportingSourceIds": [
+            "src_4"
+          ],
+          "evidenceSummary": "Observed in single source (Jornalismo de e-sports e estratégias de transmidiação: uma análise da cobertura do Free Fire World Series 2019 · openalex.org)."
+        },
+        {
+          "claim": "Para atender essa demanda e manter uma grande comunidade de torcedores informada, os veículos jornalísticos que cobrem as competições usam diversas ferramentas digitais - como redes sociais e plataformas de streaming - para enriquecer a experiência dos campeonatos.",
+          "verificationStatus": "Single Source",
+          "confidencePct": 62,
+          "supportingSourceIds": [
+            "src_4"
+          ],
+          "evidenceSummary": "Observed in single source (Jornalismo de e-sports e estratégias de transmidiação: uma análise da cobertura do Free Fire World Series 2019 · openalex.org)."
+        },
+        {
+          "claim": "Free Fire World Series (FFWS) is the annual professional Free Fire world championship tournament hosted by Garena.",
+          "verificationStatus": "Confirmed Multi-Source",
+          "confidencePct": 95,
+          "supportingSourceIds": [
+            "src_5",
+            "src_1",
+            "src_2",
+            "src_3",
+            "src_6"
+          ],
+          "evidenceSummary": "Corroborated across 5 independent host(s): en.wikipedia.org, english.mathrubhumi.com, www.msn.com, www.wikidata.org, liquipedia.net."
+        },
+        {
+          "claim": "Teams compete for a total prize pool of US$2 million.",
+          "verificationStatus": "Conflicting",
+          "confidencePct": 35,
+          "supportingSourceIds": [
+            "src_5",
+            "src_2"
+          ],
+          "evidenceSummary": "Conflicting assertions observed across en.wikipedia.org and www.msn.com."
+        },
+        {
+          "claim": "The 2021 edition of the event became world's most watched esports event by peak live viewer count at the time before being overtaken by Mobile Legends: Bang Bang's M7 World Championship.",
+          "verificationStatus": "Single Source",
+          "confidencePct": 62,
+          "supportingSourceIds": [
+            "src_5"
+          ],
+          "evidenceSummary": "Observed in single source (Free Fire World Series · en.wikipedia.org)."
+        }
+      ],
+      "supportingEvidence": [
+        "[src_1] Free Fire MAX redeem codes for November 25: Check today&#x27;s list | Mathrubhumi English (https://english.mathrubhumi.com/technology/free-fire-max-redeem-codes-november-25-2026-xt870vwz) · Published: 2026-11-25T12:57:12+05:30: Free Fire MAX redeem codes for November 25, 2026: Check 14 previously circulated codes, redemption steps and the FFWS 2026 Last Chance schedule.",
+        "[src_2] MSN (https://www.msn.com/en-us/news/other/loud-snickers-bigetron-and-three-historic-indian-debuts-everything-to-know-before-ffws-2026s-grand-finals/ar-AA2hacED) · Published: 2026-11-10T13:15:21.000Z: Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, Grand Finals on November 28.",
+        "[src_3] Free Fire World Series (Wikidata Q115188167) (https://www.wikidata.org/wiki/Q115188167) · Published: 2026-11-21T12:36:48Z: esports tournament",
+        "[src_4] Jornalismo de e-sports e estratégias de transmidiação: uma análise da cobertura do Free Fire World Series 2019 (https://openalex.org/W4404284894) · Published: 2022-12-20: Os esportes eletrônicos cresceram exponencialmente ao longo da última década. A audiência e o dinheiro envolvidos nos campeonatos de videogame aumentaram de 2009 a 2019 sem parar, fazendo os e-sports terem cada vez mais espaço na mídia e estimulando a demanda por conteúdo especializado no assunto.",
+        "[src_5] Free Fire World Series (https://en.wikipedia.org/wiki/Free_Fire_World_Series) · Published: 2026-11-19T14:26:56Z: Free Fire World Series (FFWS) is the annual professional Free Fire world championship tournament hosted by Garena. Teams compete for a total prize pool of US$2 million.",
+        "[src_6] Free Fire World Series - Liquipedia (https://liquipedia.net/freefire/wiki/Free_Fire_World_Series) · Published: 2026-11-25T20:58:30Z: Since 2024, each local/regional leagues were rebranded under the FFWS title where top teams would qualify for the Global Finals at the end of the year as the closure to the year's Free Fire competitive season. 2020 Cancellation Due to the COVID-19 pandemic, the FFWS for the 2020 season - alongside the World Cup that wa"
+      ],
+      "conflictingInformation": [
+        "Conflict between english.mathrubhumi.com (\"Free Fire MAX redeem codes for November 25, 2026: Check 14 previously circulated codes, redemption steps and t\") and liquipedia.net (\"Since 2024, each local/regional leagues were rebranded under the FFWS title where top teams would qualify for \")",
+        "Conflict between english.mathrubhumi.com (\"Free Fire MAX redeem codes for November 25 are here. Check the 14 codes players can try and find out when the \") and liquipedia.net (\"Since 2024, each local/regional leagues were rebranded under the FFWS title where top teams would qualify for \")",
+        "Conflict between www.msn.com (\"Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, \") and en.wikipedia.org (\"Teams compete for a total prize pool of US$2 million.\")",
+        "Conflict between www.msn.com (\"Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, \") and liquipedia.net (\"Since 2024, each local/regional leagues were rebranded under the FFWS title where top teams would qualify for \")",
+        "Conflict between www.msn.com (\"Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, \") and liquipedia.net (\"2021 - 2022 The FFWS returned and was held bi-anually in 2021 (Singapore during the Summer while the November \")",
+        "Conflict between en.wikipedia.org (\"Teams compete for a total prize pool of US$2 million.\") and www.msn.com (\"Free Fire's FFWS Global Finals 2026 opens in Bangkok with near-double viewership. 24 teams, $1.2M prize pool, \")"
+      ],
+      "confidenceLevel": "Medium",
+      "confidenceScorePct": 60,
+      "unknowns": [
+        "6 conflicting assertion(s) require manual Owner/Engineering verification."
+      ],
+      "recommendations": [
+        "Prioritize 2 multi-source confirmed finding(s) when updating internal knowledge or platform workflows.",
+        "Resolve highlighted conflicting source claims manually before trusting automated conclusions.",
+        "Verified report persisted in Research Topic Memory and relayed to Master AI via Bodyguard."
+      ],
+      "errorMessage": null,
+      "relayMessageId": "relay_2c1a18335524",
+      "memoryRecordId": "mem_12beecdbc9d9"
+    }
+  ],
+  "topicKnowledge": {
+    "free_fire_world_series": {
+      "topicKey": "free_fire_world_series",
+      "title": "Free Fire World Series",
+      "summary": "Free Fire MAX redeem codes for November 25, 2026: Check 14 previously circulated codes, redemption steps and the FFWS 2026 Last Chance schedule.",
+      "confirmedFacts": [
+        "Free Fire MAX redeem codes for November 25, 2026: Check 14 previously circulated codes, redemption steps and the FFWS 2026 Last Chance schedule.",
+        "Free Fire MAX redeem codes for November 25 are here. Check the 14 codes players can try and find out when the FFWS 2026 Last Chance matches begin.",
+        "Free Fire World Series: esports tournament.",
+        "Verified structured entity record Q115188167 in Wikidata knowledge graph.",
+        "Os esportes eletrônicos cresceram exponencialmente ao longo da última década.",
+        "A audiência e o dinheiro envolvidos nos campeonatos de videogame aumentaram de 2009 a 2019 sem parar, fazendo os e-sports terem cada vez mais espaço na mídia e estimulando a demanda por conteúdo especializado no assunto.",
+        "Para atender essa demanda e manter uma grande comunidade de torcedores informada, os veículos jornalísticos que cobrem as competições usam diversas ferramentas digitais - como redes sociais e plataformas de streaming - para enriquecer a experiência dos campeonatos.",
+        "Free Fire World Series (FFWS) is the annual professional Free Fire world championship tournament hosted by Garena."
+      ],
+      "sourceUrls": [
+        "https://english.mathrubhumi.com/technology/free-fire-max-redeem-codes-november-25-2026-xt870vwz",
+        "https://www.msn.com/en-us/news/other/loud-snickers-bigetron-and-three-historic-indian-debuts-everything-to-know-before-ffws-2026s-grand-finals/ar-AA2hacED",
+        "https://www.wikidata.org/wiki/Q115188167",
+        "https://openalex.org/W4404284894",
+        "https://en.wikipedia.org/wiki/Free_Fire_World_Series"
+      ],
+      "confidenceScorePct": 75,
+      "lastUpdatedAt": "2026-11-26T09:39:07.549Z",
+      "reportIds": [
+        "rsh_93231aeae46a",
+        "rsh_2e7cbd2709ef"
+      ],
+      "revisionCount": 2
+    }
+  }
+}

@@ -1,0 +1,896 @@
+{
+  "departmentId": "development",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-06T09:49:21.635Z",
+  "entryCount": 25,
+  "sizeBytes": 9246,
+  "integrityHash": "3dfffa302c9ad31ccc83e60868b020794b0c9a9c5a3a39f2ac75474cbea0af51",
+  "entries": [
+    {
+      "id": "mem_1cbdd3d95b65",
+      "key": "scan_1796550561634",
+      "summary": "Development AI: 6 findings (2 critical)",
+      "data": {
+        "integrityFindings": 6,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-06T09:49:21.635Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796550561094@booyah.test"
+    },
+    {
+      "id": "mem_68dafd05af20",
+      "key": "scan_1796550501525",
+      "summary": "Development AI: 6 findings (2 critical)",
+      "data": {
+        "integrityFindings": 6,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-06T09:48:21.525Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796550501005@booyah.test"
+    },
+    {
+      "id": "mem_bd5ce55fe4d4",
+      "key": "scan_1796550269789",
+      "summary": "Development AI: 6 findings (2 critical)",
+      "data": {
+        "integrityFindings": 6,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-06T09:44:29.790Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796550269202@booyah.test"
+    },
+    {
+      "id": "mem_775d9a07790a",
+      "key": "scan_1796545733096",
+      "summary": "Development AI: 6 findings (2 critical)",
+      "data": {
+        "integrityFindings": 6,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-06T08:28:53.097Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796545732559@booyah.test"
+    },
+    {
+      "id": "mem_a9db79f172f8",
+      "key": "scan_1796545675323",
+      "summary": "Development AI: 6 findings (2 critical)",
+      "data": {
+        "integrityFindings": 6,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-06T08:27:55.323Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796545674870@booyah.test"
+    },
+    {
+      "id": "mem_8c895624c1b5",
+      "key": "scan_1796471222657",
+      "summary": "Development AI: 7 findings (2 critical)",
+      "data": {
+        "integrityFindings": 7,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-05T11:47:02.657Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796471221990@booyah.test"
+    },
+    {
+      "id": "mem_08c6c929fd45",
+      "key": "scan_1796471116059",
+      "summary": "Development AI: 7 findings (2 critical)",
+      "data": {
+        "integrityFindings": 7,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-05T11:45:16.059Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796471115424@booyah.test"
+    },
+    {
+      "id": "mem_3b80588e59fe",
+      "key": "scan_1796465786648",
+      "summary": "Development AI: 7 findings (2 critical)",
+      "data": {
+        "integrityFindings": 7,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-05T10:16:26.648Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796465786093@booyah.test"
+    },
+    {
+      "id": "mem_8f51e64d35bd",
+      "key": "scan_1796464620319",
+      "summary": "Development AI: 7 findings (2 critical)",
+      "data": {
+        "integrityFindings": 7,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-05T09:57:00.319Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796464619789@booyah.test"
+    },
+    {
+      "id": "mem_61caa57c9211",
+      "key": "scan_1796313180702",
+      "summary": "Development AI: 6 findings (2 critical)",
+      "data": {
+        "integrityFindings": 6,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-03T15:53:00.703Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796313180147@booyah.test"
+    },
+    {
+      "id": "mem_78aa3f8f6159",
+      "key": "scan_1796138482820",
+      "summary": "Development AI: 6 findings (2 critical)",
+      "data": {
+        "integrityFindings": 6,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-01T15:21:22.820Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796138482313@booyah.test"
+    },
+    {
+      "id": "mem_79dcfe186476",
+      "key": "scan_1796138220858",
+      "summary": "Development AI: 6 findings (2 critical)",
+      "data": {
+        "integrityFindings": 6,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-01T15:17:00.858Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796138220410@booyah.test"
+    },
+    {
+      "id": "mem_445aa01fd2fb",
+      "key": "scan_1796137996110",
+      "summary": "Development AI: 6 findings (2 critical)",
+      "data": {
+        "integrityFindings": 6,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-01T15:13:16.110Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796137995602@booyah.test"
+    },
+    {
+      "id": "mem_8f64c2bd3395",
+      "key": "scan_1796137931512",
+      "summary": "Development AI: 6 findings (2 critical)",
+      "data": {
+        "integrityFindings": 6,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-12-01T15:12:11.512Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1796137931008@booyah.test"
+    },
+    {
+      "id": "mem_32c0e24aaee5",
+      "key": "scan_1795862133594",
+      "summary": "Development AI: 7 findings (2 critical)",
+      "data": {
+        "integrityFindings": 7,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-11-28T10:35:33.594Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1795862133199@booyah.test"
+    },
+    {
+      "id": "mem_91edf811512c",
+      "key": "scan_1795841573551",
+      "summary": "Development AI: 10 findings (2 critical)",
+      "data": {
+        "integrityFindings": 10,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-11-28T04:52:53.551Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1795841573177@booyah.test"
+    },
+    {
+      "id": "mem_361fbd8723e3",
+      "key": "scan_1795798211306",
+      "summary": "Development AI: 10 findings (2 critical)",
+      "data": {
+        "integrityFindings": 10,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-11-27T16:50:11.306Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1795798210932@booyah.test"
+    },
+    {
+      "id": "mem_3fc023fee08a",
+      "key": "scan_1795798148291",
+      "summary": "Development AI: 10 findings (2 critical)",
+      "data": {
+        "integrityFindings": 10,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-11-27T16:49:08.291Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1795798147949@booyah.test"
+    },
+    {
+      "id": "mem_2c76ccafec02",
+      "key": "scan_1795598885873",
+      "summary": "Development AI: 7 findings (2 critical)",
+      "data": {
+        "integrityFindings": 7,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-11-25T09:28:05.873Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "sourceRef": "module_scan:development",
+      "version": 1,
+      "writtenBy": "owner.ai.1795598885539@booyah.test"
+    },
+    {
+      "id": "mem_38c7a31b1915",
+      "key": "scan_1795593107093",
+      "summary": "Development AI: 7 findings (2 critical)",
+      "data": {
+        "integrityFindings": 7,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-11-25T07:51:47.093Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_a55085c4a09f",
+      "key": "scan_1795593037238",
+      "summary": "Development AI: 7 findings (2 critical)",
+      "data": {
+        "integrityFindings": 7,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-11-25T07:50:37.238Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_ceb92e65bfe6",
+      "key": "scan_1795591317473",
+      "summary": "Development AI: 7 findings (2 critical)",
+      "data": {
+        "integrityFindings": 7,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-11-25T07:21:57.473Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_2a80b5ac8df4",
+      "key": "scan_1795513860671",
+      "summary": "Development AI: 7 findings (2 critical)",
+      "data": {
+        "integrityFindings": 7,
+        "unresolvedErrors": 2,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-11-24T09:51:00.671Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_2241b5129b50",
+      "key": "scan_1795512260303",
+      "summary": "Development AI: 7 findings (2 critical)",
+      "data": {
+        "integrityFindings": 7,
+        "unresolvedErrors": 1,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-11-24T09:24:20.303Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_cb553d7cbabc",
+      "key": "scan_1795512207468",
+      "summary": "Development AI: 7 findings (2 critical)",
+      "data": {
+        "integrityFindings": 7,
+        "unresolvedErrors": 1,
+        "pendingRepairProposals": 0,
+        "openDisputes": 1
+      },
+      "recordedAt": "2026-11-24T09:23:27.468Z",
+      "accuracyTag": "anomaly",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    }
+  ],
+  "layers": {
+    "working": {
+      "layer": "working",
+      "entryCount": 0,
+      "maxEntries": 25,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-25T09:28:05.873Z",
+      "entries": []
+    },
+    "episodic": {
+      "layer": "episodic",
+      "entryCount": 25,
+      "maxEntries": 60,
+      "sizeBytes": 9246,
+      "integrityHash": "3dfffa302c9ad31ccc83e60868b020794b0c9a9c5a3a39f2ac75474cbea0af51",
+      "updatedAt": "2026-12-06T09:49:21.635Z",
+      "entries": [
+        {
+          "id": "mem_1cbdd3d95b65",
+          "key": "scan_1796550561634",
+          "summary": "Development AI: 6 findings (2 critical)",
+          "data": {
+            "integrityFindings": 6,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-06T09:49:21.635Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796550561094@booyah.test"
+        },
+        {
+          "id": "mem_68dafd05af20",
+          "key": "scan_1796550501525",
+          "summary": "Development AI: 6 findings (2 critical)",
+          "data": {
+            "integrityFindings": 6,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-06T09:48:21.525Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796550501005@booyah.test"
+        },
+        {
+          "id": "mem_bd5ce55fe4d4",
+          "key": "scan_1796550269789",
+          "summary": "Development AI: 6 findings (2 critical)",
+          "data": {
+            "integrityFindings": 6,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-06T09:44:29.790Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796550269202@booyah.test"
+        },
+        {
+          "id": "mem_775d9a07790a",
+          "key": "scan_1796545733096",
+          "summary": "Development AI: 6 findings (2 critical)",
+          "data": {
+            "integrityFindings": 6,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-06T08:28:53.097Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796545732559@booyah.test"
+        },
+        {
+          "id": "mem_a9db79f172f8",
+          "key": "scan_1796545675323",
+          "summary": "Development AI: 6 findings (2 critical)",
+          "data": {
+            "integrityFindings": 6,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-06T08:27:55.323Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796545674870@booyah.test"
+        },
+        {
+          "id": "mem_8c895624c1b5",
+          "key": "scan_1796471222657",
+          "summary": "Development AI: 7 findings (2 critical)",
+          "data": {
+            "integrityFindings": 7,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-05T11:47:02.657Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796471221990@booyah.test"
+        },
+        {
+          "id": "mem_08c6c929fd45",
+          "key": "scan_1796471116059",
+          "summary": "Development AI: 7 findings (2 critical)",
+          "data": {
+            "integrityFindings": 7,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-05T11:45:16.059Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796471115424@booyah.test"
+        },
+        {
+          "id": "mem_3b80588e59fe",
+          "key": "scan_1796465786648",
+          "summary": "Development AI: 7 findings (2 critical)",
+          "data": {
+            "integrityFindings": 7,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-05T10:16:26.648Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796465786093@booyah.test"
+        },
+        {
+          "id": "mem_8f51e64d35bd",
+          "key": "scan_1796464620319",
+          "summary": "Development AI: 7 findings (2 critical)",
+          "data": {
+            "integrityFindings": 7,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-05T09:57:00.319Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796464619789@booyah.test"
+        },
+        {
+          "id": "mem_61caa57c9211",
+          "key": "scan_1796313180702",
+          "summary": "Development AI: 6 findings (2 critical)",
+          "data": {
+            "integrityFindings": 6,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-03T15:53:00.703Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796313180147@booyah.test"
+        },
+        {
+          "id": "mem_78aa3f8f6159",
+          "key": "scan_1796138482820",
+          "summary": "Development AI: 6 findings (2 critical)",
+          "data": {
+            "integrityFindings": 6,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-01T15:21:22.820Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796138482313@booyah.test"
+        },
+        {
+          "id": "mem_79dcfe186476",
+          "key": "scan_1796138220858",
+          "summary": "Development AI: 6 findings (2 critical)",
+          "data": {
+            "integrityFindings": 6,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-01T15:17:00.858Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796138220410@booyah.test"
+        },
+        {
+          "id": "mem_445aa01fd2fb",
+          "key": "scan_1796137996110",
+          "summary": "Development AI: 6 findings (2 critical)",
+          "data": {
+            "integrityFindings": 6,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-01T15:13:16.110Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796137995602@booyah.test"
+        },
+        {
+          "id": "mem_8f64c2bd3395",
+          "key": "scan_1796137931512",
+          "summary": "Development AI: 6 findings (2 critical)",
+          "data": {
+            "integrityFindings": 6,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-12-01T15:12:11.512Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1796137931008@booyah.test"
+        },
+        {
+          "id": "mem_32c0e24aaee5",
+          "key": "scan_1795862133594",
+          "summary": "Development AI: 7 findings (2 critical)",
+          "data": {
+            "integrityFindings": 7,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-11-28T10:35:33.594Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1795862133199@booyah.test"
+        },
+        {
+          "id": "mem_91edf811512c",
+          "key": "scan_1795841573551",
+          "summary": "Development AI: 10 findings (2 critical)",
+          "data": {
+            "integrityFindings": 10,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-11-28T04:52:53.551Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1795841573177@booyah.test"
+        },
+        {
+          "id": "mem_361fbd8723e3",
+          "key": "scan_1795798211306",
+          "summary": "Development AI: 10 findings (2 critical)",
+          "data": {
+            "integrityFindings": 10,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-11-27T16:50:11.306Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1795798210932@booyah.test"
+        },
+        {
+          "id": "mem_3fc023fee08a",
+          "key": "scan_1795798148291",
+          "summary": "Development AI: 10 findings (2 critical)",
+          "data": {
+            "integrityFindings": 10,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-11-27T16:49:08.291Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1795798147949@booyah.test"
+        },
+        {
+          "id": "mem_2c76ccafec02",
+          "key": "scan_1795598885873",
+          "summary": "Development AI: 7 findings (2 critical)",
+          "data": {
+            "integrityFindings": 7,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-11-25T09:28:05.873Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "sourceRef": "module_scan:development",
+          "version": 1,
+          "writtenBy": "owner.ai.1795598885539@booyah.test"
+        },
+        {
+          "id": "mem_38c7a31b1915",
+          "key": "scan_1795593107093",
+          "summary": "Development AI: 7 findings (2 critical)",
+          "data": {
+            "integrityFindings": 7,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-11-25T07:51:47.093Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_a55085c4a09f",
+          "key": "scan_1795593037238",
+          "summary": "Development AI: 7 findings (2 critical)",
+          "data": {
+            "integrityFindings": 7,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-11-25T07:50:37.238Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_ceb92e65bfe6",
+          "key": "scan_1795591317473",
+          "summary": "Development AI: 7 findings (2 critical)",
+          "data": {
+            "integrityFindings": 7,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-11-25T07:21:57.473Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_2a80b5ac8df4",
+          "key": "scan_1795513860671",
+          "summary": "Development AI: 7 findings (2 critical)",
+          "data": {
+            "integrityFindings": 7,
+            "unresolvedErrors": 2,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-11-24T09:51:00.671Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_2241b5129b50",
+          "key": "scan_1795512260303",
+          "summary": "Development AI: 7 findings (2 critical)",
+          "data": {
+            "integrityFindings": 7,
+            "unresolvedErrors": 1,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-11-24T09:24:20.303Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_cb553d7cbabc",
+          "key": "scan_1795512207468",
+          "summary": "Development AI: 7 findings (2 critical)",
+          "data": {
+            "integrityFindings": 7,
+            "unresolvedErrors": 1,
+            "pendingRepairProposals": 0,
+            "openDisputes": 1
+          },
+          "recordedAt": "2026-11-24T09:23:27.468Z",
+          "accuracyTag": "anomaly",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        }
+      ]
+    },
+    "knowledge": {
+      "layer": "knowledge",
+      "entryCount": 0,
+      "maxEntries": 80,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-25T09:28:05.873Z",
+      "entries": []
+    },
+    "procedural": {
+      "layer": "procedural",
+      "entryCount": 0,
+      "maxEntries": 45,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-25T09:28:05.873Z",
+      "entries": []
+    },
+    "feedback": {
+      "layer": "feedback",
+      "entryCount": 0,
+      "maxEntries": 50,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-25T09:28:05.873Z",
+      "entries": []
+    }
+  }
+}

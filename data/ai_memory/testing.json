@@ -1,0 +1,1911 @@
+{
+  "departmentId": "testing",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-06T08:28:39.300Z",
+  "entryCount": 50,
+  "sizeBytes": 21670,
+  "integrityHash": "d8eb5f001c04a3f1aaf8ef41b396819b57a7e67531bbfafef8d2942eed08b253",
+  "entries": [
+    {
+      "id": "mem_c231ce181681",
+      "key": "scan_1796545719299",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-06T08:28:39.300Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:testing",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796545717148@booyah.test"
+    },
+    {
+      "id": "mem_607ea73eb46e",
+      "key": "mission_msn_01caf3d7d334",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-06T08:28:38.971Z",
+      "accuracyTag": "verified",
+      "layer": "working",
+      "sourceRef": "mission:msn_01caf3d7d334",
+      "version": 1,
+      "writtenBy": "master_ai"
+    },
+    {
+      "id": "mem_1d40706a992d",
+      "key": "scan_1796313844192",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-03T16:04:04.193Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:testing",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796313842885@booyah.test"
+    },
+    {
+      "id": "mem_57b6aa7b986f",
+      "key": "mission_msn_7521163354f0",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-03T16:04:03.924Z",
+      "accuracyTag": "verified",
+      "layer": "working",
+      "sourceRef": "mission:msn_7521163354f0",
+      "version": 1,
+      "writtenBy": "master_ai"
+    },
+    {
+      "id": "mem_9acd769ac8bf",
+      "key": "scan_1796313168874",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-03T15:52:48.874Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:testing",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796313167644@booyah.test"
+    },
+    {
+      "id": "mem_a5d95597e6af",
+      "key": "mission_msn_21a849b08f00",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-03T15:52:48.631Z",
+      "accuracyTag": "verified",
+      "layer": "working",
+      "sourceRef": "mission:msn_21a849b08f00",
+      "version": 1,
+      "writtenBy": "master_ai"
+    },
+    {
+      "id": "mem_53cf2766613c",
+      "key": "scan_1796138474111",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-01T15:21:14.111Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:testing",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796138473231@booyah.test"
+    },
+    {
+      "id": "mem_f2bebf175a3e",
+      "key": "mission_msn_5357ac31c490",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-01T15:21:13.933Z",
+      "accuracyTag": "verified",
+      "layer": "working",
+      "sourceRef": "mission:msn_5357ac31c490",
+      "version": 1,
+      "writtenBy": "master_ai"
+    },
+    {
+      "id": "mem_57cd0e9e3ab6",
+      "key": "scan_1796138212131",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-01T15:16:52.132Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:testing",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796138211203@booyah.test"
+    },
+    {
+      "id": "mem_b984d2664dd2",
+      "key": "mission_msn_efd3bb744bec",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-01T15:16:51.936Z",
+      "accuracyTag": "verified",
+      "layer": "working",
+      "sourceRef": "mission:msn_efd3bb744bec",
+      "version": 1,
+      "writtenBy": "master_ai"
+    },
+    {
+      "id": "mem_81dc1771ed2f",
+      "key": "scan_1796137803870",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-01T15:10:03.870Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:testing",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796137802949@booyah.test"
+    },
+    {
+      "id": "mem_c36b5779beef",
+      "key": "mission_msn_2f615ed37e7c",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-01T15:10:03.701Z",
+      "accuracyTag": "verified",
+      "layer": "working",
+      "sourceRef": "mission:msn_2f615ed37e7c",
+      "version": 1,
+      "writtenBy": "master_ai"
+    },
+    {
+      "id": "mem_72d3531cd78a",
+      "key": "scan_1796136288578",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-01T14:44:48.578Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:testing",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796136287697@booyah.test"
+    },
+    {
+      "id": "mem_a874212cdbea",
+      "key": "mission_msn_ba0a0ca5b7d1",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-12-01T14:44:48.419Z",
+      "accuracyTag": "verified",
+      "layer": "working",
+      "sourceRef": "mission:msn_ba0a0ca5b7d1",
+      "version": 1,
+      "writtenBy": "master_ai"
+    },
+    {
+      "id": "mem_a65831599811",
+      "key": "scan_1796068385799",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-30T19:53:05.800Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:testing",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1796068384932@booyah.test"
+    },
+    {
+      "id": "mem_f84de3fbd3de",
+      "key": "mission_msn_2453bedcbc9a",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 4,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-30T19:53:05.652Z",
+      "accuracyTag": "verified",
+      "layer": "working",
+      "sourceRef": "mission:msn_2453bedcbc9a",
+      "version": 1,
+      "writtenBy": "master_ai"
+    },
+    {
+      "id": "mem_3d47d60cb3c2",
+      "key": "scan_1795862124722",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-28T10:35:24.722Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:testing",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1795862124034@booyah.test"
+    },
+    {
+      "id": "mem_9eecc715a01e",
+      "key": "mission_msn_61c1b3fdc402",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-28T10:35:24.589Z",
+      "accuracyTag": "verified",
+      "layer": "working",
+      "sourceRef": "mission:msn_61c1b3fdc402",
+      "version": 1,
+      "writtenBy": "master_ai"
+    },
+    {
+      "id": "mem_8728f90a59e7",
+      "key": "scan_1795797825401",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-27T16:43:45.402Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:testing",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1795797824730@booyah.test"
+    },
+    {
+      "id": "mem_e8f3a2e2b58d",
+      "key": "mission_msn_b2a981dce767",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-27T16:43:45.279Z",
+      "accuracyTag": "verified",
+      "layer": "working",
+      "sourceRef": "mission:msn_b2a981dce767",
+      "version": 1,
+      "writtenBy": "master_ai"
+    },
+    {
+      "id": "mem_726603d6dfed",
+      "key": "scan_1795689667178",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-26T10:41:07.178Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:testing",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1795689666470@booyah.test"
+    },
+    {
+      "id": "mem_adf2e3199d51",
+      "key": "mission_msn_45684dcda6db",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-26T10:41:07.045Z",
+      "accuracyTag": "verified",
+      "layer": "working",
+      "sourceRef": "mission:msn_45684dcda6db",
+      "version": 1,
+      "writtenBy": "master_ai"
+    },
+    {
+      "id": "mem_f826662c25fa",
+      "key": "scan_1795598569534",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-25T09:22:49.535Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:testing",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1795598568895@booyah.test"
+    },
+    {
+      "id": "mem_6e1f50b7032d",
+      "key": "mission_msn_68e93d48db75",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-25T09:22:49.415Z",
+      "accuracyTag": "verified",
+      "layer": "working",
+      "sourceRef": "mission:msn_68e93d48db75",
+      "version": 1,
+      "writtenBy": "master_ai"
+    },
+    {
+      "id": "mem_5e39e11ebc70",
+      "key": "scan_1795594950243",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-25T08:22:30.243Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "module_scan:testing",
+      "version": 1,
+      "writtenBy": "owner.ai.ctrl.1795594949558@booyah.test"
+    },
+    {
+      "id": "mem_e21e07de31d6",
+      "key": "mission_msn_79e772d5eb18",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-25T08:22:30.131Z",
+      "accuracyTag": "verified",
+      "layer": "working",
+      "sourceRef": "mission:msn_79e772d5eb18",
+      "version": 1,
+      "writtenBy": "master_ai"
+    },
+    {
+      "id": "mem_ad9fe5522a65",
+      "key": "scan_1795593020107",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-25T07:50:20.107Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_59981c3df36a",
+      "key": "mission_msn_c5c80d5e7a48",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-25T07:50:20.040Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_001be0482d68",
+      "key": "scan_1795591299616",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-25T07:21:39.616Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_ee81675b7e7f",
+      "key": "mission_msn_e2b099e5ed29",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-25T07:21:39.559Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_201a18e0a77f",
+      "key": "scan_1795513856630",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:50:56.630Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_ffaa83ad3ba8",
+      "key": "mission_msn_3f5709352119",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:50:56.592Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_6e8589cb7e52",
+      "key": "scan_1795512256165",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:24:16.165Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_19689de63a6e",
+      "key": "mission_msn_4141a5686d81",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:24:16.117Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_c370ccde0486",
+      "key": "scan_1795512203125",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:23:23.125Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_393c8937e552",
+      "key": "mission_msn_f436a609db75",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:23:23.090Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_9508d491ab39",
+      "key": "scan_1795512149987",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:22:29.987Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_4dd352eaa707",
+      "key": "mission_msn_1676d01260b9",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:22:29.956Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_333de0689624",
+      "key": "scan_1795512111832",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:21:51.833Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_5bcfa70656dc",
+      "key": "mission_msn_7f02c3f18e12",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:21:51.795Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_800a1e7efec2",
+      "key": "scan_1795512044872",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:20:44.872Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_1a80299374bd",
+      "key": "mission_msn_610b49a22c99",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:20:44.843Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_93d12371bc4a",
+      "key": "scan_1795511953696",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:19:13.696Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_48caf1a69844",
+      "key": "mission_msn_3894ab3169c2",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:19:13.666Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_4d8522d4a6fa",
+      "key": "scan_1795511887005",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:18:07.005Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_a6e345767c32",
+      "key": "mission_msn_1390459be4cc",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:18:06.976Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_78a67a3f8f3b",
+      "key": "scan_1795511843537",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:17:23.538Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_1dd9f3f6064b",
+      "key": "mission_msn_58e40018aaa8",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:17:23.507Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_4ca1791c8682",
+      "key": "scan_1795511807069",
+      "summary": "Testing AI: 2 findings (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:16:47.069Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    },
+    {
+      "id": "mem_4f02ec0080f5",
+      "key": "mission_msn_c75c25ad45db",
+      "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+      "data": {
+        "firestoreRulesPresent": true,
+        "blueprintPresent": true,
+        "rulesTestSuitePresent": true,
+        "eslintConfigured": true,
+        "orphanRegistrations": 0,
+        "failedProposalsCount": 0
+      },
+      "recordedAt": "2026-11-24T09:16:47.042Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "version": 1,
+      "sourceRef": "legacy_migration"
+    }
+  ],
+  "layers": {
+    "working": {
+      "layer": "working",
+      "entryCount": 13,
+      "maxEntries": 25,
+      "sizeBytes": 5981,
+      "integrityHash": "6c0f454eaad33ec5d12ea6da0ad650378a8f18e67f900c7f2fb8f58c038b8093",
+      "updatedAt": "2026-12-06T08:28:38.971Z",
+      "entries": [
+        {
+          "id": "mem_607ea73eb46e",
+          "key": "mission_msn_01caf3d7d334",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-06T08:28:38.971Z",
+          "accuracyTag": "verified",
+          "layer": "working",
+          "sourceRef": "mission:msn_01caf3d7d334",
+          "version": 1,
+          "writtenBy": "master_ai"
+        },
+        {
+          "id": "mem_57b6aa7b986f",
+          "key": "mission_msn_7521163354f0",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-03T16:04:03.924Z",
+          "accuracyTag": "verified",
+          "layer": "working",
+          "sourceRef": "mission:msn_7521163354f0",
+          "version": 1,
+          "writtenBy": "master_ai"
+        },
+        {
+          "id": "mem_a5d95597e6af",
+          "key": "mission_msn_21a849b08f00",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-03T15:52:48.631Z",
+          "accuracyTag": "verified",
+          "layer": "working",
+          "sourceRef": "mission:msn_21a849b08f00",
+          "version": 1,
+          "writtenBy": "master_ai"
+        },
+        {
+          "id": "mem_f2bebf175a3e",
+          "key": "mission_msn_5357ac31c490",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-01T15:21:13.933Z",
+          "accuracyTag": "verified",
+          "layer": "working",
+          "sourceRef": "mission:msn_5357ac31c490",
+          "version": 1,
+          "writtenBy": "master_ai"
+        },
+        {
+          "id": "mem_b984d2664dd2",
+          "key": "mission_msn_efd3bb744bec",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-01T15:16:51.936Z",
+          "accuracyTag": "verified",
+          "layer": "working",
+          "sourceRef": "mission:msn_efd3bb744bec",
+          "version": 1,
+          "writtenBy": "master_ai"
+        },
+        {
+          "id": "mem_c36b5779beef",
+          "key": "mission_msn_2f615ed37e7c",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-01T15:10:03.701Z",
+          "accuracyTag": "verified",
+          "layer": "working",
+          "sourceRef": "mission:msn_2f615ed37e7c",
+          "version": 1,
+          "writtenBy": "master_ai"
+        },
+        {
+          "id": "mem_a874212cdbea",
+          "key": "mission_msn_ba0a0ca5b7d1",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-01T14:44:48.419Z",
+          "accuracyTag": "verified",
+          "layer": "working",
+          "sourceRef": "mission:msn_ba0a0ca5b7d1",
+          "version": 1,
+          "writtenBy": "master_ai"
+        },
+        {
+          "id": "mem_f84de3fbd3de",
+          "key": "mission_msn_2453bedcbc9a",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-30T19:53:05.652Z",
+          "accuracyTag": "verified",
+          "layer": "working",
+          "sourceRef": "mission:msn_2453bedcbc9a",
+          "version": 1,
+          "writtenBy": "master_ai"
+        },
+        {
+          "id": "mem_9eecc715a01e",
+          "key": "mission_msn_61c1b3fdc402",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-28T10:35:24.589Z",
+          "accuracyTag": "verified",
+          "layer": "working",
+          "sourceRef": "mission:msn_61c1b3fdc402",
+          "version": 1,
+          "writtenBy": "master_ai"
+        },
+        {
+          "id": "mem_e8f3a2e2b58d",
+          "key": "mission_msn_b2a981dce767",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-27T16:43:45.279Z",
+          "accuracyTag": "verified",
+          "layer": "working",
+          "sourceRef": "mission:msn_b2a981dce767",
+          "version": 1,
+          "writtenBy": "master_ai"
+        },
+        {
+          "id": "mem_adf2e3199d51",
+          "key": "mission_msn_45684dcda6db",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-26T10:41:07.045Z",
+          "accuracyTag": "verified",
+          "layer": "working",
+          "sourceRef": "mission:msn_45684dcda6db",
+          "version": 1,
+          "writtenBy": "master_ai"
+        },
+        {
+          "id": "mem_6e1f50b7032d",
+          "key": "mission_msn_68e93d48db75",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-25T09:22:49.415Z",
+          "accuracyTag": "verified",
+          "layer": "working",
+          "sourceRef": "mission:msn_68e93d48db75",
+          "version": 1,
+          "writtenBy": "master_ai"
+        },
+        {
+          "id": "mem_e21e07de31d6",
+          "key": "mission_msn_79e772d5eb18",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-25T08:22:30.131Z",
+          "accuracyTag": "verified",
+          "layer": "working",
+          "sourceRef": "mission:msn_79e772d5eb18",
+          "version": 1,
+          "writtenBy": "master_ai"
+        }
+      ]
+    },
+    "episodic": {
+      "layer": "episodic",
+      "entryCount": 37,
+      "maxEntries": 60,
+      "sizeBytes": 15690,
+      "integrityHash": "47bb3ce23d8729a3cb6cd29e1f9f48bdd84592dea1ac370fd9f118acd16e43b7",
+      "updatedAt": "2026-12-06T08:28:39.300Z",
+      "entries": [
+        {
+          "id": "mem_c231ce181681",
+          "key": "scan_1796545719299",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-06T08:28:39.300Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:testing",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796545717148@booyah.test"
+        },
+        {
+          "id": "mem_1d40706a992d",
+          "key": "scan_1796313844192",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-03T16:04:04.193Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:testing",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796313842885@booyah.test"
+        },
+        {
+          "id": "mem_9acd769ac8bf",
+          "key": "scan_1796313168874",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-03T15:52:48.874Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:testing",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796313167644@booyah.test"
+        },
+        {
+          "id": "mem_53cf2766613c",
+          "key": "scan_1796138474111",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-01T15:21:14.111Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:testing",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796138473231@booyah.test"
+        },
+        {
+          "id": "mem_57cd0e9e3ab6",
+          "key": "scan_1796138212131",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-01T15:16:52.132Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:testing",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796138211203@booyah.test"
+        },
+        {
+          "id": "mem_81dc1771ed2f",
+          "key": "scan_1796137803870",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-01T15:10:03.870Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:testing",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796137802949@booyah.test"
+        },
+        {
+          "id": "mem_72d3531cd78a",
+          "key": "scan_1796136288578",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-12-01T14:44:48.578Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:testing",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796136287697@booyah.test"
+        },
+        {
+          "id": "mem_a65831599811",
+          "key": "scan_1796068385799",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 4,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-30T19:53:05.800Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:testing",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1796068384932@booyah.test"
+        },
+        {
+          "id": "mem_3d47d60cb3c2",
+          "key": "scan_1795862124722",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-28T10:35:24.722Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:testing",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1795862124034@booyah.test"
+        },
+        {
+          "id": "mem_8728f90a59e7",
+          "key": "scan_1795797825401",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-27T16:43:45.402Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:testing",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1795797824730@booyah.test"
+        },
+        {
+          "id": "mem_726603d6dfed",
+          "key": "scan_1795689667178",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-26T10:41:07.178Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:testing",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1795689666470@booyah.test"
+        },
+        {
+          "id": "mem_f826662c25fa",
+          "key": "scan_1795598569534",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-25T09:22:49.535Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:testing",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1795598568895@booyah.test"
+        },
+        {
+          "id": "mem_5e39e11ebc70",
+          "key": "scan_1795594950243",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-25T08:22:30.243Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "module_scan:testing",
+          "version": 1,
+          "writtenBy": "owner.ai.ctrl.1795594949558@booyah.test"
+        },
+        {
+          "id": "mem_ad9fe5522a65",
+          "key": "scan_1795593020107",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-25T07:50:20.107Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_59981c3df36a",
+          "key": "mission_msn_c5c80d5e7a48",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-25T07:50:20.040Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_001be0482d68",
+          "key": "scan_1795591299616",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-25T07:21:39.616Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_ee81675b7e7f",
+          "key": "mission_msn_e2b099e5ed29",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-25T07:21:39.559Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_201a18e0a77f",
+          "key": "scan_1795513856630",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:50:56.630Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_ffaa83ad3ba8",
+          "key": "mission_msn_3f5709352119",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:50:56.592Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_6e8589cb7e52",
+          "key": "scan_1795512256165",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:24:16.165Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_19689de63a6e",
+          "key": "mission_msn_4141a5686d81",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:24:16.117Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_c370ccde0486",
+          "key": "scan_1795512203125",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:23:23.125Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_393c8937e552",
+          "key": "mission_msn_f436a609db75",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:23:23.090Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_9508d491ab39",
+          "key": "scan_1795512149987",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:22:29.987Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_4dd352eaa707",
+          "key": "mission_msn_1676d01260b9",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:22:29.956Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_333de0689624",
+          "key": "scan_1795512111832",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:21:51.833Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_5bcfa70656dc",
+          "key": "mission_msn_7f02c3f18e12",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:21:51.795Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_800a1e7efec2",
+          "key": "scan_1795512044872",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:20:44.872Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_1a80299374bd",
+          "key": "mission_msn_610b49a22c99",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:20:44.843Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_93d12371bc4a",
+          "key": "scan_1795511953696",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:19:13.696Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_48caf1a69844",
+          "key": "mission_msn_3894ab3169c2",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:19:13.666Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_4d8522d4a6fa",
+          "key": "scan_1795511887005",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:18:07.005Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_a6e345767c32",
+          "key": "mission_msn_1390459be4cc",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:18:06.976Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_78a67a3f8f3b",
+          "key": "scan_1795511843537",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:17:23.538Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_1dd9f3f6064b",
+          "key": "mission_msn_58e40018aaa8",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:17:23.507Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_4ca1791c8682",
+          "key": "scan_1795511807069",
+          "summary": "Testing AI: 2 findings (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:16:47.069Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        },
+        {
+          "id": "mem_4f02ec0080f5",
+          "key": "mission_msn_c75c25ad45db",
+          "summary": "Mission \"Pre-Match Full Verification\": 2 finding(s) (0 critical)",
+          "data": {
+            "firestoreRulesPresent": true,
+            "blueprintPresent": true,
+            "rulesTestSuitePresent": true,
+            "eslintConfigured": true,
+            "orphanRegistrations": 0,
+            "failedProposalsCount": 0
+          },
+          "recordedAt": "2026-11-24T09:16:47.042Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "version": 1,
+          "sourceRef": "legacy_migration"
+        }
+      ]
+    },
+    "knowledge": {
+      "layer": "knowledge",
+      "entryCount": 0,
+      "maxEntries": 80,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-25T08:22:30.131Z",
+      "entries": []
+    },
+    "procedural": {
+      "layer": "procedural",
+      "entryCount": 0,
+      "maxEntries": 45,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-25T08:22:30.131Z",
+      "entries": []
+    },
+    "feedback": {
+      "layer": "feedback",
+      "entryCount": 0,
+      "maxEntries": 50,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-25T08:22:30.131Z",
+      "entries": []
+    }
+  }
+}

@@ -1,0 +1,50 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+
+    function isOwner() {
+      return isSignedIn() && (
+        request.auth.token.email == 'mishraravish135@gmail.com'
+        || request.auth.token.email == 'mishraravih135@gmail.com'
+      );
+    }
+
+    function isValidImage() {
+      return request.resource != null
+        && request.resource.size > 0
+        && request.resource.size <= 2 * 1024 * 1024
+        && request.resource.contentType.matches('image/(png|jpeg|jpg|webp|gif)');
+    }
+
+    // Player payment proofs & financial dispute attachments
+    match /proofs/{userId}/{fileName} {
+      allow read: if isSignedIn() && (request.auth.uid == userId || isOwner());
+      allow write: if isSignedIn() && request.auth.uid == userId && isValidImage();
+    }
+
+    // Match result & kill verification screenshots
+    match /results/{matchId}/{userId}/{fileName} {
+      allow read: if isSignedIn() && (request.auth.uid == userId || isOwner());
+      allow write: if isSignedIn() && request.auth.uid == userId && isValidImage();
+    }
+
+    // Player avatars
+    match /avatars/{userId}/{fileName} {
+      allow read: if true;
+      allow write: if isSignedIn() && request.auth.uid == userId && isValidImage();
+    }
+
+    // Admin/Owner public assets (UPI QR, tournament banners, sponsor logos)
+    match /public/{folder}/{fileName} {
+      allow read: if true;
+      allow write: if isOwner() && folder in ['qr', 'banners', 'sponsors'] && isValidImage();
+    }
+  }
+}

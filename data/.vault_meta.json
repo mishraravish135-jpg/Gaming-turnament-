@@ -1,0 +1,27 @@
+{
+  "initialized": true,
+  "activeKeyId": "vk_a3d04fb05fe0",
+  "keyFingerprint": "338b71d52b26730f",
+  "backupKeyFingerprint": "7807f914778c28ba",
+  "createdAt": "2026-11-28T05:59:46.285Z",
+  "lastVerifiedAt": "2026-11-28T05:59:46.285Z",
+  "quarantineFiles": [],
+  "rotationHistory": [
+    {
+      "at": "2026-11-28T04:52:40.013Z",
+      "actor": "mishraravish135@gmail.com",
+      "previousKeyId": "vk_99e28c0abe76",
+      "newKeyId": "vk_e0a59bff49d4",
+      "mode": "recover",
+      "reason": "Owner authorized dual-keychain genesis recovery"
+    },
+    {
+      "at": "2026-11-28T05:59:46.285Z",
+      "actor": "mishraravish135@gmail.com",
+      "previousKeyId": "vk_e0a59bff49d4",
+      "newKeyId": "vk_a3d04fb05fe0",
+      "mode": "recover",
+      "reason": "Owner authorized dual-keychain genesis recovery"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="arenaBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#0E1729"/>
+      <stop offset="65%" stop-color="#080A12"/>
+      <stop offset="100%" stop-color="#06070B"/>
+    </radialGradient>
+    <linearGradient id="hexStroke" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="coreFill" x1="152" y1="120" x2="360" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#arenaBg)"/>
+  <path
+    d="M256 44L444 148V364L256 468L68 364V148L256 44Z"
+    fill="#0B0F1A"
+    stroke="url(#hexStroke)"
+    stroke-width="22"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M256 116L362 256L256 396L150 256L256 116Z"
+    fill="url(#coreFill)"
+    stroke="#A855F7"
+    stroke-width="18"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M256 184L300 256L256 328L212 256L256 184Z"
+    fill="#00D4FF"
+  />
+</svg>

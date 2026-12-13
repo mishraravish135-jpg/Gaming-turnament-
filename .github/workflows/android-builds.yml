@@ -1,0 +1,111 @@
+name: Android APK & AAB Builds (Player & Admin)
+
+on:
+  push:
+    branches: [ main, master ]
+    paths:
+      - 'booyah-player-android/**'
+      - 'booyah-admin-android/**'
+      - '.github/workflows/android-builds.yml'
+  pull_request:
+    paths:
+      - 'booyah-player-android/**'
+      - 'booyah-admin-android/**'
+  workflow_dispatch:
+
+jobs:
+  build-player-android:
+    name: Build Player Android (APK + AAB)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: booyah-player-android
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+
+      - name: Restore Player google-services.json (if secret configured)
+        if: ${{ secrets.GOOGLE_SERVICES_PLAYER_JSON != '' }}
+        run: |
+          echo '${{ secrets.GOOGLE_SERVICES_PLAYER_JSON }}' > app/google-services.json
+
+      - name: Decode Release Keystore (if configured)
+        if: ${{ secrets.BOOYAH_RELEASE_KEYSTORE_BASE64 != '' }}
+        run: |
+          echo "${{ secrets.BOOYAH_RELEASE_KEYSTORE_BASE64 }}" | base64 --decode > release.jks
+
+      - name: Run Unit Tests & Build Debug/Release APK + AAB
+        env:
+          BOOYAH_RELEASE_KEYSTORE_PATH: ${{ secrets.BOOYAH_RELEASE_KEYSTORE_BASE64 != '' && 'release.jks' || '' }}
+          BOOYAH_RELEASE_STORE_PASSWORD: ${{ secrets.BOOYAH_RELEASE_STORE_PASSWORD }}
+          BOOYAH_PLAYER_KEY_ALIAS: ${{ secrets.BOOYAH_PLAYER_KEY_ALIAS }}
+          BOOYAH_PLAYER_KEY_PASSWORD: ${{ secrets.BOOYAH_PLAYER_KEY_PASSWORD }}
+        run: |
+          gradle testDebugUnitTest assembleDebug assembleRelease bundleRelease
+
+      - name: Upload Player APK & AAB Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: booyah-player-android-artifacts
+          path: |
+            booyah-player-android/app/build/outputs/apk/debug/*.apk
+            booyah-player-android/app/build/outputs/apk/release/*.apk
+            booyah-player-android/app/build/outputs/bundle/release/*.aab
+
+  build-admin-android:
+    name: Build Admin Android (APK + AAB)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: booyah-admin-android
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+
+      - name: Restore Admin google-services.json (if secret configured)
+        if: ${{ secrets.GOOGLE_SERVICES_ADMIN_JSON != '' }}
+        run: |
+          echo '${{ secrets.GOOGLE_SERVICES_ADMIN_JSON }}' > app/google-services.json
+
+      - name: Decode Release Keystore (if configured)
+        if: ${{ secrets.BOOYAH_RELEASE_KEYSTORE_BASE64 != '' }}
+        run: |
+          echo "${{ secrets.BOOYAH_RELEASE_KEYSTORE_BASE64 }}" | base64 --decode > release.jks
+
+      - name: Run Unit Tests & Build Debug/Release APK + AAB
+        env:
+          BOOYAH_RELEASE_KEYSTORE_PATH: ${{ secrets.BOOYAH_RELEASE_KEYSTORE_BASE64 != '' && 'release.jks' || '' }}
+          BOOYAH_RELEASE_STORE_PASSWORD: ${{ secrets.BOOYAH_RELEASE_STORE_PASSWORD }}
+          BOOYAH_ADMIN_KEY_ALIAS: ${{ secrets.BOOYAH_ADMIN_KEY_ALIAS }}
+          BOOYAH_ADMIN_KEY_PASSWORD: ${{ secrets.BOOYAH_ADMIN_KEY_PASSWORD }}
+        run: |
+          gradle testDebugUnitTest assembleDebug assembleRelease bundleRelease
+
+      - name: Upload Admin APK & AAB Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: booyah-admin-android-artifacts
+          path: |
+            booyah-admin-android/app/build/outputs/apk/debug/*.apk
+            booyah-admin-android/app/build/outputs/apk/release/*.apk
+            booyah-admin-android/app/build/outputs/bundle/release/*.aab

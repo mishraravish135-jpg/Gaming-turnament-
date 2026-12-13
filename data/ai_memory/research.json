@@ -1,0 +1,229 @@
+{
+  "departmentId": "research",
+  "schemaVersion": 2,
+  "updatedAt": "2026-11-26T09:39:07.570Z",
+  "entryCount": 4,
+  "sizeBytes": 2589,
+  "integrityHash": "d9a78b1dd7d579f2ad3d983f89c76074840afaf47c4e130b171bd70ae70a3e71",
+  "entries": [
+    {
+      "id": "mem_fea7bee7d135",
+      "key": "report_rsh_93231aeae46a",
+      "summary": "Completed web research on \"Free Fire World Series\": 12 findings across 5 verified sources.",
+      "data": {
+        "reportId": "rsh_93231aeae46a",
+        "durationMs": 1265,
+        "confidenceScorePct": 75
+      },
+      "recordedAt": "2026-11-26T09:39:07.570Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "research:rsh_93231aeae46a",
+      "version": 1,
+      "confidence": 75,
+      "writtenBy": "research"
+    },
+    {
+      "id": "mem_e2a8f2c1bfb6",
+      "key": "topic_free_fire_world_series",
+      "summary": "Verified research (High · 75%): Free Fire World Series (5 sources)",
+      "data": {
+        "reportId": "rsh_93231aeae46a",
+        "topicKey": "free_fire_world_series",
+        "confirmedClaimsCount": 8,
+        "sourceUrls": [
+          "https://english.mathrubhumi.com/technology/free-fire-max-redeem-codes-november-25-2026-xt870vwz",
+          "https://www.msn.com/en-us/news/other/loud-snickers-bigetron-and-three-historic-indian-debuts-everything-to-know-before-ffws-2026s-grand-finals/ar-AA2hacED",
+          "https://www.wikidata.org/wiki/Q115188167",
+          "https://openalex.org/W4404284894",
+          "https://en.wikipedia.org/wiki/Free_Fire_World_Series"
+        ],
+        "conflictingCount": 2
+      },
+      "recordedAt": "2026-11-26T09:39:07.564Z",
+      "accuracyTag": "advisory",
+      "layer": "knowledge",
+      "sourceRef": "research:rsh_93231aeae46a",
+      "version": 2,
+      "confidence": 75,
+      "writtenBy": "research"
+    },
+    {
+      "id": "mem_712f762eefab",
+      "key": "report_rsh_2e7cbd2709ef",
+      "summary": "Completed web research on \"Free Fire World Series\": 13 findings across 6 verified sources.",
+      "data": {
+        "reportId": "rsh_2e7cbd2709ef",
+        "durationMs": 1371,
+        "confidenceScorePct": 60
+      },
+      "recordedAt": "2026-11-26T09:37:34.962Z",
+      "accuracyTag": "verified",
+      "layer": "episodic",
+      "sourceRef": "research:rsh_2e7cbd2709ef",
+      "version": 1,
+      "confidence": 60,
+      "writtenBy": "research"
+    },
+    {
+      "id": "mem_12beecdbc9d9",
+      "key": "topic_free_fire_world_series",
+      "summary": "Verified research (Medium · 60%): Free Fire World Series (6 sources)",
+      "data": {
+        "reportId": "rsh_2e7cbd2709ef",
+        "topicKey": "free_fire_world_series",
+        "confirmedClaimsCount": 7,
+        "sourceUrls": [
+          "https://english.mathrubhumi.com/technology/free-fire-max-redeem-codes-november-25-2026-xt870vwz",
+          "https://www.msn.com/en-us/news/other/loud-snickers-bigetron-and-three-historic-indian-debuts-everything-to-know-before-ffws-2026s-grand-finals/ar-AA2hacED",
+          "https://www.wikidata.org/wiki/Q115188167",
+          "https://openalex.org/W4404284894",
+          "https://en.wikipedia.org/wiki/Free_Fire_World_Series",
+          "https://liquipedia.net/freefire/wiki/Free_Fire_World_Series"
+        ],
+        "conflictingCount": 6
+      },
+      "recordedAt": "2026-11-26T09:37:34.954Z",
+      "accuracyTag": "advisory",
+      "layer": "knowledge",
+      "sourceRef": "research:rsh_2e7cbd2709ef",
+      "version": 1,
+      "confidence": 60,
+      "writtenBy": "research"
+    }
+  ],
+  "layers": {
+    "working": {
+      "layer": "working",
+      "entryCount": 0,
+      "maxEntries": 25,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-26T09:37:34.954Z",
+      "entries": []
+    },
+    "episodic": {
+      "layer": "episodic",
+      "entryCount": 2,
+      "maxEntries": 60,
+      "sizeBytes": 839,
+      "integrityHash": "ec4562b74db4ff151bc567ab7add5389f8dc6228f8f0c607d23727be09b8108d",
+      "updatedAt": "2026-11-26T09:39:07.570Z",
+      "entries": [
+        {
+          "id": "mem_fea7bee7d135",
+          "key": "report_rsh_93231aeae46a",
+          "summary": "Completed web research on \"Free Fire World Series\": 12 findings across 5 verified sources.",
+          "data": {
+            "reportId": "rsh_93231aeae46a",
+            "durationMs": 1265,
+            "confidenceScorePct": 75
+          },
+          "recordedAt": "2026-11-26T09:39:07.570Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "research:rsh_93231aeae46a",
+          "version": 1,
+          "confidence": 75,
+          "writtenBy": "research"
+        },
+        {
+          "id": "mem_712f762eefab",
+          "key": "report_rsh_2e7cbd2709ef",
+          "summary": "Completed web research on \"Free Fire World Series\": 13 findings across 6 verified sources.",
+          "data": {
+            "reportId": "rsh_2e7cbd2709ef",
+            "durationMs": 1371,
+            "confidenceScorePct": 60
+          },
+          "recordedAt": "2026-11-26T09:37:34.962Z",
+          "accuracyTag": "verified",
+          "layer": "episodic",
+          "sourceRef": "research:rsh_2e7cbd2709ef",
+          "version": 1,
+          "confidence": 60,
+          "writtenBy": "research"
+        }
+      ]
+    },
+    "knowledge": {
+      "layer": "knowledge",
+      "entryCount": 2,
+      "maxEntries": 80,
+      "sizeBytes": 1751,
+      "integrityHash": "4d24bf54e3303473e1414cae07462090656d136581b77042a6d262a2ad83e160",
+      "updatedAt": "2026-11-26T09:39:07.564Z",
+      "entries": [
+        {
+          "id": "mem_e2a8f2c1bfb6",
+          "key": "topic_free_fire_world_series",
+          "summary": "Verified research (High · 75%): Free Fire World Series (5 sources)",
+          "data": {
+            "reportId": "rsh_93231aeae46a",
+            "topicKey": "free_fire_world_series",
+            "confirmedClaimsCount": 8,
+            "sourceUrls": [
+              "https://english.mathrubhumi.com/technology/free-fire-max-redeem-codes-november-25-2026-xt870vwz",
+              "https://www.msn.com/en-us/news/other/loud-snickers-bigetron-and-three-historic-indian-debuts-everything-to-know-before-ffws-2026s-grand-finals/ar-AA2hacED",
+              "https://www.wikidata.org/wiki/Q115188167",
+              "https://openalex.org/W4404284894",
+              "https://en.wikipedia.org/wiki/Free_Fire_World_Series"
+            ],
+            "conflictingCount": 2
+          },
+          "recordedAt": "2026-11-26T09:39:07.564Z",
+          "accuracyTag": "advisory",
+          "layer": "knowledge",
+          "sourceRef": "research:rsh_93231aeae46a",
+          "version": 2,
+          "confidence": 75,
+          "writtenBy": "research"
+        },
+        {
+          "id": "mem_12beecdbc9d9",
+          "key": "topic_free_fire_world_series",
+          "summary": "Verified research (Medium · 60%): Free Fire World Series (6 sources)",
+          "data": {
+            "reportId": "rsh_2e7cbd2709ef",
+            "topicKey": "free_fire_world_series",
+            "confirmedClaimsCount": 7,
+            "sourceUrls": [
+              "https://english.mathrubhumi.com/technology/free-fire-max-redeem-codes-november-25-2026-xt870vwz",
+              "https://www.msn.com/en-us/news/other/loud-snickers-bigetron-and-three-historic-indian-debuts-everything-to-know-before-ffws-2026s-grand-finals/ar-AA2hacED",
+              "https://www.wikidata.org/wiki/Q115188167",
+              "https://openalex.org/W4404284894",
+              "https://en.wikipedia.org/wiki/Free_Fire_World_Series",
+              "https://liquipedia.net/freefire/wiki/Free_Fire_World_Series"
+            ],
+            "conflictingCount": 6
+          },
+          "recordedAt": "2026-11-26T09:37:34.954Z",
+          "accuracyTag": "advisory",
+          "layer": "knowledge",
+          "sourceRef": "research:rsh_2e7cbd2709ef",
+          "version": 1,
+          "confidence": 60,
+          "writtenBy": "research"
+        }
+      ]
+    },
+    "procedural": {
+      "layer": "procedural",
+      "entryCount": 0,
+      "maxEntries": 45,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-26T09:37:34.954Z",
+      "entries": []
+    },
+    "feedback": {
+      "layer": "feedback",
+      "entryCount": 0,
+      "maxEntries": 50,
+      "sizeBytes": 2,
+      "integrityHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "updatedAt": "2026-11-26T09:37:34.954Z",
+      "entries": []
+    }
+  }
+}

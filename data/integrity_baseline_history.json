@@ -1,0 +1,429 @@
+[
+  {
+    "archivedAt": "2026-11-25T07:51:58.904Z",
+    "replacedBy": "owner.p1.1795593118529@booyah.test",
+    "baseline": {
+      "initializedAt": "2026-11-25T07:14:20.980Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "1afda9836e0f5fbb0d2713efa01f5d89a45fb25ef9bec3a8f3ad452c2c74d1a3",
+        "server/auth.ts": "0687b6f9837e305b360e3b98de84975014747eee63e3d69aed584b0b843cb3cc",
+        "server/security.ts": "9c6319bb7027366fcedb8d2fdc54ebaf31319b5cb3a641e02c925a47880350d7",
+        "server/routes.ts": "c1884a90bf1460f1ebd7d266d36b11746c342551187cada283995a5140706251",
+        "server/db.ts": "8dcb1cdd4ffe9f00085462184aefba0979557bec2d05f76602bc6f641ea60637",
+        "server/types.ts": "cf40a18bbbbb8b6b0cfb548f98f5566e387e8a2019e01ed8fcbc5bc21cb60f7a",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "c3528bafbfcc332da56efa9b98d16774def79a5ed0550c922237e4fca0eeac75",
+        "server/aiTelemetry.ts": "1033c5acce5a7b2b921c6eda7043fd74340b92d599aeab81453116103912b0c1",
+        "firestore.rules": "2fe2bf85ec566aeb8109a2c605c627a27dd57a038a929f17d5112157160043b8",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "4ef293e3719514d9b2b0afff18a5d216fc18ef99d007bf4dcfb29e0f8ff321db",
+        "vite.config.ts": "5c317b39e41ca016ab32286f970e72d6a20a8df2f7db81ac61e661a7d3e4760d",
+        "package.json": "1a832f0f523c4cc144a860d93b76b422276fb7b89f27a2a3534e155d7d114f74",
+        ".env.example": "5cbb99e0987bbdb2d89870db943f0e69c1b332da5e59e6f54fba3fb3933a1b18"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-11-25T09:28:18.525Z",
+    "replacedBy": "owner.p1.1795598898140@booyah.test",
+    "baseline": {
+      "initializedAt": "2026-11-25T07:14:20.980Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "1afda9836e0f5fbb0d2713efa01f5d89a45fb25ef9bec3a8f3ad452c2c74d1a3",
+        "server/auth.ts": "0687b6f9837e305b360e3b98de84975014747eee63e3d69aed584b0b843cb3cc",
+        "server/security.ts": "9c6319bb7027366fcedb8d2fdc54ebaf31319b5cb3a641e02c925a47880350d7",
+        "server/routes.ts": "c1884a90bf1460f1ebd7d266d36b11746c342551187cada283995a5140706251",
+        "server/db.ts": "8dcb1cdd4ffe9f00085462184aefba0979557bec2d05f76602bc6f641ea60637",
+        "server/types.ts": "cf40a18bbbbb8b6b0cfb548f98f5566e387e8a2019e01ed8fcbc5bc21cb60f7a",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "c3528bafbfcc332da56efa9b98d16774def79a5ed0550c922237e4fca0eeac75",
+        "server/aiTelemetry.ts": "1033c5acce5a7b2b921c6eda7043fd74340b92d599aeab81453116103912b0c1",
+        "firestore.rules": "2fe2bf85ec566aeb8109a2c605c627a27dd57a038a929f17d5112157160043b8",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "4ef293e3719514d9b2b0afff18a5d216fc18ef99d007bf4dcfb29e0f8ff321db",
+        "vite.config.ts": "5c317b39e41ca016ab32286f970e72d6a20a8df2f7db81ac61e661a7d3e4760d",
+        "package.json": "1a832f0f523c4cc144a860d93b76b422276fb7b89f27a2a3534e155d7d114f74",
+        ".env.example": "5cbb99e0987bbdb2d89870db943f0e69c1b332da5e59e6f54fba3fb3933a1b18"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-11-28T04:53:08.403Z",
+    "replacedBy": "owner.p1.1795841588061@booyah.test",
+    "baseline": {
+      "initializedAt": "2026-11-28T04:51:57.650Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "2ad17233e5dba01ea5d95e97dc8f7c2a2e9753a013ddba9c0f583fd64be4b159",
+        "server/auth.ts": "e14a5d22e35fb3ee4417764aa7a4e8697302a3ff07b958fdfe959d98919e0122",
+        "server/security.ts": "ec9b60ea82664d78d2771a69ebdcc6509209164d7201cc84830964304e4b2c09",
+        "server/finance.ts": "946d38286a24598d56e3f252141e3cf74f7648997ab69e75565de2e2c217d9f5",
+        "server/routes.ts": "ebe10e9f34750993378e3eaed18d496d5c5af587fa1d72a72c97ad17a1abc882",
+        "server/db.ts": "a66ec4a60fd6f04c40683cbbc3add48abde9b34175e607f7f5d1bdf32614ed31",
+        "server/types.ts": "ee0a336ef070ff2e86b9c2c4af11a4f2e8ece1e18fa6822f206058733ebace4a",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "54b7793df99ca4c85a571566ce96690ddc0fe07bc0e06ca2142d42185d932a20",
+        "server/aiTelemetry.ts": "9fc05c97733ad8f39a59150a79a25da7c1ed89687023e744627c7190c4c7c706",
+        "server/aiControl.ts": "5d99c64f00d6a14565d69d454cfcfb0033c44e957a6bb86da88e3c215e9821cb",
+        "server/aiInfrastructure.ts": "daeae3b2a08c3d1c356eba59546802ebdd77b5b511f2eb366fe3ed304c5bbdd3",
+        "server/firestoreSync.ts": "2f27dd91395b8e3ab08b01fc57139a7d2a8c2ff6fbfc5446e6b345c8f72f5150",
+        "firestore.rules": "1a0432dc859230ab04627a1529aa08ba57f4993d67c452d6636beecc76f2f17c",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "95bace75ccdeed53a18de37dbf438dfcf2509f25c2fd77b10a04f34f475864d1",
+        "vite.config.ts": "5c317b39e41ca016ab32286f970e72d6a20a8df2f7db81ac61e661a7d3e4760d",
+        "package.json": "1a832f0f523c4cc144a860d93b76b422276fb7b89f27a2a3534e155d7d114f74",
+        ".env.example": "742059664fe6553d90253660701acf26c39d374c386194eb3a7396e393c887a1"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-11-28T06:02:38.559Z",
+    "replacedBy": "mishraravish135@gmail.com",
+    "baseline": {
+      "initializedAt": "2026-11-28T05:53:44.914Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "2ad17233e5dba01ea5d95e97dc8f7c2a2e9753a013ddba9c0f583fd64be4b159",
+        "server/auth.ts": "e14a5d22e35fb3ee4417764aa7a4e8697302a3ff07b958fdfe959d98919e0122",
+        "server/security.ts": "ec9b60ea82664d78d2771a69ebdcc6509209164d7201cc84830964304e4b2c09",
+        "server/finance.ts": "946d38286a24598d56e3f252141e3cf74f7648997ab69e75565de2e2c217d9f5",
+        "server/routes.ts": "ebe10e9f34750993378e3eaed18d496d5c5af587fa1d72a72c97ad17a1abc882",
+        "server/db.ts": "15ce2f8ba6dbcfc8e03efbf02e89a891793093c3355a30ecafb159c728507047",
+        "server/types.ts": "a5e787b4851e5ba29f6c099e74cb1ef19a52f97e1f156f3bcf4ea78d53b178d8",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "54b7793df99ca4c85a571566ce96690ddc0fe07bc0e06ca2142d42185d932a20",
+        "server/aiTelemetry.ts": "9fc05c97733ad8f39a59150a79a25da7c1ed89687023e744627c7190c4c7c706",
+        "server/aiControl.ts": "5d99c64f00d6a14565d69d454cfcfb0033c44e957a6bb86da88e3c215e9821cb",
+        "server/aiInfrastructure.ts": "daeae3b2a08c3d1c356eba59546802ebdd77b5b511f2eb366fe3ed304c5bbdd3",
+        "server/firestoreSync.ts": "2f27dd91395b8e3ab08b01fc57139a7d2a8c2ff6fbfc5446e6b345c8f72f5150",
+        "firestore.rules": "1a0432dc859230ab04627a1529aa08ba57f4993d67c452d6636beecc76f2f17c",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "95bace75ccdeed53a18de37dbf438dfcf2509f25c2fd77b10a04f34f475864d1",
+        "vite.config.ts": "5c317b39e41ca016ab32286f970e72d6a20a8df2f7db81ac61e661a7d3e4760d",
+        "package.json": "1a832f0f523c4cc144a860d93b76b422276fb7b89f27a2a3534e155d7d114f74",
+        ".env.example": "742059664fe6553d90253660701acf26c39d374c386194eb3a7396e393c887a1"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-12-01T15:13:32.900Z",
+    "replacedBy": "owner.p1.1796138012536@booyah.test",
+    "baseline": {
+      "initializedAt": "2026-12-01T14:40:23.260Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "af5c02aa3b93eeeb93922dd3d1d4c057a05c0f5e0f03efca25fe657c0aa36186",
+        "server/auth.ts": "e14a5d22e35fb3ee4417764aa7a4e8697302a3ff07b958fdfe959d98919e0122",
+        "server/security.ts": "ec9b60ea82664d78d2771a69ebdcc6509209164d7201cc84830964304e4b2c09",
+        "server/finance.ts": "7a84a89b76666f5147e07a5a1e8fffa6d10ac89b982c6f20013e12a7838e879e",
+        "server/routes.ts": "8341d39399412e0b0b436c11152b8351a253e5d214987abad554c9c697e60788",
+        "server/db.ts": "fc9f89e067e736110cbefed580d5a78069dbda48664cf5ec37bb7748d59b2ae6",
+        "server/types.ts": "20c351f442a247e388dadfb287ea2d80be0c8ec46aa6bb7e631e76f0dbc9048c",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "54b7793df99ca4c85a571566ce96690ddc0fe07bc0e06ca2142d42185d932a20",
+        "server/aiTelemetry.ts": "9fc05c97733ad8f39a59150a79a25da7c1ed89687023e744627c7190c4c7c706",
+        "server/aiControl.ts": "1d1505873c5cfab101ee550af623abf26b55b29f206fefc3148e1125ef3dcc8c",
+        "server/aiInfrastructure.ts": "daeae3b2a08c3d1c356eba59546802ebdd77b5b511f2eb366fe3ed304c5bbdd3",
+        "server/firestoreSync.ts": "2f27dd91395b8e3ab08b01fc57139a7d2a8c2ff6fbfc5446e6b345c8f72f5150",
+        "firestore.rules": "e0c11e476f8c1ead90c463a140482368bc41201d6bddeb0e5c55e5176a9969a1",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "2fbee5deeec910c48b5e080d33b8042e1eacc412d993d71b18dbf4ffc5e97a8c",
+        "vite.config.ts": "5c317b39e41ca016ab32286f970e72d6a20a8df2f7db81ac61e661a7d3e4760d",
+        "package.json": "7dfc4f032f314274b734125dfd3d5bfd62bdaf79f00f2c6f61e1e422333906e3",
+        ".env.example": "0fcb012a1399c66fff339bcfee7b5412d0772be83b7a0128ebccf60b04c4c243"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-12-01T15:17:17.064Z",
+    "replacedBy": "owner.p1.1796138236720@booyah.test",
+    "baseline": {
+      "initializedAt": "2026-12-01T14:40:23.260Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "af5c02aa3b93eeeb93922dd3d1d4c057a05c0f5e0f03efca25fe657c0aa36186",
+        "server/auth.ts": "e14a5d22e35fb3ee4417764aa7a4e8697302a3ff07b958fdfe959d98919e0122",
+        "server/security.ts": "ec9b60ea82664d78d2771a69ebdcc6509209164d7201cc84830964304e4b2c09",
+        "server/finance.ts": "7a84a89b76666f5147e07a5a1e8fffa6d10ac89b982c6f20013e12a7838e879e",
+        "server/routes.ts": "8341d39399412e0b0b436c11152b8351a253e5d214987abad554c9c697e60788",
+        "server/db.ts": "fc9f89e067e736110cbefed580d5a78069dbda48664cf5ec37bb7748d59b2ae6",
+        "server/types.ts": "20c351f442a247e388dadfb287ea2d80be0c8ec46aa6bb7e631e76f0dbc9048c",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "54b7793df99ca4c85a571566ce96690ddc0fe07bc0e06ca2142d42185d932a20",
+        "server/aiTelemetry.ts": "9fc05c97733ad8f39a59150a79a25da7c1ed89687023e744627c7190c4c7c706",
+        "server/aiControl.ts": "1d1505873c5cfab101ee550af623abf26b55b29f206fefc3148e1125ef3dcc8c",
+        "server/aiInfrastructure.ts": "daeae3b2a08c3d1c356eba59546802ebdd77b5b511f2eb366fe3ed304c5bbdd3",
+        "server/firestoreSync.ts": "2f27dd91395b8e3ab08b01fc57139a7d2a8c2ff6fbfc5446e6b345c8f72f5150",
+        "firestore.rules": "e0c11e476f8c1ead90c463a140482368bc41201d6bddeb0e5c55e5176a9969a1",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "2fbee5deeec910c48b5e080d33b8042e1eacc412d993d71b18dbf4ffc5e97a8c",
+        "vite.config.ts": "5c317b39e41ca016ab32286f970e72d6a20a8df2f7db81ac61e661a7d3e4760d",
+        "package.json": "7dfc4f032f314274b734125dfd3d5bfd62bdaf79f00f2c6f61e1e422333906e3",
+        ".env.example": "0fcb012a1399c66fff339bcfee7b5412d0772be83b7a0128ebccf60b04c4c243"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-12-01T15:20:06.947Z",
+    "replacedBy": "mishraravish135@gmail.com",
+    "baseline": {
+      "initializedAt": "2026-12-01T14:40:23.260Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "af5c02aa3b93eeeb93922dd3d1d4c057a05c0f5e0f03efca25fe657c0aa36186",
+        "server/auth.ts": "e14a5d22e35fb3ee4417764aa7a4e8697302a3ff07b958fdfe959d98919e0122",
+        "server/security.ts": "ec9b60ea82664d78d2771a69ebdcc6509209164d7201cc84830964304e4b2c09",
+        "server/finance.ts": "7a84a89b76666f5147e07a5a1e8fffa6d10ac89b982c6f20013e12a7838e879e",
+        "server/routes.ts": "8341d39399412e0b0b436c11152b8351a253e5d214987abad554c9c697e60788",
+        "server/db.ts": "fc9f89e067e736110cbefed580d5a78069dbda48664cf5ec37bb7748d59b2ae6",
+        "server/types.ts": "20c351f442a247e388dadfb287ea2d80be0c8ec46aa6bb7e631e76f0dbc9048c",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "54b7793df99ca4c85a571566ce96690ddc0fe07bc0e06ca2142d42185d932a20",
+        "server/aiTelemetry.ts": "9fc05c97733ad8f39a59150a79a25da7c1ed89687023e744627c7190c4c7c706",
+        "server/aiControl.ts": "1d1505873c5cfab101ee550af623abf26b55b29f206fefc3148e1125ef3dcc8c",
+        "server/aiInfrastructure.ts": "daeae3b2a08c3d1c356eba59546802ebdd77b5b511f2eb366fe3ed304c5bbdd3",
+        "server/firestoreSync.ts": "2f27dd91395b8e3ab08b01fc57139a7d2a8c2ff6fbfc5446e6b345c8f72f5150",
+        "firestore.rules": "e0c11e476f8c1ead90c463a140482368bc41201d6bddeb0e5c55e5176a9969a1",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "2fbee5deeec910c48b5e080d33b8042e1eacc412d993d71b18dbf4ffc5e97a8c",
+        "vite.config.ts": "5c317b39e41ca016ab32286f970e72d6a20a8df2f7db81ac61e661a7d3e4760d",
+        "package.json": "7dfc4f032f314274b734125dfd3d5bfd62bdaf79f00f2c6f61e1e422333906e3",
+        ".env.example": "0fcb012a1399c66fff339bcfee7b5412d0772be83b7a0128ebccf60b04c4c243"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-12-01T15:21:39.773Z",
+    "replacedBy": "owner.p1.1796138499418@booyah.test",
+    "baseline": {
+      "initializedAt": "2026-12-01T15:20:06.947Z",
+      "initializedBy": "mishraravish135@gmail.com",
+      "hashes": {
+        "server.ts": "af5c02aa3b93eeeb93922dd3d1d4c057a05c0f5e0f03efca25fe657c0aa36186",
+        "server/auth.ts": "e14a5d22e35fb3ee4417764aa7a4e8697302a3ff07b958fdfe959d98919e0122",
+        "server/security.ts": "ffe33e96c596c537487203fc2c5083090ec1423dc21664a76ea471b93c80a608",
+        "server/finance.ts": "7a84a89b76666f5147e07a5a1e8fffa6d10ac89b982c6f20013e12a7838e879e",
+        "server/routes.ts": "8341d39399412e0b0b436c11152b8351a253e5d214987abad554c9c697e60788",
+        "server/db.ts": "fc9f89e067e736110cbefed580d5a78069dbda48664cf5ec37bb7748d59b2ae6",
+        "server/types.ts": "20c351f442a247e388dadfb287ea2d80be0c8ec46aa6bb7e631e76f0dbc9048c",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "54b7793df99ca4c85a571566ce96690ddc0fe07bc0e06ca2142d42185d932a20",
+        "server/aiTelemetry.ts": "9fc05c97733ad8f39a59150a79a25da7c1ed89687023e744627c7190c4c7c706",
+        "server/aiControl.ts": "1d1505873c5cfab101ee550af623abf26b55b29f206fefc3148e1125ef3dcc8c",
+        "server/aiInfrastructure.ts": "daeae3b2a08c3d1c356eba59546802ebdd77b5b511f2eb366fe3ed304c5bbdd3",
+        "server/firestoreSync.ts": "2f27dd91395b8e3ab08b01fc57139a7d2a8c2ff6fbfc5446e6b345c8f72f5150",
+        "firestore.rules": "c9b4ea2612cccc0d209e8d18895661ec41ddcacbaa4bf1ee746badc5b6fdd30c",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "050eaa0025930baa45380f48cf7b98b2d9dcd3f0f73d35665f413ee9ad91bde7",
+        "vite.config.ts": "5c317b39e41ca016ab32286f970e72d6a20a8df2f7db81ac61e661a7d3e4760d",
+        "package.json": "7dfc4f032f314274b734125dfd3d5bfd62bdaf79f00f2c6f61e1e422333906e3",
+        ".env.example": "0fcb012a1399c66fff339bcfee7b5412d0772be83b7a0128ebccf60b04c4c243"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-12-03T15:53:24.462Z",
+    "replacedBy": "owner.p1.1796313203971@booyah.test",
+    "baseline": {
+      "initializedAt": "2026-12-03T15:23:04.304Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "af5c02aa3b93eeeb93922dd3d1d4c057a05c0f5e0f03efca25fe657c0aa36186",
+        "server/auth.ts": "e14a5d22e35fb3ee4417764aa7a4e8697302a3ff07b958fdfe959d98919e0122",
+        "server/security.ts": "ffe33e96c596c537487203fc2c5083090ec1423dc21664a76ea471b93c80a608",
+        "server/finance.ts": "7a84a89b76666f5147e07a5a1e8fffa6d10ac89b982c6f20013e12a7838e879e",
+        "server/routes.ts": "8341d39399412e0b0b436c11152b8351a253e5d214987abad554c9c697e60788",
+        "server/db.ts": "fc9f89e067e736110cbefed580d5a78069dbda48664cf5ec37bb7748d59b2ae6",
+        "server/types.ts": "20c351f442a247e388dadfb287ea2d80be0c8ec46aa6bb7e631e76f0dbc9048c",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "54b7793df99ca4c85a571566ce96690ddc0fe07bc0e06ca2142d42185d932a20",
+        "server/aiTelemetry.ts": "9fc05c97733ad8f39a59150a79a25da7c1ed89687023e744627c7190c4c7c706",
+        "server/aiControl.ts": "1d1505873c5cfab101ee550af623abf26b55b29f206fefc3148e1125ef3dcc8c",
+        "server/aiInfrastructure.ts": "daeae3b2a08c3d1c356eba59546802ebdd77b5b511f2eb366fe3ed304c5bbdd3",
+        "server/firestoreSync.ts": "2f27dd91395b8e3ab08b01fc57139a7d2a8c2ff6fbfc5446e6b345c8f72f5150",
+        "firestore.rules": "af3d25477f2237f92451a27ba71e39b7386af3387515667b04e2faff8e88659f",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "d07c03b305fb1ff56fd52dd2ef697c4e4181f866177dbea389a0eb8735324e81",
+        "vite.config.ts": "5c317b39e41ca016ab32286f970e72d6a20a8df2f7db81ac61e661a7d3e4760d",
+        "package.json": "7dfc4f032f314274b734125dfd3d5bfd62bdaf79f00f2c6f61e1e422333906e3",
+        ".env.example": "0fcb012a1399c66fff339bcfee7b5412d0772be83b7a0128ebccf60b04c4c243"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-12-05T09:57:24.164Z",
+    "replacedBy": "owner.p1.1796464643754@booyah.test",
+    "baseline": {
+      "initializedAt": "2026-12-05T08:51:41.174Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "af5c02aa3b93eeeb93922dd3d1d4c057a05c0f5e0f03efca25fe657c0aa36186",
+        "server/auth.ts": "e14a5d22e35fb3ee4417764aa7a4e8697302a3ff07b958fdfe959d98919e0122",
+        "server/security.ts": "ffe33e96c596c537487203fc2c5083090ec1423dc21664a76ea471b93c80a608",
+        "server/finance.ts": "7a84a89b76666f5147e07a5a1e8fffa6d10ac89b982c6f20013e12a7838e879e",
+        "server/routes.ts": "8341d39399412e0b0b436c11152b8351a253e5d214987abad554c9c697e60788",
+        "server/db.ts": "fc9f89e067e736110cbefed580d5a78069dbda48664cf5ec37bb7748d59b2ae6",
+        "server/types.ts": "20c351f442a247e388dadfb287ea2d80be0c8ec46aa6bb7e631e76f0dbc9048c",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "54b7793df99ca4c85a571566ce96690ddc0fe07bc0e06ca2142d42185d932a20",
+        "server/aiTelemetry.ts": "9fc05c97733ad8f39a59150a79a25da7c1ed89687023e744627c7190c4c7c706",
+        "server/aiControl.ts": "a1056f04ce93b33f58ecb6a6ed00acaf96918accec0fc8f00f3189130655c09e",
+        "server/aiInfrastructure.ts": "daeae3b2a08c3d1c356eba59546802ebdd77b5b511f2eb366fe3ed304c5bbdd3",
+        "server/firestoreSync.ts": "2f27dd91395b8e3ab08b01fc57139a7d2a8c2ff6fbfc5446e6b345c8f72f5150",
+        "firestore.rules": "45b9654b46997726ca9b718e920ad5a66f8e2ed45ce811b2296d82ed1d2881d1",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "b52d533634c0f45459de68981acb45bc59acf874de77ddd94e93c0cc79a37f5b",
+        "vite.config.ts": "5c317b39e41ca016ab32286f970e72d6a20a8df2f7db81ac61e661a7d3e4760d",
+        "package.json": "7dfc4f032f314274b734125dfd3d5bfd62bdaf79f00f2c6f61e1e422333906e3",
+        ".env.example": "0fcb012a1399c66fff339bcfee7b5412d0772be83b7a0128ebccf60b04c4c243"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-12-05T10:16:48.867Z",
+    "replacedBy": "owner.p1.1796465808381@booyah.test",
+    "baseline": {
+      "initializedAt": "2026-12-05T08:51:41.174Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "af5c02aa3b93eeeb93922dd3d1d4c057a05c0f5e0f03efca25fe657c0aa36186",
+        "server/auth.ts": "e14a5d22e35fb3ee4417764aa7a4e8697302a3ff07b958fdfe959d98919e0122",
+        "server/security.ts": "ffe33e96c596c537487203fc2c5083090ec1423dc21664a76ea471b93c80a608",
+        "server/finance.ts": "7a84a89b76666f5147e07a5a1e8fffa6d10ac89b982c6f20013e12a7838e879e",
+        "server/routes.ts": "8341d39399412e0b0b436c11152b8351a253e5d214987abad554c9c697e60788",
+        "server/db.ts": "fc9f89e067e736110cbefed580d5a78069dbda48664cf5ec37bb7748d59b2ae6",
+        "server/types.ts": "20c351f442a247e388dadfb287ea2d80be0c8ec46aa6bb7e631e76f0dbc9048c",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "54b7793df99ca4c85a571566ce96690ddc0fe07bc0e06ca2142d42185d932a20",
+        "server/aiTelemetry.ts": "9fc05c97733ad8f39a59150a79a25da7c1ed89687023e744627c7190c4c7c706",
+        "server/aiControl.ts": "a1056f04ce93b33f58ecb6a6ed00acaf96918accec0fc8f00f3189130655c09e",
+        "server/aiInfrastructure.ts": "daeae3b2a08c3d1c356eba59546802ebdd77b5b511f2eb366fe3ed304c5bbdd3",
+        "server/firestoreSync.ts": "2f27dd91395b8e3ab08b01fc57139a7d2a8c2ff6fbfc5446e6b345c8f72f5150",
+        "firestore.rules": "45b9654b46997726ca9b718e920ad5a66f8e2ed45ce811b2296d82ed1d2881d1",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "b52d533634c0f45459de68981acb45bc59acf874de77ddd94e93c0cc79a37f5b",
+        "vite.config.ts": "5c317b39e41ca016ab32286f970e72d6a20a8df2f7db81ac61e661a7d3e4760d",
+        "package.json": "7dfc4f032f314274b734125dfd3d5bfd62bdaf79f00f2c6f61e1e422333906e3",
+        ".env.example": "0fcb012a1399c66fff339bcfee7b5412d0772be83b7a0128ebccf60b04c4c243"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-12-05T11:47:24.369Z",
+    "replacedBy": "owner.p1.1796471243899@booyah.test",
+    "baseline": {
+      "initializedAt": "2026-12-05T08:51:41.174Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "af5c02aa3b93eeeb93922dd3d1d4c057a05c0f5e0f03efca25fe657c0aa36186",
+        "server/auth.ts": "e14a5d22e35fb3ee4417764aa7a4e8697302a3ff07b958fdfe959d98919e0122",
+        "server/security.ts": "ffe33e96c596c537487203fc2c5083090ec1423dc21664a76ea471b93c80a608",
+        "server/finance.ts": "7a84a89b76666f5147e07a5a1e8fffa6d10ac89b982c6f20013e12a7838e879e",
+        "server/routes.ts": "8341d39399412e0b0b436c11152b8351a253e5d214987abad554c9c697e60788",
+        "server/db.ts": "fc9f89e067e736110cbefed580d5a78069dbda48664cf5ec37bb7748d59b2ae6",
+        "server/types.ts": "20c351f442a247e388dadfb287ea2d80be0c8ec46aa6bb7e631e76f0dbc9048c",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "54b7793df99ca4c85a571566ce96690ddc0fe07bc0e06ca2142d42185d932a20",
+        "server/aiTelemetry.ts": "9fc05c97733ad8f39a59150a79a25da7c1ed89687023e744627c7190c4c7c706",
+        "server/aiControl.ts": "a1056f04ce93b33f58ecb6a6ed00acaf96918accec0fc8f00f3189130655c09e",
+        "server/aiInfrastructure.ts": "daeae3b2a08c3d1c356eba59546802ebdd77b5b511f2eb366fe3ed304c5bbdd3",
+        "server/firestoreSync.ts": "2f27dd91395b8e3ab08b01fc57139a7d2a8c2ff6fbfc5446e6b345c8f72f5150",
+        "firestore.rules": "45b9654b46997726ca9b718e920ad5a66f8e2ed45ce811b2296d82ed1d2881d1",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "b52d533634c0f45459de68981acb45bc59acf874de77ddd94e93c0cc79a37f5b",
+        "vite.config.ts": "5c317b39e41ca016ab32286f970e72d6a20a8df2f7db81ac61e661a7d3e4760d",
+        "package.json": "7dfc4f032f314274b734125dfd3d5bfd62bdaf79f00f2c6f61e1e422333906e3",
+        ".env.example": "0fcb012a1399c66fff339bcfee7b5412d0772be83b7a0128ebccf60b04c4c243"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-12-06T08:28:17.213Z",
+    "replacedBy": "owner.p1.1796545696797@booyah.test",
+    "baseline": {
+      "initializedAt": "2026-12-06T08:16:28.681Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "71d0bba3b7d51806d43cee53ea39ba067ee8ac95d1757a8bdbb427a6cbb85ab6",
+        "server/auth.ts": "db6caf571590eda60d9f2ebc7869417512d72d4ad2f9361f35b1e0e19f4c3cf2",
+        "server/security.ts": "ffe33e96c596c537487203fc2c5083090ec1423dc21664a76ea471b93c80a608",
+        "server/finance.ts": "f002bea18952b704f87fc55a29f1db6d2ba2c414b704d51dcd98831db1e2abdc",
+        "server/routes.ts": "d256f17e4b5484903974570c4ec9669427c5d64692dc3b21c3e37c1fcab3ac6e",
+        "server/db.ts": "fc9f89e067e736110cbefed580d5a78069dbda48664cf5ec37bb7748d59b2ae6",
+        "server/types.ts": "20c351f442a247e388dadfb287ea2d80be0c8ec46aa6bb7e631e76f0dbc9048c",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "54b7793df99ca4c85a571566ce96690ddc0fe07bc0e06ca2142d42185d932a20",
+        "server/aiTelemetry.ts": "9fc05c97733ad8f39a59150a79a25da7c1ed89687023e744627c7190c4c7c706",
+        "server/aiControl.ts": "a1056f04ce93b33f58ecb6a6ed00acaf96918accec0fc8f00f3189130655c09e",
+        "server/aiInfrastructure.ts": "daeae3b2a08c3d1c356eba59546802ebdd77b5b511f2eb366fe3ed304c5bbdd3",
+        "server/firestoreSync.ts": "2f27dd91395b8e3ab08b01fc57139a7d2a8c2ff6fbfc5446e6b345c8f72f5150",
+        "firestore.rules": "2df6865bc511818db03569ef017a0759f8f9b69874974eae296840e6d7fa1ba1",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "b52d533634c0f45459de68981acb45bc59acf874de77ddd94e93c0cc79a37f5b",
+        "vite.config.ts": "35689bddb181f4e09a08f058c8d2a7961ee809df3879c6891921946f8cb605c3",
+        "package.json": "489c7135d398fcd7f4a79ea39671e0f1f53f0fd14cbe450fae09e4353f82a993",
+        ".env.example": "0fcb012a1399c66fff339bcfee7b5412d0772be83b7a0128ebccf60b04c4c243"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-12-06T08:29:17.465Z",
+    "replacedBy": "owner.p1.1796545756910@booyah.test",
+    "baseline": {
+      "initializedAt": "2026-12-06T08:16:28.681Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "71d0bba3b7d51806d43cee53ea39ba067ee8ac95d1757a8bdbb427a6cbb85ab6",
+        "server/auth.ts": "db6caf571590eda60d9f2ebc7869417512d72d4ad2f9361f35b1e0e19f4c3cf2",
+        "server/security.ts": "ffe33e96c596c537487203fc2c5083090ec1423dc21664a76ea471b93c80a608",
+        "server/finance.ts": "f002bea18952b704f87fc55a29f1db6d2ba2c414b704d51dcd98831db1e2abdc",
+        "server/routes.ts": "d256f17e4b5484903974570c4ec9669427c5d64692dc3b21c3e37c1fcab3ac6e",
+        "server/db.ts": "fc9f89e067e736110cbefed580d5a78069dbda48664cf5ec37bb7748d59b2ae6",
+        "server/types.ts": "20c351f442a247e388dadfb287ea2d80be0c8ec46aa6bb7e631e76f0dbc9048c",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "54b7793df99ca4c85a571566ce96690ddc0fe07bc0e06ca2142d42185d932a20",
+        "server/aiTelemetry.ts": "9fc05c97733ad8f39a59150a79a25da7c1ed89687023e744627c7190c4c7c706",
+        "server/aiControl.ts": "a1056f04ce93b33f58ecb6a6ed00acaf96918accec0fc8f00f3189130655c09e",
+        "server/aiInfrastructure.ts": "daeae3b2a08c3d1c356eba59546802ebdd77b5b511f2eb366fe3ed304c5bbdd3",
+        "server/firestoreSync.ts": "2f27dd91395b8e3ab08b01fc57139a7d2a8c2ff6fbfc5446e6b345c8f72f5150",
+        "firestore.rules": "2df6865bc511818db03569ef017a0759f8f9b69874974eae296840e6d7fa1ba1",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "b52d533634c0f45459de68981acb45bc59acf874de77ddd94e93c0cc79a37f5b",
+        "vite.config.ts": "35689bddb181f4e09a08f058c8d2a7961ee809df3879c6891921946f8cb605c3",
+        "package.json": "489c7135d398fcd7f4a79ea39671e0f1f53f0fd14cbe450fae09e4353f82a993",
+        ".env.example": "0fcb012a1399c66fff339bcfee7b5412d0772be83b7a0128ebccf60b04c4c243"
+      }
+    }
+  },
+  {
+    "archivedAt": "2026-12-06T09:49:44.917Z",
+    "replacedBy": "owner.p1.1796550584364@booyah.test",
+    "baseline": {
+      "initializedAt": "2026-12-06T08:16:28.681Z",
+      "initializedBy": "system_init",
+      "hashes": {
+        "server.ts": "71d0bba3b7d51806d43cee53ea39ba067ee8ac95d1757a8bdbb427a6cbb85ab6",
+        "server/auth.ts": "db6caf571590eda60d9f2ebc7869417512d72d4ad2f9361f35b1e0e19f4c3cf2",
+        "server/security.ts": "ffe33e96c596c537487203fc2c5083090ec1423dc21664a76ea471b93c80a608",
+        "server/finance.ts": "f002bea18952b704f87fc55a29f1db6d2ba2c414b704d51dcd98831db1e2abdc",
+        "server/routes.ts": "d256f17e4b5484903974570c4ec9669427c5d64692dc3b21c3e37c1fcab3ac6e",
+        "server/db.ts": "fc9f89e067e736110cbefed580d5a78069dbda48664cf5ec37bb7748d59b2ae6",
+        "server/types.ts": "20c351f442a247e388dadfb287ea2d80be0c8ec46aa6bb7e631e76f0dbc9048c",
+        "server/gemini.ts": "66a8211fc1399d452fa912b6866dc2a6b8f4b5fadab5e7aa8f80ce8f50f81ca1",
+        "server/aiEcosystem.ts": "54b7793df99ca4c85a571566ce96690ddc0fe07bc0e06ca2142d42185d932a20",
+        "server/aiTelemetry.ts": "9fc05c97733ad8f39a59150a79a25da7c1ed89687023e744627c7190c4c7c706",
+        "server/aiControl.ts": "a1056f04ce93b33f58ecb6a6ed00acaf96918accec0fc8f00f3189130655c09e",
+        "server/aiInfrastructure.ts": "daeae3b2a08c3d1c356eba59546802ebdd77b5b511f2eb366fe3ed304c5bbdd3",
+        "server/firestoreSync.ts": "2f27dd91395b8e3ab08b01fc57139a7d2a8c2ff6fbfc5446e6b345c8f72f5150",
+        "firestore.rules": "2df6865bc511818db03569ef017a0759f8f9b69874974eae296840e6d7fa1ba1",
+        "firebase-applet-config.json": "9ef2b49e00302a0fbbbbb156c12c7ad62b6f435b3204acef601a69df664c9d8b",
+        "firebase-blueprint.json": "b52d533634c0f45459de68981acb45bc59acf874de77ddd94e93c0cc79a37f5b",
+        "vite.config.ts": "35689bddb181f4e09a08f058c8d2a7961ee809df3879c6891921946f8cb605c3",
+        "package.json": "489c7135d398fcd7f4a79ea39671e0f1f53f0fd14cbe450fae09e4353f82a993",
+        ".env.example": "0fcb012a1399c66fff339bcfee7b5412d0772be83b7a0128ebccf60b04c4c243"
+      }
+    }
+  }
+]

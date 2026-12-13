@@ -1,0 +1,49 @@
+{
+  "_comment": "Register com.booyaharena.admin (and com.booyaharena.admin.debug) in Firebase Console -> bold-atlas-bc62s -> Project Settings -> Add Android App with debug & release SHA-1 / SHA-256 certificates, then save downloaded google-services.json to app/google-services.json.",
+  "project_info": {
+    "project_number": "384080081338",
+    "firebase_url": "https://bold-atlas-bc62s.firebaseapp.com",
+    "project_id": "bold-atlas-bc62s",
+    "storage_bucket": "bold-atlas-bc62s.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "REPLACE_WITH_FIREBASE_ADMIN_ANDROID_APP_ID",
+        "android_client_info": {
+          "package_name": "com.booyaharena.admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "REPLACE_WITH_ANDROID_OAUTH_CLIENT_ID_SHA1_BOUND",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.booyaharena.admin",
+            "certificate_hash": "REPLACE_WITH_LOWERCASE_SHA1_WITHOUT_COLONS"
+          }
+        },
+        {
+          "client_id": "384080081338-3uu3es5i9gts5g5544fu0c9d1q824si3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "REPLACE_WITH_FIREBASE_ANDROID_API_KEY_FROM_CONSOLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "384080081338-3uu3es5i9gts5g5544fu0c9d1q824si3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

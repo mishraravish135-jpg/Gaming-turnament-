@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOYAH ARENA | Free Fire Clash Squad Championship</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Firebase SDKs & Real-Time Sync Engine -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
+        import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+        import { getFirestore, doc, setDoc, onSnapshot, collection, addDoc, serverTimestamp, query, orderBy } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
+
+        // Firebase Console > Project settings > Your apps > SDK setup
+        const firebaseConfig = {
+            apiKey: "YOUR_API_KEY",
+            authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+            projectId: "YOUR_PROJECT_ID",
+            storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
+            messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+            appId: "YOUR_APP_ID"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        window.db = getFirestore(app);
+        window.auth = getAuth(app);
+        window.FirebaseFns = { signInWithEmailAndPassword, signOut, doc, setDoc, onSnapshot, collection, addDoc, serverTimestamp, query, orderBy };
+
+        const configRef = doc(window.db, "tournaments", "mainConfig");
+        onSnapshot(configRef, (snap) => {
+            if (!snap.exists()) return;
+            const data = snap.data();
+            if (Number.isInteger(data.totalSlots)) window.totalSlotsCount = data.totalSlots;
+            const total = document.getElementById('total-slots-display');
+            const adminTotal = document.getElementById('admin-total-slots-count');
+            if (total) total.textContent = window.totalSlotsCount;
+            if (adminTotal) adminTotal.textContent = window.totalSlotsCount;
+            const schedule = document.getElementById('banner-room-schedule');
+            if (schedule && data.roomDate) schedule.textContent = `${data.roomDate}${data.roomTime ? ' at ' + data.roomTime : ''}`;
+            const roomId = document.getElementById('banner-room-id');
+            const roomPass = document.getElementById('banner-room-pass');
+            if (roomId && data.roomId) roomId.textContent = data.roomId;
+            if (roomPass && data.roomPass) roomPass.textContent = data.roomPass;
+            if (data.roomId) {
+                document.getElementById('room-locked-notice')?.classList.add('hidden');
+                document.getElementById('room-unlocked-data')?.classList.remove('hidden');
+            }
+            if (typeof window.renderSlotsGrid === 'function') window.renderSlotsGrid();
+            if (typeof window.updateSlotCounters === 'function') window.updateSlotCounters();
+        }, (error) => console.error('Tournament live sync:', error));
+
+        const teamsQuery = query(collection(window.db, "publicTeams"), orderBy("createdAt", "desc"));
+        onSnapshot(teamsQuery, (snapshot) => {
+            window.liveRegisteredTeams = snapshot.docs.map(d => ({ id: d.id, ...d.data() }));
+            window.renderSlotsGrid?.();
+            window.updateSlotCounters?.();
+        }, (error) => console.error('Team live sync:', error));
+
+        onAuthStateChanged(window.auth, async (user) => {
+            window.currentAdminUser = null;
+            if (user) {
+                try {
+                    const token = await user.getIdTokenResult(true);
+                    if (token.claims.admin === true) window.currentAdminUser = user;
+                } catch (error) { console.error(error); }
+            }
+            const status = document.getElementById('admin-auth-status');
+            if (status) status.textContent = window.currentAdminUser ? 'Admin signed in' : 'Admin not signed in';
+            if (!window.currentAdminUser) document.getElementById('admin-dashboard-modal')?.classList.add('hidden');
+        });
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #06060c;
+            color: #f8fafc;
+        }
+        .font-gaming {
+            font-family: 'Rajdhani', sans-serif;
+        }
+        .gaming-nav {
+            background: rgba(10, 10, 20, 0.95);
+            backdrop-filter: blur(14px);
+        }
+        .cs-glow {
+            box-shadow: 0 0 28px rgba(225, 29, 72, 0.45);
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-[#06060c] text-slate-100 selection:bg-rose-600 selection:text-white">
+
+    <!-- Top Navigation Bar -->
+    <header class="fixed top-0 left-0 right-0 z-50 gaming-nav border-b border-rose-500/30 shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-rose-600 to-purple-700 flex items-center justify-center text-white shadow-md">
+                        <i class="fas fa-crosshairs text-base sm:text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-gaming font-extrabold text-2xl sm:text-3xl tracking-wider uppercase text-white leading-none whitespace-nowrap">
+                            BOOYAH <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-500 via-fuchsia-400 to-cyan-400">ARENA</span>
+                        </h1>
+                        <p class="text-[10px] sm:text-xs font-medium tracking-widest uppercase text-cyan-400/90 mt-0.5">
+                            Official 4v4 Clash Squad Championship
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <button type="button" onclick="openAuthModal()" 
+                        class="px-3.5 sm:px-4 py-2 text-xs font-semibold uppercase tracking-wider text-white bg-gradient-to-r from-rose-600 to-purple-600 hover:from-rose-500 hover:to-purple-500 rounded-lg transition-all flex items-center gap-1.5 cursor-pointer shadow-md pointer-events-auto">
+                        <i class="fas fa-sign-in-alt text-xs"></i>
+                        <span id="auth-btn-label">Sign In</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-24 pb-12 px-4 sm:px-6 max-w-5xl mx-auto pointer-events-auto">
+        <!-- Hero Section -->
+        <section class="relative rounded-2xl overflow-hidden border border-rose-500/35 bg-gradient-to-br from-[#0f0c1d] via-[#090812] to-rose-950/40 p-6 sm:p-8 shadow-xl mb-8">
+            <div class="relative z-10 max-w-3xl mx-auto text-center">
+                <div class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-rose-500/15 text-rose-400 border border-rose-500/35 mb-4">
+                    <span class="w-2 h-2 rounded-full bg-rose-500 mr-2 animate-ping"></span>
+                    Clash Squad • 4v4 Knockout Cup
+                </div>
+
+                <h2 class="font-gaming font-extrabold text-2xl sm:text-4xl uppercase tracking-tight text-white leading-snug mb-3">
+                    "हर राउंड में रफ्तार, 4v4 में <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-500 via-fuchsia-400 to-cyan-400">एकतरफ़ा वार!</span>"
+                </h2>
+                <p class="text-xs sm:text-sm text-slate-300 italic max-w-xl mx-auto mb-6">
+                    "7 rounds of pure adrenaline—no second chances, only clutch headshots and squad dominance!"
+                </p>
+
+                <!-- Stats Blocks -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 max-w-3xl mx-auto mb-6">
+                    <div class="bg-slate-950/80 border border-cyan-500/40 rounded-lg p-2.5 text-center"><p class="text-[9px] uppercase tracking-wider text-cyan-400 font-bold">Format</p><h4 class="font-gaming font-extrabold text-lg text-white">4 vs 4</h4></div>
+                    <div class="bg-slate-950/80 border border-fuchsia-500/40 rounded-lg p-2.5 text-center"><p class="text-[9px] uppercase tracking-wider text-fuchsia-400 font-bold">Entry</p><h4 class="font-gaming font-extrabold text-lg text-white">FREE</h4></div>
+                    <div class="bg-slate-950/80 border border-emerald-500/40 rounded-lg p-2.5 text-center"><p class="text-[9px] uppercase tracking-wider text-emerald-400 font-bold">Squad Size</p><h4 class="font-gaming font-extrabold text-lg text-white">4 Players</h4></div>
+                    <div class="bg-slate-950/80 border border-amber-500/40 rounded-lg p-2.5 text-center"><p class="text-[9px] uppercase tracking-wider text-amber-400 font-bold">Device</p><h4 class="font-gaming font-extrabold text-lg text-white">Mobile</h4></div>
+                </div>
+
+                <div class="flex justify-center">
+                    <button type="button" onclick="openModal('register-modal')" 
+                        class="px-6 py-3 text-sm font-gaming font-bold uppercase tracking-wider text-white bg-gradient-to-r from-rose-600 via-pink-600 to-purple-600 hover:from-rose-500 hover:to-purple-500 rounded-xl cs-glow transition-all cursor-pointer pointer-events-auto">
+                        <i class="fas fa-gamepad mr-2"></i> Registration
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOOK SLOT SECTION -->
+        <section class="max-w-3xl mx-auto mb-8 px-2">
+            <div class="bg-gradient-to-r from-rose-950/50 via-purple-950/40 to-slate-950 border border-rose-500/35 rounded-2xl p-6 shadow-xl">
+                <div class="relative z-10">
+                    <button type="button" onclick="toggleBookSlots()" class="w-full text-center cursor-pointer focus:outline-none">
+                        <div class="inline-flex items-center px-3 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-widest bg-cyan-500/15 text-cyan-400 border border-cyan-500/30 mb-2">
+                            <i class="fas fa-ticket-alt mr-1"></i> Slots & Pre-Booking Status <i id="book-slots-chevron" class="fas fa-chevron-down ml-2 transition-transform"></i>
+                        </div>
+                        <h3 class="font-gaming font-extrabold text-xl sm:text-2xl text-white uppercase mb-1">
+                            Select <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-cyan-400">Match Slots & Pre-Book</span>
+                        </h3>
+                        <p class="text-slate-300 text-xs">कुल स्लॉट: <span id="total-slots-display" class="text-cyan-400 font-bold">8</span> | खाली स्लॉट (Available): <span id="available-slots-count" class="text-emerald-400 font-bold">8</span></p>
+                    </button>
+
+                    <!-- LIVE CREATED ROOM INFO BANNER -->
+                    <div id="live-room-banner" class="mt-4 p-3.5 rounded-xl bg-slate-950/90 border border-cyan-500/40 flex flex-col sm:flex-row items-center justify-between gap-3 text-left">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-cyan-500/20 border border-cyan-500/40 flex items-center justify-center text-cyan-400 shrink-0">
+                                <i class="fas fa-door-open text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="flex items-center gap-2">
+                                    <span class="font-gaming font-bold text-sm text-white uppercase" id="banner-room-title">Clash Squad Custom Room #1</span>
+                                    <span class="px-2 py-0.5 rounded text-[9px] font-bold uppercase bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 animate-pulse">Live Sync</span>
+                                </div>
+                                <p class="text-[11px] text-slate-300 mt-0.5">Match Schedule: <span class="text-cyan-400 font-semibold" id="banner-room-schedule">Sunday, 25 June 2026 at 06:00 PM IST</span></p>
+                            </div>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <div id="room-locked-notice" class="text-[11px] text-amber-400 font-bold bg-amber-500/10 px-3 py-1 rounded-lg border border-amber-500/30">
+                                <i class="fas fa-lock mr-1"></i> Slot Book होने के बाद Room ID दिखेगा
+                            </div>
+                            <div id="room-unlocked-data" class="hidden">
+                                <div class="text-[10px] text-slate-400 font-mono">Room ID: <span class="text-white font-bold" id="banner-room-id">--</span></div>
+                                <div class="text-[10px] text-slate-400 font-mono">Password: <span class="text-white font-bold" id="banner-room-pass">--</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slots Grid Container -->
+                    <div id="slots-grid-container" class="hidden mt-5">
+                        <div id="slots-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5">
+                            <!-- Injected by JS -->
+                        </div>
+                        <div class="text-center">
+                            <button onclick="openModal('register-modal')" 
+                                class="px-6 py-2.5 bg-gradient-to-r from-cyan-500 to-purple-600 hover:from-cyan-400 text-white font-gaming font-bold uppercase tracking-wider text-xs sm:text-sm rounded-xl shadow-md cursor-pointer">
+                                <i class="fas fa-plus-circle mr-1.5"></i> Register Squad Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FLOATING FIXED CORNER MENU BUTTON -->
+    <div class="fixed bottom-6 right-6 z-40 pointer-events-auto">
+        <button type="button" onclick="toggleSideMenu()" 
+            class="w-14 h-14 rounded-full bg-gradient-to-r from-rose-600 to-purple-600 hover:from-rose-500 hover:to-purple-500 text-white shadow-2xl shadow-rose-600/60 flex items-center justify-center border-2 border-white/30 transition-all cursor-pointer pointer-events-auto">
+            <i class="fas fa-ellipsis-v text-xl"></i>
+        </button>
+    </div>
+
+    <!-- SLIDE-OUT SIDE MENU DRAWER -->
+    <div id="side-menu-overlay" class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden transition-opacity pointer-events-auto" onclick="toggleSideMenu()"></div>
+    <div id="side-menu-drawer" class="fixed top-0 right-0 bottom-0 z-50 w-80 bg-[#0a0814] border-l border-rose-500/40 shadow-2xl p-6 transform translate-x-full transition-transform duration-300 flex flex-col justify-between pointer-events-auto">
+        <div>
+            <div class="flex items-center justify-between pb-4 border-b border-slate-800 mb-6">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-lg bg-rose-600/20 border border-rose-500/40 flex items-center justify-center text-rose-400">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <span class="font-gaming font-extrabold text-lg text-white uppercase tracking-wider">Navigation Menu</span>
+                </div>
+                <button type="button" onclick="toggleSideMenu()" class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white cursor-pointer pointer-events-auto">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="space-y-3">
+                <a href="#" onclick="toggleSideMenu(); window.scrollTo({top: 0, behavior: 'smooth'}); return false;" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/80 hover:bg-rose-950/40 border border-slate-800 text-slate-200 transition-all">
+                    <i class="fas fa-home text-rose-400 w-5"></i>
+                    <span class="font-gaming font-bold text-sm uppercase">Home</span>
+                </a>
+                <a href="#" onclick="toggleSideMenu(); openAuthModal(); return false;" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/80 hover:bg-fuchsia-950/40 border border-slate-800 text-slate-200 transition-all">
+                    <i class="fas fa-sign-in-alt text-fuchsia-400 w-5"></i>
+                    <span class="font-gaming font-bold text-sm uppercase" id="menu-auth-label">Sign In / Profile</span>
+                </a>
+                <a href="#" onclick="toggleSideMenu(); toggleBookSlots(); return false;" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/80 hover:bg-cyan-950/40 border border-slate-800 text-slate-200 transition-all">
+                    <i class="fas fa-ticket-alt text-cyan-400 w-5"></i>
+                    <span class="font-gaming font-bold text-sm uppercase">Book Slot Status</span>
+                </a>
+                <a href="#" onclick="toggleSideMenu(); openModal('history-modal'); return false;" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/80 hover:bg-purple-950/40 border border-slate-800 text-slate-200 transition-all">
+                    <i class="fas fa-history text-purple-400 w-5"></i>
+                    <span class="font-gaming font-bold text-sm uppercase">Match History</span>
+                </a>
+                <a href="#" onclick="toggleSideMenu(); openModal('pairing-modal'); return false;" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/80 hover:bg-amber-950/40 border border-slate-800 text-slate-200 transition-all">
+                    <i class="fas fa-sitemap text-amber-400 w-5"></i>
+                    <span class="font-gaming font-bold text-sm uppercase">Auto Match Pairings</span>
+                </a>
+                <a href="#" onclick="toggleSideMenu(); openModal('bracket-modal'); return false;" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/80 hover:bg-rose-950/40 border border-slate-800 text-slate-200 transition-all">
+                    <i class="fas fa-trophy text-rose-400 w-5"></i>
+                    <span class="font-gaming font-bold text-sm uppercase">Knockout Bracket</span>
+                </a>
+                <a href="#" onclick="toggleSideMenu(); openModal('rules-modal'); return false;" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-900/80 hover:bg-amber-950/40 border border-slate-800 text-slate-200 transition-all">
+                    <i class="fas fa-book-open text-amber-400 w-5"></i>
+                    <span class="font-gaming font-bold text-sm uppercase">Rules & Regulations</span>
+                </a>
+            </div>
+        </div>
+        <div class="pt-4 border-t border-slate-800 text-center">
+            <p class="text-[11px] text-slate-500 uppercase tracking-widest font-gaming">Booyah Arena v3.0</p>
+        </div>
+    </div>
+
+    <!-- SIGN IN MODAL -->
+    <div id="signin-modal" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4 pointer-events-auto">
+        <div class="bg-[#0e0c1a] border border-fuchsia-500/45 rounded-2xl max-w-sm w-full p-6 shadow-2xl relative pointer-events-auto">
+            <button type="button" onclick="closeModal('signin-modal')" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-900 border border-slate-800 text-slate-300 hover:text-white flex items-center justify-center cursor-pointer z-50 pointer-events-auto">
+                <i class="fas fa-times text-sm"></i>
+            </button>
+            <div class="text-center mb-4">
+                <div class="w-12 h-12 rounded-xl bg-fuchsia-600/20 border border-fuchsia-500/40 flex items-center justify-center text-fuchsia-400 mx-auto mb-2">
+                    <i class="fas fa-user-shield text-2xl"></i>
+                </div>
+                <h3 id="auth-modal-title" class="font-gaming font-bold text-xl text-white uppercase">Welcome to Booyah Arena</h3>
+                <p id="auth-modal-subtitle" class="text-xs text-slate-400">Sign In or Create an Account</p>
+            </div>
+            
+            <form id="signin-form" onsubmit="handleUserAuth(event); return false;" class="space-y-3.5">
+                <div id="signup-name-field" class="hidden">
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Player Name</label>
+                    <input type="text" id="signup-name" placeholder="Enter gaming name" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs focus:outline-none focus:border-fuchsia-500">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Email / ID</label>
+                    <input type="text" id="signin-username" required placeholder="player@gmail.com" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs focus:outline-none focus:border-fuchsia-500">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Password</label>
+                    <input type="password" id="signin-password" required placeholder="••••••••" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs focus:outline-none focus:border-fuchsia-500">
+                </div>
+                <button type="submit" id="auth-submit-btn" class="w-full py-2.5 bg-gradient-to-r from-fuchsia-600 to-purple-600 text-white font-gaming font-bold uppercase tracking-wider rounded-xl text-xs shadow-lg cursor-pointer">Sign In</button>
+            </form>
+
+            <div class="mt-3 pt-3 border-t border-slate-800/80 text-center">
+                <button type="button" onclick="openOwnerDirectLogin()" class="w-full py-2 bg-gradient-to-r from-cyan-600/30 to-purple-600/30 hover:from-cyan-600/50 border border-cyan-500/40 text-cyan-300 font-gaming font-bold uppercase tracking-wider rounded-xl text-xs shadow cursor-pointer flex items-center justify-center gap-2">
+                    <i class="fas fa-crown text-amber-400"></i>
+                    <span>Direct Owner / Admin Login</span>
+                </button>
+            </div>
+
+            <div class="mt-4 text-center">
+                <p id="auth-switch-text" class="text-xs text-slate-400">
+                    New user? <button type="button" onclick="toggleAuthMode()" class="text-cyan-400 font-semibold hover:underline cursor-pointer">Create Account</button>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROFILE MODAL -->
+    <div id="user-profile-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-[#0b0914] border border-fuchsia-500/50 rounded-2xl max-w-md w-full p-6 shadow-2xl relative">
+            <button onclick="closeModal('user-profile-modal')" class="absolute top-4 right-4 text-slate-400 hover:text-white text-lg cursor-pointer"><i class="fas fa-times"></i></button>
+            <div class="flex items-center gap-3 mb-4">
+                <div class="w-12 h-12 rounded-xl bg-fuchsia-500/20 border border-fuchsia-500/40 flex items-center justify-center text-fuchsia-400">
+                    <i class="fas fa-user-circle text-2xl"></i>
+                </div>
+                <div>
+                    <h3 id="profile-user-name" class="font-gaming font-bold text-xl text-white uppercase">Player Account</h3>
+                    <p id="profile-user-email" class="text-xs text-fuchsia-400">player@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="space-y-3 mb-5 text-xs text-slate-300">
+                <div class="bg-slate-950 p-3 rounded-xl border border-slate-800 flex justify-between items-center">
+                    <span>Wallet Balance:</span>
+                    <span class="font-gaming font-bold text-emerald-400 text-sm">₹0.00</span>
+                </div>
+                <div class="bg-slate-950 p-3 rounded-xl border border-slate-800 flex justify-between items-center">
+                    <span>Registered Teams:</span>
+                    <span class="font-gaming font-bold text-cyan-400 text-sm" id="profile-team-count">0 Teams</span>
+                </div>
+            </div>
+
+            <button onclick="logoutUser()" class="w-full py-2.5 bg-rose-600/20 hover:bg-rose-600/30 border border-rose-500/40 text-rose-300 font-gaming font-bold uppercase tracking-wider text-xs rounded-xl cursor-pointer">
+                Log Out
+            </button>
+        </div>
+    </div>
+
+    <!-- REGISTER MODAL -->
+    <div id="register-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 pointer-events-auto">
+        <div class="bg-[#0e0c1a] border border-rose-500/45 rounded-2xl max-w-md w-full p-6 shadow-2xl relative max-h-[90vh] overflow-y-auto pointer-events-auto">
+            <button type="button" onclick="closeModal('register-modal')" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-900 border border-slate-800 text-slate-300 hover:text-white flex items-center justify-center cursor-pointer z-50 pointer-events-auto">
+                <i class="fas fa-times text-sm"></i>
+            </button>
+            <h3 class="font-gaming font-bold text-2xl text-white uppercase mb-1">Squad Registration</h3>
+            <p class="text-xs text-slate-400 mb-4">Free entry • Fill all 4 player details</p>
+            
+            <form id="ff-register-form" onsubmit="handleFinalRegistration(event); return false;" class="space-y-3.5">
+                <div id="reg-step-1" class="space-y-3.5">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Team Leader Name & WhatsApp</label>
+                        <div class="grid grid-cols-2 gap-2">
+                            <input type="text" id="leader-name" required placeholder="Leader Name" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs focus:outline-none focus:border-rose-500">
+                            <input type="tel" id="whatsapp-num" required placeholder="WhatsApp No" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs focus:outline-none focus:border-rose-500">
+                        </div>
+                    </div>
+
+                    <div class="space-y-2 pt-1 border-t border-slate-800">
+                        <label class="block text-xs font-semibold text-cyan-400 uppercase tracking-wider">Player 1 (Leader)</label>
+                        <div class="grid grid-cols-2 gap-2">
+                            <input type="text" id="p1-name" required placeholder="Name" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs">
+                            <input type="text" id="p1-uid" required placeholder="Free Fire UID" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs">
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="block text-xs font-semibold text-cyan-400 uppercase tracking-wider">Player 2</label>
+                        <div class="grid grid-cols-2 gap-2">
+                            <input type="text" id="p2-name" required placeholder="Name" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs">
+                            <input type="text" id="p2-uid" required placeholder="Free Fire UID" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs">
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="block text-xs font-semibold text-cyan-400 uppercase tracking-wider">Player 3</label>
+                        <div class="grid grid-cols-2 gap-2">
+                            <input type="text" id="p3-name" required placeholder="Name" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs">
+                            <input type="text" id="p3-uid" required placeholder="Free Fire UID" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs">
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="block text-xs font-semibold text-cyan-400 uppercase tracking-wider">Player 4</label>
+                        <div class="grid grid-cols-2 gap-2">
+                            <input type="text" id="p4-name" required placeholder="Name" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs">
+                            <input type="text" id="p4-uid" required placeholder="Free Fire UID" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full py-3 bg-gradient-to-r from-rose-600 to-purple-600 text-white font-gaming font-bold uppercase tracking-wider rounded-xl shadow-lg cursor-pointer mt-2">Submit Free Registration</button>
+                </div>
+
+            </form>
+            <div id="reg-success-msg" class="hidden mt-3 p-3 rounded-xl bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs text-center">
+                टीम सफलतापूर्वक रजिस्टर हो गई है!
+            </div>
+        </div>
+    </div>
+
+    <!-- ADMIN LOGIN MODAL -->
+    <div id="admin-login-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-[#0b0914] border border-cyan-500/50 rounded-2xl max-w-sm w-full p-6 shadow-2xl relative">
+            <button type="button" onclick="closeModal('admin-login-modal')" class="absolute top-4 right-4 text-slate-400 hover:text-white text-lg cursor-pointer"><i class="fas fa-times"></i></button>
+            <div class="flex items-center gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-cyan-500/20 border border-cyan-500/40 flex items-center justify-center text-cyan-400">
+                    <i class="fas fa-user-shield text-lg"></i>
+                </div>
+                <div>
+                    <h3 class="font-gaming font-bold text-xl text-white uppercase">Secure Admin Login</h3>
+                    <p class="text-[10px] text-cyan-400">Master Control Access</p>
+                </div>
+            </div>
+            <form onsubmit="verifyAdminPassword(event); return false;" class="space-y-3.5">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Admin Email</label>
+                    <input type="email" id="admin-email-input" required placeholder="admin@example.com" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs focus:outline-none focus:border-cyan-500">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Admin Password</label>
+                    <input type="password" id="admin-password-input" required placeholder="Firebase Auth password" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs focus:outline-none focus:border-cyan-500">
+                </div>
+                <p id="admin-auth-status" class="text-[10px] text-cyan-300">Admin not signed in</p>
+                <div id="admin-login-error" class="hidden text-rose-400 text-xs text-center p-2 rounded bg-rose-500/10 border border-rose-500/20">गलत पासवर्ड!</div>
+                <button type="submit" class="w-full py-2.5 bg-gradient-to-r from-cyan-500 to-purple-600 text-white font-gaming font-bold uppercase tracking-wider rounded-xl text-xs shadow-lg cursor-pointer">Login to Dashboard</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ADMIN DASHBOARD MODAL -->
+    <div id="admin-dashboard-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-3">
+        <div class="bg-[#0b0914] border border-cyan-500/50 rounded-xl max-w-sm w-full p-4 shadow-2xl relative max-h-[85vh] overflow-y-auto">
+            <button type="button" onclick="closeModal('admin-dashboard-modal')" class="absolute top-3 right-3 text-slate-400 hover:text-white text-xs cursor-pointer"><i class="fas fa-times"></i></button>
+            <div class="flex items-center gap-2 mb-3">
+                <div class="w-8 h-8 rounded-lg bg-cyan-500/20 border border-cyan-500/40 flex items-center justify-center text-cyan-400">
+                    <i class="fas fa-user-shield text-sm"></i>
+                </div>
+                <div>
+                    <h3 class="font-gaming font-bold text-base text-white uppercase">Admin Live Control</h3>
+                    <p class="text-[10px] text-cyan-400">Real-Time Firebase Sync Active</p>
+                </div>
+            </div>
+
+            <div class="space-y-3">
+                <div class="bg-slate-950/90 border border-slate-800 rounded-lg p-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[11px] font-bold uppercase text-slate-200">1. Total Slots Count</span>
+                        <div class="flex items-center gap-1.5">
+                            <button onclick="adjustTotalSlots(-1)" class="w-6 h-6 rounded bg-rose-600/20 text-rose-300 font-bold text-xs cursor-pointer">-</button>
+                            <span id="admin-total-slots-count" class="font-gaming font-extrabold text-white text-sm px-1">8</span>
+                            <button onclick="adjustTotalSlots(1)" class="w-6 h-6 rounded bg-emerald-600/20 text-emerald-300 font-bold text-xs cursor-pointer">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-950/90 border border-cyan-500/30 rounded-lg p-3">
+                    <span class="text-[11px] font-bold uppercase text-cyan-300">2. Free Tournament</span>
+                    <p class="text-[10px] text-slate-400 mt-1">No entry fee, UPI collection, or cash-prize controls are enabled.</p>
+                </div>
+
+                <div class="bg-slate-950/90 border border-slate-800 rounded-lg p-3 space-y-2">
+                    <span class="text-[11px] font-bold uppercase text-slate-200">4. Live Room ID & Schedule</span>
+                    <div class="grid grid-cols-2 gap-2">
+                        <input type="text" id="admin-room-id" placeholder="Room ID" class="w-full px-2 py-1 rounded bg-slate-900 border border-slate-800 text-white text-xs">
+                        <input type="text" id="admin-room-pass" placeholder="Password" class="w-full px-2 py-1 rounded bg-slate-900 border border-slate-800 text-white text-xs">
+                    </div>
+                    <input type="text" id="admin-room-date" placeholder="Sunday, 25 June 2026" class="w-full px-2 py-1 rounded bg-slate-900 border border-slate-800 text-white text-xs">
+                    <button type="button" onclick="saveRoomCredentials()" class="w-full py-1.5 bg-purple-600/20 border border-purple-500/40 text-purple-300 font-gaming font-bold uppercase tracking-wider text-[10px] rounded cursor-pointer">Publish Room Live</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RULES MODAL -->
+    <div id="rules-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-[#0b0914] border border-amber-500/50 rounded-2xl max-w-lg w-full p-6 shadow-2xl relative">
+            <button onclick="closeModal('rules-modal')" class="absolute top-4 right-4 text-slate-400 hover:text-white cursor-pointer"><i class="fas fa-times"></i></button>
+            <h3 class="font-gaming font-bold text-xl text-white uppercase mb-3">Rules & Regulations</h3>
+            <div class="space-y-2 text-xs text-slate-300">
+                <div class="bg-slate-950 p-3 rounded-xl border border-slate-800">Only mobile devices allowed. Emulators/hacks lead to permanent ban.</div>
+                <div class="bg-slate-950 p-3 rounded-xl border border-slate-800">All 4 players must submit valid Free Fire UIDs.</div>
+                <div class="bg-slate-950 p-3 rounded-xl border border-slate-800">Tournament में कोई entry fee नहीं है। सभी खिलाड़ियों को fair play करना होगा।</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BRACKET MODAL -->
+    <div id="bracket-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-[#0b0914] border border-rose-500/50 rounded-2xl max-w-lg w-full p-6 shadow-2xl relative">
+            <button onclick="closeModal('bracket-modal')" class="absolute top-4 right-4 text-slate-400 hover:text-white cursor-pointer"><i class="fas fa-times"></i></button>
+            <h3 class="font-gaming font-bold text-xl text-white uppercase mb-3">Knockout Brackets</h3>
+            <p class="text-xs text-slate-300">Quarter Finals → Semi Finals → Grand Finals automatic progression.</p>
+        </div>
+    </div>
+
+    <!-- MATCH HISTORY MODAL -->
+    <div id="history-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-[#0b0914] border border-purple-500/50 rounded-2xl max-w-md w-full p-6 shadow-2xl relative">
+            <button onclick="closeModal('history-modal')" class="absolute top-4 right-4 text-slate-400 hover:text-white cursor-pointer"><i class="fas fa-times"></i></button>
+            <h3 class="font-gaming font-bold text-xl text-white uppercase mb-3">Match Archives</h3>
+            <p class="text-xs text-slate-300">Previous champions record stored securely.</p>
+        </div>
+    </div>
+
+    <!-- PAIRINGS MODAL -->
+    <div id="pairing-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-[#0b0914] border border-amber-500/50 rounded-2xl max-w-md w-full p-6 shadow-2xl relative">
+            <button onclick="closeModal('pairing-modal')" class="absolute top-4 right-4 text-slate-400 hover:text-white cursor-pointer"><i class="fas fa-times"></i></button>
+            <h3 class="font-gaming font-bold text-xl text-white uppercase mb-3">Secret Auto Match Pairings</h3>
+            <p class="text-xs text-slate-300">Blind matchmaking ensures 100% fair play before the match start.</p>
+        </div>
+    </div>
+
+    <!-- CORE JAVASCRIPT ENGINE -->
+    <script>
+        let isSignUpMode = false;
+        let currentUser = JSON.parse(localStorage.getItem('ff_cs_saved_user')) || null;
+        window.totalSlotsCount = 8;
+        window.liveRegisteredTeams = [];
+
+        window.onload = function() {
+            renderSlotsGrid();
+            updateSlotCounters();
+            checkAuthSessionState();
+        };
+
+        function checkAuthSessionState() {
+            const authBtnLabel = document.getElementById('auth-btn-label');
+            const menuAuthLabel = document.getElementById('menu-auth-label');
+            if (currentUser) {
+                if (authBtnLabel) authBtnLabel.innerText = "Profile";
+                if (menuAuthLabel) menuAuthLabel.innerText = "My Profile Account";
+            } else {
+                if (authBtnLabel) authBtnLabel.innerText = "Sign In";
+                if (menuAuthLabel) menuAuthLabel.innerText = "Sign In / Profile";
+            }
+        }
+
+        window.openAuthModal = function() {
+            if (currentUser) {
+                openModal('user-profile-modal');
+                const profileName = document.getElementById('profile-user-name');
+                const profileEmail = document.getElementById('profile-user-email');
+                if (profileName) profileName.innerText = currentUser.name || currentUser.username.split('@')[0];
+                if (profileEmail) profileEmail.innerText = currentUser.username;
+            } else {
+                openModal('signin-modal');
+            }
+        };
+
+        window.openModal = function(id) {
+            const el = document.getElementById(id);
+            if (el) el.classList.remove('hidden');
+        };
+
+        window.closeModal = function(id) {
+            const el = document.getElementById(id);
+            if (el) el.classList.add('hidden');
+        };
+
+        window.toggleSideMenu = function() {
+            const drawer = document.getElementById('side-menu-drawer');
+            const overlay = document.getElementById('side-menu-overlay');
+            if (drawer && overlay) {
+                if (drawer.classList.contains('translate-x-full')) {
+                    drawer.classList.remove('translate-x-full');
+                    overlay.classList.remove('hidden');
+                } else {
+                    drawer.classList.add('translate-x-full');
+                    overlay.classList.add('hidden');
+                }
+            }
+        };
+
+        window.toggleBookSlots = function() {
+            const container = document.getElementById('slots-grid-container');
+            const chevron = document.getElementById('book-slots-chevron');
+            if (container && chevron) {
+                if (container.classList.contains('hidden')) {
+                    container.classList.remove('hidden');
+                    chevron.classList.add('rotate-180');
+                } else {
+                    container.classList.add('hidden');
+                    chevron.classList.remove('rotate-180');
+                }
+            }
+        };
+
+        window.toggleAuthMode = function() {
+            isSignUpMode = !isSignUpMode;
+            const title = document.getElementById('auth-modal-title');
+            const subtitle = document.getElementById('auth-modal-subtitle');
+            const nameField = document.getElementById('signup-name-field');
+            const submitBtn = document.getElementById('auth-submit-btn');
+            const switchText = document.getElementById('auth-switch-text');
+
+            if (isSignUpMode) {
+                if (title) title.innerText = "Create Account";
+                if (subtitle) subtitle.innerText = "Register new player profile";
+                if (nameField) nameField.classList.remove('hidden');
+                if (submitBtn) submitBtn.innerText = "Sign Up";
+                if (switchText) switchText.innerHTML = `Already have an account? <button type="button" onclick="toggleAuthMode()" class="text-cyan-400 font-semibold hover:underline cursor-pointer">Sign In</button>`;
+            } else {
+                if (title) title.innerText = "Welcome to Booyah Arena";
+                if (subtitle) subtitle.innerText = "Sign In or Create an Account";
+                if (nameField) nameField.classList.add('hidden');
+                if (submitBtn) submitBtn.innerText = "Sign In";
+                if (switchText) switchText.innerHTML = `New user? <button type="button" onclick="toggleAuthMode()" class="text-cyan-400 font-semibold hover:underline cursor-pointer">Create Account</button>`;
+            }
+        };
+
+        window.handleUserAuth = function(e) {
+            e.preventDefault();
+            const username = document.getElementById('signin-username').value;
+            const name = isSignUpMode ? (document.getElementById('signup-name').value || username.split('@')[0]) : username.split('@')[0];
+
+            currentUser = { username, name };
+            localStorage.setItem('ff_cs_saved_user', JSON.stringify(currentUser));
+            
+            closeModal('signin-modal');
+            checkAuthSessionState();
+            openModal('user-profile-modal');
+            const profileName = document.getElementById('profile-user-name');
+            const profileEmail = document.getElementById('profile-user-email');
+            if (profileName) profileName.innerText = name;
+            if (profileEmail) profileEmail.innerText = username;
+        };
+
+        window.logoutUser = function() {
+            currentUser = null;
+            localStorage.removeItem('ff_cs_saved_user');
+            closeModal('user-profile-modal');
+            checkAuthSessionState();
+        };
+
+        window.openOwnerDirectLogin = function() {
+            closeModal('signin-modal');
+            openModal('admin-login-modal');
+        };
+
+        window.verifyAdminPassword = async function(e) {
+            e.preventDefault();
+            const email = document.getElementById('admin-email-input').value.trim();
+            const password = document.getElementById('admin-password-input').value;
+            const errorBox = document.getElementById('admin-login-error');
+            try {
+                const credential = await window.FirebaseFns.signInWithEmailAndPassword(window.auth, email, password);
+                const token = await credential.user.getIdTokenResult(true);
+                if (token.claims.admin !== true) {
+                    await window.FirebaseFns.signOut(window.auth);
+                    throw new Error('इस अकाउंट को Admin permission नहीं मिली है।');
+                }
+                errorBox.classList.add('hidden');
+                document.getElementById('admin-password-input').value = '';
+                closeModal('admin-login-modal');
+                openModal('admin-dashboard-modal');
+            } catch (error) {
+                errorBox.textContent = error.message || 'Login failed';
+                errorBox.classList.remove('hidden');
+            }
+        };
+
+        window.renderSlotsGrid = function() {
+            const grid = document.getElementById('slots-grid');
+            if (!grid) return;
+            grid.innerHTML = "";
+            for (let i = 1; i <= window.totalSlotsCount; i++) {
+                const team = window.liveRegisteredTeams[i - 1];
+                const isBooked = !!team;
+                const slotDiv = document.createElement('div');
+                slotDiv.className = `p-3 rounded-xl border text-center ${isBooked ? 'bg-rose-950/30 border-rose-500/40 text-rose-300' : 'bg-slate-950 border-slate-800 text-slate-400'}`;
+                const slotNo = document.createElement('div');
+                slotNo.className = 'text-[10px] uppercase font-bold tracking-wider mb-1';
+                slotNo.textContent = `Slot #${i}`;
+                const teamName = document.createElement('div');
+                teamName.className = 'font-gaming font-bold text-xs text-white truncate';
+                teamName.textContent = isBooked ? (team.teamName || 'Booked Squad') : 'Available';
+                const state = document.createElement('div');
+                state.className = `text-[9px] mt-1 ${isBooked ? 'text-emerald-400 font-semibold' : 'text-slate-500'}`;
+                state.textContent = isBooked ? 'Registered' : 'Empty';
+                slotDiv.append(slotNo, teamName, state);
+                grid.appendChild(slotDiv);
+            }
+        };
+
+        window.updateSlotCounters = function() {
+            const total = window.totalSlotsCount;
+            const booked = window.liveRegisteredTeams.length;
+            const available = Math.max(0, total - booked);
+            const availEl = document.getElementById('available-slots-count');
+            if (availEl) availEl.innerText = available;
+            const profileTeamCount = document.getElementById('profile-team-count');
+            if (profileTeamCount) profileTeamCount.innerText = `${booked} Squads`;
+        };
+
+        window.handleFinalRegistration = async function(e) {
+            e.preventDefault();
+            const $v = id => document.getElementById(id).value.trim();
+            const players = [1,2,3,4].map(i => ({ name: $v(`p${i}-name`), uid: $v(`p${i}-uid`) }));
+            const teamData = {
+                leaderName: $v('leader-name'),
+                whatsapp: $v('whatsapp-num'),
+                teamName: players[0].name + "'s Squad",
+                players,
+                status: 'pending',
+                createdAt: window.FirebaseFns.serverTimestamp()
+            };
+            if (!teamData.leaderName || !teamData.whatsapp || players.some(p => !p.name || !p.uid)) {
+                alert('कृपया सभी खिलाड़ियों का नाम और UID भरें।');
+                return;
+            }
+            try {
+                const publicTeam = await window.FirebaseFns.addDoc(
+                    window.FirebaseFns.collection(window.db, 'publicTeams'),
+                    { teamName: teamData.teamName, status: 'pending', createdAt: window.FirebaseFns.serverTimestamp() }
+                );
+                await window.FirebaseFns.addDoc(
+                    window.FirebaseFns.collection(window.db, 'privateTeamDetails'),
+                    { publicTeamId: publicTeam.id, leaderName: teamData.leaderName, whatsapp: teamData.whatsapp, players: teamData.players, createdAt: window.FirebaseFns.serverTimestamp() }
+                );
+                document.getElementById('ff-register-form').classList.add('hidden');
+                document.getElementById('reg-success-msg').classList.remove('hidden');
+                setTimeout(() => {
+                    closeModal('register-modal');
+                    document.getElementById('ff-register-form').reset();
+                    document.getElementById('ff-register-form').classList.remove('hidden');
+                    document.getElementById('reg-success-msg').classList.add('hidden');
+                }, 2200);
+            } catch (err) {
+                console.error(err);
+                alert('रजिस्ट्रेशन नहीं हुआ: ' + err.message);
+            }
+        };
+
+        window.adjustTotalSlots = async function(val) {
+            if (!window.currentAdminUser) { alert('Admin login required.'); return; }
+            window.totalSlotsCount = Math.max(4, Math.min(32, window.totalSlotsCount + val));
+            document.getElementById('admin-total-slots-count').innerText = window.totalSlotsCount;
+            document.getElementById('total-slots-display').innerText = window.totalSlotsCount;
+            renderSlotsGrid();
+            updateSlotCounters();
+            try {
+                await window.FirebaseFns.setDoc(window.FirebaseFns.doc(window.db, "tournaments", "mainConfig"), { totalSlots: window.totalSlotsCount }, { merge: true });
+            } catch (e) { console.error(e); alert('Slots update नहीं हुए: ' + e.message); }
+        };
+
+        window.saveRoomCredentials = async function() {
+            if (!window.currentAdminUser) { alert('Admin login required.'); return; }
+            const rid = document.getElementById('admin-room-id').value;
+            const rpass = document.getElementById('admin-room-pass').value;
+            const rdate = document.getElementById('admin-room-date').value;
+            
+            if (rid) {
+                document.getElementById('banner-room-id').innerText = rid;
+                document.getElementById('banner-room-pass').innerText = rpass;
+                document.getElementById('room-locked-notice').classList.add('hidden');
+                document.getElementById('room-unlocked-data').classList.remove('hidden');
+            }
+            if (rdate) {
+                document.getElementById('banner-room-schedule').innerText = rdate;
+            }
+            await window.FirebaseFns.setDoc(window.FirebaseFns.doc(window.db, "tournaments", "mainConfig"), { roomId: rid, roomPass: rpass, roomDate: rdate }, { merge: true });
+            alert("रूम की जानकारी सभी डिवाइस पर अपडेट हो गई!");
+        };
+    </script>
+</body>
+</html>

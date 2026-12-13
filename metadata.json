@@ -1,0 +1,6 @@
+{
+  "name": "BOOYAH ARENA",
+  "description": "Ultimate Free Fire Esports Tournament Platform featuring automated brackets, live match rooms, verified leaderboards, player wallets, and a full admin command center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

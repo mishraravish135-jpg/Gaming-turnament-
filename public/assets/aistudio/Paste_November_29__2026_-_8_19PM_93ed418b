@@ -1,0 +1,1138 @@
+BOOYAH ARENA — FINAL ULTIMATE PROJECT REPAIR, DATA RECOVERY, FORENSIC AUDIT, FIRESTORE MIGRATION, SECURITY, MASTER AI, MULTI-GAME AND PRODUCTION LAUNCH DIRECTIVE
+
+PROJECT NAME: BOOYAH ARENA
+
+LATEST SOURCE ARCHIVE: booyah-arena (9).zip
+
+PREVIOUS COMPARISON ARCHIVE: booyah-arena (8).zip
+
+PRIORITY: CRITICAL
+
+OBJECTIVE: Complete the existing BOOYAH ARENA project, repair all verified defects, protect existing data, implement genuine persistent database architecture, verify all modules and prepare the existing website for safe production launch.
+
+PROJECT OWNER AUTHORIZATION:
+
+The Project Owner authorizes all necessary non-destructive code repairs, frontend/backend integration, configuration improvements, staging tests, security testing, database architecture improvements, backup verification, migration preparation and production deployment preparation.
+
+Continue every safe and independently executable task.
+
+Do not stop all development merely because one external permission is unavailable.
+
+Do not create a new replacement application.
+
+Do not discard existing modules.
+
+Do not reset the application.
+
+Do not silently replace the existing Firebase project.
+
+Do not repeatedly run expensive audits when a completed result can be reused.
+
+The final objective is a real, working, persistent and secure BOOYAH ARENA production website.
+
+============================================================
+PART 1 — SOURCE ARCHIVE COMPARISON AND INTEGRITY
+
+The latest archive booyah-arena (9).zip was compared against booyah-arena (8).zip.
+
+The archive comparison identified exactly two changed file contents:
+
+1. data/booyah_arena_db.json
+   Previous archive: 229,415 bytes.
+   Latest archive: 0 bytes.
+
+2. bun.lock
+   Previous archive: 136,030 bytes.
+   Latest archive: 0 bytes.
+
+All other archive entries were identical by content hash.
+
+CRITICAL INSTRUCTION:
+
+Do not treat the empty latest Database as a valid production database.
+
+Do not overwrite it with sample seed data.
+
+Do not silently restore the previous archive's Database.
+
+Investigate whether the previous archive's 229,415-byte Database is a valid recovery candidate.
+
+Compare:
+
+- Schema.
+- Record counts.
+- Timestamps.
+- User references.
+- Wallet references.
+- Tournament references.
+- Registration references.
+- Payment references.
+- Transaction references.
+- Data consistency.
+- Historical snapshot status.
+
+Determine whether it is a real production snapshot, staging snapshot or mixed dataset.
+
+Only restore it after:
+
+1. Preserving the current source.
+2. Verifying the candidate snapshot.
+3. Comparing it with any available newer backup.
+4. Explaining the restoration consequences.
+5. Obtaining explicit Project Owner approval for production restoration.
+
+Never present a historical snapshot as current production data.
+
+Verify archive integrity and ensure no unexpected file changes occur.
+
+============================================================
+PART 2 — EMPTY DATABASE AND DATA RECOVERY
+
+The latest archive contains a zero-byte:
+
+data/booyah_arena_db.json
+
+The current server/db.ts behavior includes:
+
+- Creating seed data if the database file is missing.
+- Aborting startup if the database file is empty.
+- Aborting startup if JSON is corrupted.
+- Saving the database to a local JSON file.
+
+Repair this safely.
+
+Requirements:
+
+1. Never automatically replace an empty production database with seed data.
+2. Never silently overwrite corrupted data.
+3. Identify the last verified valid production snapshot.
+4. Verify backup readability and SHA-256.
+5. Preserve original files.
+6. Identify whether records are real, seeded, migrated or test data.
+7. Implement controlled recovery.
+8. Keep development seed initialization separate from production startup.
+9. Require an explicit development-only flag for seed generation.
+10. Block production writes when authoritative storage is unavailable.
+
+If no valid production snapshot can be verified, request the original production database export.
+
+Never fabricate player accounts, payments, wallets, tournaments or registrations.
+
+============================================================
+PART 3 — PERMANENT DATABASE ARCHITECTURE
+
+The current server/firestoreSync.ts explicitly declares:
+
+authoritativeStore = data/booyah_arena_db.json
+
+serverSdkWritesEnabled = false
+
+It reports successful sync states without performing actual server-side Firestore operations.
+
+The current browser Firebase SDK contains actual Firestore operations.
+
+This creates a serious risk of two separate data stores.
+
+Implement one authoritative production database architecture.
+
+Preferred architecture:
+
+Firebase Firestore as the persistent authoritative production database.
+
+Use:
+
+- Firebase Authentication.
+- Secure server-side Firebase Admin SDK.
+- Properly authorized Firebase Client SDK operations.
+- Firestore transactions.
+- Security Rules.
+- Durable backup storage.
+
+Requirements:
+
+1. Define one authoritative data source.
+2. Remove Local JSON as the production authority.
+3. Prevent stale browser state from overwriting newer server records.
+4. Prevent old JSON records from overwriting Firestore.
+5. Implement real Firestore reads and writes.
+6. Implement stable document IDs.
+7. Implement atomic updates.
+8. Implement concurrency protection.
+9. Implement transaction idempotency.
+10. Implement conflict detection.
+11. Implement retry handling.
+12. Implement recovery checkpoints.
+13. Implement server timestamps.
+14. Implement version checks.
+15. Implement durable backup and restore.
+16. Implement safe degraded mode.
+17. Never claim success without a confirmed operation.
+
+Do not silently fall back to an empty local database.
+
+If Firestore is unavailable, show a clear database failure status and block affected write operations.
+
+============================================================
+PART 4 — CLOUD RUN PERSISTENCE AND AUTOMATIC RESET REPAIR
+
+The current server/database architecture uses:
+
+data/booyah_arena_db.json
+
+Cloud Run container-local storage must not be used as permanent production storage.
+
+Repair all dependencies on ephemeral storage.
+
+Requirements:
+
+- Persistent database.
+- Durable backup.
+- Safe startup.
+- No silent reseeding.
+- No data recreation after restart.
+- No old data resurrection.
+- No stale cache overwrites.
+- No duplicate writes after reconnect.
+- No automatic deletion of records because of temporary network errors.
+
+Test:
+
+- Browser refresh.
+- Logout/login.
+- Server restart.
+- New deployment.
+- Container replacement.
+- Multiple concurrent application instances.
+- Multiple player sessions.
+- Multiple admin sessions.
+
+The same authoritative records must remain consistent after all supported restart scenarios.
+
+============================================================
+PART 5 — FIREBASE PROJECT AND IAM VERIFICATION
+
+Current Firebase configuration contains:
+
+Project ID:
+bold-atlas-bc62s
+
+Firestore Database ID:
+ai-studio-booyaharena-4c57ae25-d83f-430f-ac61-50d19217804a
+
+Verify these independently.
+
+Confirm:
+
+- Firebase project.
+- Google Cloud project.
+- Firestore database.
+- Database location.
+- Authentication project.
+- Storage bucket.
+- Hosting environment.
+- OAuth authorized domains.
+- Backend runtime service account.
+
+Do not confuse a Firestore Database ID with a Google Cloud Project ID.
+
+Previously reported preview service account:
+
+ais-sandbox@ais-asia-northeast1-4ae8c6a099.iam.gserviceaccount.com
+
+Do not assume this is the production runtime service account.
+
+Identify:
+
+- Preview service account.
+- Production runtime service account.
+- Migration identity.
+- Firebase Admin SDK identity.
+
+Identify the exact identity receiving PERMISSION_DENIED.
+
+Determine the minimum required IAM permissions.
+
+Provide:
+
+- Exact verified project ID.
+- Exact verified service account.
+- Minimum necessary IAM role.
+- Required operations.
+- Exact reason.
+- Google Cloud Console instructions.
+
+Do not grant IAM automatically.
+
+Do not request broad Owner or Editor permissions.
+
+Do not bypass IAM.
+
+Do not create private service-account keys.
+
+Continue all independent repairs while waiting for Project Owner action.
+
+============================================================
+PART 6 — REAL FIRESTORE INTEGRATION
+
+Repair server/firestoreSync.ts.
+
+Current problems include:
+
+- Server SDK Writes disabled.
+- Fake success states.
+- No actual tournament import.
+- No actual system status import.
+- No actual tournament export.
+- No actual deletion operation.
+
+Implement genuine operations for:
+
+- Users.
+- Player Identities.
+- Admin Accounts.
+- Admin Settings.
+- Platform Settings.
+- Tournaments.
+- Matches.
+- Registrations.
+- Teams.
+- Wallets.
+- Wallet Transactions.
+- Payments.
+- Results.
+- Brackets.
+- Sponsor Matches.
+- Announcements.
+- Tournament Rules.
+- Emergency Settings.
+- AI State where appropriate.
+
+Every operation must:
+
+- Authenticate.
+- Authorize.
+- Validate payload.
+- Execute actual Firestore operation.
+- Confirm success.
+- Log failures.
+- Preserve audit history.
+- Avoid duplicate operations.
+
+A function must never report Firestore success when it only validates a payload or updates an in-memory status variable.
+
+============================================================
+PART 7 — REAL FIRESTORE MIGRATION
+
+Repair server/firestoreMigration.ts.
+
+Current migration logic uses an in-memory Map simulation for idempotency and a Local Disk backup.
+
+This is not a real Firestore migration.
+
+Implement a genuine isolated staging migration.
+
+Requirements:
+
+1. Define canonical schema.
+2. Map every source collection.
+3. Validate every document.
+4. Validate duplicate IDs.
+5. Validate document references.
+6. Validate wallet relationships.
+7. Validate payment relationships.
+8. Validate tournament registrations.
+9. Validate game identities.
+10. Validate financial data.
+11. Create a verified staging backup.
+12. Write actual staging Firestore documents.
+13. Read documents back.
+14. Compare canonical hashes.
+15. Compare collection counts.
+16. Verify idempotency by repeating the real migration.
+17. Verify partial failure recovery.
+18. Verify migration checkpoint recovery.
+19. Verify rollback.
+20. Generate a complete migration report.
+
+Do not use an in-memory Map as evidence of migration success.
+
+Do not modify production collections during staging tests.
+
+Do not perform irreversible production cutover without separate explicit Owner approval.
+
+============================================================
+PART 8 — FINANCIAL LEDGER AND PAYMENT SYSTEM
+
+Inspect the entire financial architecture.
+
+Verify:
+
+- Wallets.
+- Wallet Balances.
+- Wallet Transactions.
+- Entry Fees.
+- Payment Intents.
+- UPI Payments.
+- UTR Verification.
+- Deposits.
+- Withdrawals.
+- Refunds.
+- Prize Distribution.
+- Kill Rewards.
+- Admin Corrections.
+- Disputes.
+- Audit Logs.
+
+Implement genuine double-entry accounting.
+
+Each transaction must contain:
+
+- Unique transaction ID.
+- Reference ID.
+- User ID.
+- Wallet ID.
+- Game ID.
+- Debit or Credit.
+- Amount.
+- Currency.
+- Before Balance.
+- After Balance.
+- Transaction Status.
+- Actor.
+- Timestamp.
+- Audit Reference.
+
+Use atomic database transactions.
+
+Prevent:
+
+- Duplicate credits.
+- Duplicate refunds.
+- Duplicate withdrawals.
+- Negative wallet balances.
+- Concurrent double spending.
+- Duplicate UTR verification.
+- Duplicate prize distribution.
+- Duplicate kill rewards.
+
+Do not use a simple comparison of total wallet balance and total transaction amount as complete financial reconciliation.
+
+Verify opening balances, debits, credits, reversals, pending amounts and reserved funds.
+
+Never modify real financial records merely to make a test pass.
+
+If an inconsistency exists, block the affected financial operation and report the exact records requiring review.
+
+============================================================
+PART 9 — AUTHENTICATION AND OWNER SECURITY
+
+Verify:
+
+- Player Login.
+- Player Registration.
+- Google Login.
+- Email/Password Login.
+- Password Reset.
+- Email Verification.
+- Admin Login.
+- Project Owner Login.
+- Owner Firebase Verification.
+- Owner Reauthentication.
+- Session Persistence.
+- Session Expiry.
+- Session Revocation.
+- Logout.
+
+The existing authorized Owner Email configuration must be verified against Firebase Authentication UID.
+
+Do not rely solely on a frontend email label or editable role field.
+
+Never allow players to grant themselves Admin or Owner privileges.
+
+Verify all Admin permission checks on the backend.
+
+Protect Owner-only endpoints.
+
+Do not log passwords, private tokens or credentials.
+
+============================================================
+PART 10 — PLAYER AND ADMIN SYNCHRONIZATION
+
+Current frontend uses 20-second polling in relevant Player/Admin components.
+
+Review and improve.
+
+Implement real-time listeners where appropriate.
+
+Requirements:
+
+- Player sees Admin updates.
+- Admin sees Player registrations.
+- Owner sees system updates.
+- No stale state overwrite.
+- No duplicate API calls.
+- No infinite refresh loops.
+- No duplicate registration.
+- No old tournament resurrection.
+- No old cached values replacing authoritative data.
+- No unwanted logout.
+- No inconsistent multi-device state.
+
+If polling remains necessary, make it reliable and document its maximum update delay.
+
+Test multiple independent browser sessions.
+
+============================================================
+PART 11 — 24-HOUR VERIFICATION SYSTEM
+
+Preserve the existing 24-hour verification feature.
+
+For every eligible Pending Verification registration:
+
+verificationStartedAt = trusted server timestamp.
+
+verificationDeadlineAt = verificationStartedAt + 24 hours.
+
+Requirements:
+
+- Show From Date and Time.
+- Show To Date and Time.
+- Show remaining countdown.
+- Show status.
+- Show Player Profile details.
+- Show booking card details.
+- Show Admin Pending Verification details.
+- Persist timestamps.
+- Use server time.
+- Handle timezone correctly.
+- Handle notification retries.
+- Prevent duplicate expiry transitions.
+- Preserve payment proof.
+- Preserve registration records.
+- Allow authorized Admin review.
+- Allow authorized extension with audit history.
+
+Do not delete a registration or payment automatically when the timer expires.
+
+============================================================
+PART 12 — TOURNAMENT, REGISTRATION AND SLOT MANAGEMENT
+
+Verify all modes:
+
+- Solo.
+- Duo.
+- Squad.
+
+Verify:
+
+- Player UID.
+- Team Captain.
+- Team Roster.
+- Duplicate UID.
+- Duplicate Registration.
+- Slot Reservation.
+- Booking.
+- Cancellation.
+- Payment.
+- Verification.
+- Confirmation.
+- Waitlist.
+- Available Slots.
+
+Requirements:
+
+- Register button opens correct modal.
+- Book Slot opens correct booking interface.
+- Completed registration does not reopen duplicate registration.
+- Available slots match authoritative data.
+- Concurrent booking is safe.
+- One player cannot reserve the same slot multiple times.
+
+============================================================
+PART 13 — TOURNAMENT PRIZE DISPLAY
+
+Repair TournamentCard and all tournament views.
+
+Display:
+
+- Entry Fee.
+- Prize Pool.
+- First Prize.
+- Second Prize.
+- Game.
+- Mode.
+- Map.
+- Available Slots.
+- Countdown.
+- Registration Status.
+- Sponsored Tournament label.
+
+Add proper First Prize and Second Prize fields to the canonical data model.
+
+Do not fabricate prize amounts.
+
+Show an unconfigured state if the values do not exist.
+
+Ensure frontend and backend values always match.
+
+============================================================
+PART 14 — MATCH AND ROOM SECURITY
+
+Verify:
+
+- Match Creation.
+- Match Scheduling.
+- Match Status.
+- Room ID.
+- Room Password.
+- Publication Time.
+- Eligible Player Access.
+- Results.
+- Brackets.
+- Leaderboards.
+- Result Approval.
+- Result Corrections.
+
+Room credentials must only be available to eligible confirmed players and authorized administrators.
+
+Never expose them through public API responses, public Firestore documents or logs.
+
+============================================================
+PART 15 — KILL VERIFICATION AND REWARDS
+
+Verify:
+
+- Kill Proof Submission.
+- Screenshot Storage.
+- Player Identity Matching.
+- Kill Count.
+- Admin Approval.
+- Result Preparation Window.
+- Reward Calculation.
+- Wallet Credit.
+- Duplicate Reward Prevention.
+- Audit Trail.
+
+Preserve the approved 30-minute result preparation rule if still configured.
+
+All reward credits must be idempotent.
+
+Never credit rewards twice.
+
+============================================================
+PART 16 — MULTI-GAME SYSTEM
+
+Preserve the existing Free Fire platform.
+
+Existing configuration includes:
+
+- Free Fire MAX.
+- BGMI.
+- CODM.
+
+Verify whether each game is fully implemented or only configured.
+
+Each game must have:
+
+- Separate Game ID.
+- Separate Tournaments.
+- Separate Registrations.
+- Separate Player Identities.
+- Separate Slots.
+- Separate Matches.
+- Separate AI Configuration.
+- Separate Histories.
+- Separate Analytics.
+- Separate Financial Ledger.
+
+Every financial record must include a game identity.
+
+No game's balance or transaction history may be mixed with another game's ledger.
+
+Do not advertise BGMI or CODM as operational until all required lifecycle tests pass.
+
+Keep incomplete games in Coming Soon status.
+
+============================================================
+PART 17 — MASTER AI AND BODYGUARD RELAY
+
+Verify:
+
+- Master AI.
+- AI Registry.
+- AI Control Center.
+- AI Departments.
+- Bodyguard Relay.
+- Relay Audit.
+- AI Memory.
+- AI Research.
+- AI Infrastructure.
+- AI Problem Center.
+- AI Telemetry.
+- Auto Repair.
+- Checkpoints.
+- Rollback.
+- Downloadable Reports.
+
+Requirements:
+
+1. Master AI coordinates specialized departments.
+2. Departments retain independent responsibilities.
+3. Bodyguard Relay validates reports.
+4. Relay reports are persistent.
+5. Reports are deduplicated.
+6. Department memories remain isolated.
+7. Individual AI switches work.
+8. Global AI switch works.
+9. Disabled AI cannot restart itself.
+10. AI cannot override Owner approval.
+11. AI cannot modify protected wallet balances automatically.
+12. AI cannot bypass security.
+13. AI cannot modify Owner-locked configurations.
+14. All AI actions are auditable.
+15. Autonomous operations are disabled by default until authorized.
+
+Preserve the Immutable Owner Approval Lock.
+
+Human Owner-authorized development changes must remain possible and auditable.
+
+Inspect server/gemini.ts and README references to GEMINI_API_KEY.
+
+Do not remove required deterministic analysis logic merely because the filename contains Gemini.
+
+Verify all actual runtime dependencies and remove obsolete external Gemini requirements only where safe.
+
+============================================================
+PART 18 — EMERGENCY SHUTDOWN AND MAINTENANCE
+
+Verify:
+
+- Emergency Shutdown.
+- Emergency Lockdown.
+- Maintenance Mode.
+- Emergency Message.
+- Owner Recovery Access.
+- Persistent State.
+- Multi-Session Propagation.
+
+Emergency mode must:
+
+- Persist after refresh.
+- Persist after restart.
+- Persist after deployment.
+- Display the intended minimal emergency screen.
+- Never silently clear itself.
+- Allow only authorized Owner recovery.
+
+Preserve Owner login and recovery access.
+
+============================================================
+PART 19 — SECURITY INCIDENTS AND AUDIT
+
+Review all Security Incidents.
+
+Classify:
+
+- Confirmed Threat.
+- False Positive.
+- Duplicate.
+- Resolved.
+- Unresolved.
+- Requires Owner Review.
+
+Never blindly delete old incidents.
+
+Every resolution or dismissal must preserve the original record and log:
+
+- Actor.
+- Reason.
+- Timestamp.
+- Original Incident ID.
+- Resolution Status.
+
+Verify:
+
+- Rate Limiting.
+- Failed Login Protection.
+- Unauthorized API Access.
+- UID Abuse.
+- Wallet Manipulation.
+- Payment Abuse.
+- Room Credential Exposure.
+- Configuration Drift.
+- Session Security.
+- Admin Authorization.
+
+============================================================
+PART 20 — FIRESTORE SECURITY RULES
+
+Review:
+
+- firestore.rules
+- DRAFT_firestore.rules
+
+Resolve differences.
+
+Create one canonical verified Security Rules file.
+
+Maintain:
+
+- Default deny.
+- Least privilege.
+- Player ownership.
+- Owner-only sensitive operations.
+- Admin section authorization.
+- Wallet protection.
+- Payment protection.
+- Room Credential protection.
+- Audit Log immutability.
+- AI State restrictions.
+
+Run Firebase Emulator Rules Tests.
+
+Test both permitted and rejected operations.
+
+Do not deploy untested Security Rules.
+
+============================================================
+PART 21 — ADSENSE, SUPPORT AND SPONSORSHIP
+
+Verify:
+
+- AdSense Publisher ID.
+- Ad Unit IDs.
+- Owner Controls.
+- Responsive Placement.
+- Policy Compliance.
+- Support Contact.
+- WhatsApp.
+- Support Email.
+- UPI Settings.
+- QR Management.
+- Sponsor Matches.
+- Notifications.
+- Announcements.
+
+AdSense must remain disabled until genuine Publisher and Ad Unit details are verified.
+
+Do not place advertisements on sensitive payment or authentication screens.
+
+============================================================
+PART 22 — BUILD AND DEPENDENCY REPAIR
+
+The latest ZIP contains:
+
+- package.json.
+- bun.lock with 0 bytes.
+- No verified reproducible dependency lockfile.
+- Ten existing TypeScript test files.
+- No dedicated test script in package.json.
+
+Repair the dependency workflow.
+
+Requirements:
+
+- Choose one package manager for deployment.
+- Regenerate its lockfile from verified dependencies.
+- Pin a supported Node.js runtime.
+- Verify production dependency installation.
+- Add a dedicated test command.
+- Add type checking.
+- Add linting.
+- Add production build verification.
+- Add backend startup verification.
+- Add Firestore Emulator tests.
+- Add security tests.
+- Add financial regression tests.
+- Add persistence tests.
+- Add concurrency tests.
+- Add mobile responsiveness checks.
+
+Verify that the actual production start command works.
+
+Do not assume Vite Build success proves backend startup success.
+
+Do not claim tests passed unless executed.
+
+============================================================
+PART 23 — FUTURE RISK PREVENTION
+
+Review future scalability and failure risks.
+
+Check:
+
+1. Database growth.
+2. Firestore document size limits.
+3. Query indexes.
+4. Read/write costs.
+5. Rate limits.
+6. Concurrent registrations.
+7. Financial transaction contention.
+8. Large tournament traffic.
+9. Multiple Cloud Run instances.
+10. Background job duplication.
+11. Scheduled task reliability.
+12. Notification retries.
+13. Storage quotas.
+14. Backup retention.
+15. Disaster recovery.
+16. Data migration compatibility.
+17. API versioning.
+18. Authentication abuse.
+19. Security incident overload.
+20. AI runaway execution.
+21. AI task queue duplication.
+22. Owner lock bypass.
+23. Cross-game financial leakage.
+24. Old cached data resurrection.
+25. Stale deployment rollback.
+26. Configuration drift.
+27. Missing environment variables.
+28. Secret rotation.
+29. External service outages.
+30. Monitoring and alerting.
+
+For each future risk, report:
+
+- Probability.
+- Impact.
+- Detection Method.
+- Prevention.
+- Recovery.
+- Required Owner Action.
+
+Do not invent metrics or claim load capacity without load testing.
+
+============================================================
+PART 24 — AUTOMATED REGRESSION AND END-TO-END TESTING
+
+Run all available test suites.
+
+Test:
+
+- Authentication.
+- Owner Verification.
+- Admin Permissions.
+- Player Registration.
+- Duplicate Booking.
+- Slot Availability.
+- Verification Timer.
+- Payment Verification.
+- Wallet Accounting.
+- Refund.
+- Prize Distribution.
+- Room Credentials.
+- Match Results.
+- Multi-Game Isolation.
+- AI Kill Switches.
+- Owner Approval Lock.
+- Emergency Shutdown.
+- Firestore Security Rules.
+- Database Persistence.
+- Restart Recovery.
+- Multiple Sessions.
+- Multiple Instances.
+
+Use isolated test accounts and test data.
+
+Never use real player money for testing.
+
+Provide exact pass/fail results.
+
+============================================================
+PART 25 — BACKUP AND DISASTER RECOVERY
+
+Implement durable backups outside container-local storage.
+
+Verify:
+
+- Backup Creation.
+- Backup Readability.
+- Backup Hash.
+- Backup Retention.
+- Backup Restore.
+- Recovery Point.
+- Recovery Procedure.
+- Migration Rollback.
+
+Do not treat data/backups inside Cloud Run's ephemeral container as durable backups.
+
+Preserve the original database until verified cutover and Owner approval.
+
+============================================================
+PART 26 — PRODUCTION LAUNCH GATES
+
+The existing website may be marked LAUNCH READY only after critical checks pass.
+
+Critical requirements:
+
+1. Correct production Firebase Project verified.
+2. Correct Firestore Database verified.
+3. Runtime service account verified.
+4. Persistent database verified.
+5. Durable backup verified.
+6. Authentication verified.
+7. Owner access verified.
+8. Admin permissions verified.
+9. Firestore Rules tested.
+10. Registration tested.
+11. Duplicate prevention tested.
+12. Financial reconciliation verified.
+13. Room Credential security verified.
+14. Refresh persistence verified.
+15. Restart persistence verified.
+16. Multiple-instance consistency verified.
+17. Rollback readiness verified.
+18. Backend production startup verified.
+
+Nonessential incomplete modules may be disabled individually.
+
+Do not disable security protections to make the build pass.
+
+Do not enable real payments, deposits, withdrawals or prize transfers until financial persistence and reconciliation are verified.
+
+Do not present sample data as genuine player activity.
+
+============================================================
+PART 27 — PRODUCTION DEPLOYMENT
+
+Once all critical gates pass:
+
+1. Verify the backup.
+2. Verify the project configuration.
+3. Verify the database connection.
+4. Verify authentication.
+5. Verify Security Rules.
+6. Run the production build.
+7. Start the production backend.
+8. Test critical APIs.
+9. Deploy the existing BOOYAH ARENA website.
+10. Verify the public URL.
+11. Test fresh Player Login.
+12. Test Owner Login.
+13. Test Admin access.
+14. Test tournament browsing.
+15. Test registration with isolated test accounts.
+16. Test persistence after refresh.
+17. Test persistence after restart.
+18. Verify rollback readiness.
+
+Do not deploy an empty or sample database as real production data.
+
+Do not perform irreversible production cutover without separate explicit final Owner approval.
+
+If an external IAM permission is blocked, provide exact verified manual instructions and continue independent safe tasks.
+
+============================================================
+PART 28 — FINAL CONSOLIDATED REPORT
+
+Return one consolidated report.
+
+Include:
+
+A. Latest ZIP integrity.
+B. Comparison against previous ZIP.
+C. Exact changed files.
+D. Empty Database recovery status.
+E. Dependency lockfile status.
+F. Database record inventory.
+G. Seed-data assessment.
+H. Backup verification.
+I. Database architecture.
+J. Firestore Read/Write evidence.
+K. Project ID.
+L. Firestore Database ID.
+M. Runtime Service Account.
+N. IAM Requirements.
+O. Security Rules.
+P. Authentication.
+Q. Owner Login.
+R. Admin Permissions.
+S. Player/Admin Synchronization.
+T. 24-Hour Verification Timer.
+U. Registration and Slots.
+V. Tournament Prize Display.
+W. Match and Room Security.
+X. Financial Ledger.
+Y. Multi-Game Isolation.
+Z. Master AI.
+AA. Bodyguard Relay.
+AB. Owner Approval Lock.
+AC. Emergency Shutdown.
+AD. Security Incidents.
+AE. AdSense.
+AF. Support.
+AG. Mobile UI.
+AH. Build.
+AI. Automated Tests.
+AJ. Restart and Multi-Instance Tests.
+AK. Backup and Recovery.
+AL. Future Risks.
+AM. Remaining Blockers.
+AN. Deployment Status.
+AO. Tested Public URL, only if actually deployed.
+AP. Exact Owner Actions.
+
+For each change provide:
+
+- Exact file.
+- Original problem.
+- Exact correction.
+- Test performed.
+- Actual result.
+- Remaining limitation.
+
+Use only these statuses:
+
+READY
+FIXED AND TESTED
+NEEDS OWNER ACTION
+BLOCKED
+NOT TESTED
+DISABLED FOR SAFETY
+
+Never fabricate:
+
+- Firestore operations.
+- Permissions.
+- Database records.
+- Backup success.
+- Financial reconciliation.
+- Test results.
+- Deployment success.
+- Public URLs.
+
+============================================================
+FINAL PROJECT OWNER DIRECTIVE
+
+The Project Owner's objective is to complete and launch the existing BOOYAH ARENA website.
+
+Preserve existing Free Fire functionality and all valid existing data.
+
+Recover the correct database only from verified backups.
+
+Repair the actual persistent database architecture.
+
+Complete genuine Firestore integration.
+
+Eliminate fake synchronization success.
+
+Protect all player accounts, payments and wallets.
+
+Preserve Owner authority and approval locks.
+
+Complete all critical security and regression tests.
+
+Prevent automatic resets and stale data resurrection.
+
+Keep incomplete optional features disabled rather than compromising core safety.
+
+Do not waste repeated execution runs on already verified work.
+
+Proceed with all safe and independently executable actions.
+
+Only request manual Owner action for genuinely necessary external permissions or irreversible approvals.
+
+The final product must be a genuinely working, secure, persistent and production-ready BOOYAH ARENA website.
+
+BEGIN WITH THE LATEST ARCHIVE AND VERIFY EVERY CRITICAL FINDING BEFORE MODIFYING ANYTHING.
