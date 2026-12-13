@@ -10,6 +10,9 @@ on:
 jobs:
   build_and_deploy:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: .
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -17,13 +20,16 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: 'npm'
+          cache-dependency-path: 'package-lock.json'
 
       - name: Install Dependencies
-        run: npm install
+        working-directory: .
+        run: npm ci
 
       - name: Build Admin Application
+        working-directory: .
         run: npm run build
 
       - name: Deploy to Firebase Hosting
